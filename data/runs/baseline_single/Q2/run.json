@@ -1,0 +1,17 @@
+{
+ "query": "Q2",
+ "rows": 805,
+ "unique_prompts": 581,
+ "stats": {
+  "calls": 581,
+  "errors": 0,
+  "input_tokens": 725419,
+  "output_tokens": 10878,
+  "sum_call_sec": 878.6,
+  "avg_sec_per_call": 1.51,
+  "avg_in_tokens": 1249,
+  "avg_out_tokens": 19,
+  "usd": 0.0
+ },
+ "wall_sec": 878.9
+}

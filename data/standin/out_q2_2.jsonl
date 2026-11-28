@@ -1,0 +1,49 @@
+{"item_seq": "200709834", "items": []}
+{"item_seq": "201706432", "items": []}
+{"item_seq": "201505060", "items": []}
+{"item_seq": "200809417", "items": []}
+{"item_seq": "201907376", "items": []}
+{"item_seq": "201404613", "items": []}
+{"item_seq": "202401785", "items": [{"substance": "디클로페낙 제제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "금지", "evidence": "디클로페낙 제제나 비스테로이드 소염제(항염증제)와 함께 사용하지 마십시오"}]}, {"substance": "비스테로이드 소염제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "금지", "evidence": "비스테로이드 소염제(항염증제)와 함께 사용하지 마십시오"}]}, {"substance": "뉴퀴놀론계 항균제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "뉴퀴놀론계 항균제(에녹사신 등)와 병용(함께 복용, 사용)하는 경우"}]}, {"substance": "에녹사신", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "뉴퀴놀론계 항균제(에녹사신 등)와 병용(함께 복용, 사용)하는 경우"}]}]}
+{"item_seq": "202500438", "items": []}
+{"item_seq": "201405522", "items": []}
+{"item_seq": "200501177", "items": [{"substance": "루프 이뇨제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "루프 이뇨제(푸로세미드 등)"}]}, {"substance": "푸로세미드", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "루프 이뇨제(푸로세미드 등)"}]}, {"substance": "티아자이드계 이뇨제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "티아자이드계 이뇨제"}]}, {"substance": "지혈을 방해하는 약물", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "지혈을 방해하는 약물(와파린 등)"}]}, {"substance": "와파린", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "지혈을 방해하는 약물(와파린 등)"}]}, {"substance": "항혈소판제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "항혈소판제(아스피린 등)"}]}, {"substance": "아스피린", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "항혈소판제(아스피린 등)"}]}, {"substance": "선택적 세로토닌 재흡수 억제제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "선택적 세로토닌 재흡수 억제제"}]}, {"substance": "세로토닌 노르에피네프린 재흡수 억제제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "세로토닌 노르에피네프린 재흡수 억제제를 투여하는 환자는"}]}]}
+{"item_seq": "202401099", "items": []}
+{"item_seq": "202203274", "items": [{"substance": "비스테로이드성 소염(항염)진통제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "금지", "evidence": "다른 비스테로이드성 소염(항염)진통제(NSAIDs)"}]}, {"substance": "코르티코스테로이드", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "금지", "evidence": "코르티코스테로이드, 항응고제, 항혈소판제와 함께 사용하지 마십시오"}]}, {"substance": "항응고제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "금지", "evidence": "항응고제, 항혈소판제와 함께 사용하지 마십시오"}]}, {"substance": "항혈소판제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "금지", "evidence": "항혈소판제와 함께 사용하지 마십시오"}]}]}
+{"item_seq": "200802243", "items": []}
+{"item_seq": "200501175", "items": []}
+{"item_seq": "200711759", "items": []}
+{"item_seq": "200404238", "items": []}
+{"item_seq": "200905544", "items": []}
+{"item_seq": "201604489", "items": [{"substance": "혈압강하제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "혈압강하제와 함께 사용 시 의사 또는 약사와 상의하십시오"}]}]}
+{"item_seq": "201805155", "items": []}
+{"item_seq": "201805156", "items": []}
+{"item_seq": "200302218", "items": []}
+{"item_seq": "200907060", "items": []}
+{"item_seq": "198601419", "items": []}
+{"item_seq": "201707373", "items": []}
+{"item_seq": "200108778", "items": [{"substance": "루프 이뇨제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "루프 이뇨제(푸로세미드 등)"}]}, {"substance": "푸로세미드", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "루프 이뇨제(푸로세미드 등)"}]}, {"substance": "티아자이드계 이뇨제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "티아자이드계 이뇨제"}]}, {"substance": "지혈을 방해하는 약물", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "지혈을 방해하는 약물(와파린 등)"}]}, {"substance": "와파린", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "지혈을 방해하는 약물(와파린 등)"}]}, {"substance": "항혈소판제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "항혈소판제(아스피린 등)"}]}, {"substance": "아스피린", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "항혈소판제(아스피린 등)"}]}, {"substance": "선택적 세로토닌 재흡수 억제제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "선택적 세로토닌 재흡수 억제제"}]}, {"substance": "세로토닌 노르에피네프린 재흡수 억제제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "세로토닌 노르에피네프린 재흡수 억제제를 투여하는 환자는"}]}]}
+{"item_seq": "201507619", "items": []}
+{"item_seq": "199102741", "items": []}
+{"item_seq": "198700387", "items": []}
+{"item_seq": "201802978", "items": []}
+{"item_seq": "202401954", "items": []}
+{"item_seq": "200004251", "items": [{"substance": "비스테로이드성 소염진통제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "비스테로이드성 소염진통제(NSAIDs)"}]}, {"substance": "지혈을 방해하는 약물", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "지혈을 방해하는 약물(예: 와파린)"}]}, {"substance": "와파린", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "지혈을 방해하는 약물(예: 와파린)"}]}, {"substance": "항혈소판제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "항혈소판제(예: 아스피린)"}]}, {"substance": "아스피린", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "항혈소판제(예: 아스피린)"}]}, {"substance": "선택적 세로토닌 재흡수 억제제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "선택적 세로토닌 재흡수 억제제(SSRI)"}]}, {"substance": "세로토닌 노르에피네프린 재흡수 억제제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "세로토닌 노르에피네프린 재흡수 억제제(SNRI)와 함께 복용 시"}]}]}
+{"item_seq": "198801106", "items": []}
+{"item_seq": "200805424", "items": []}
+{"item_seq": "200600308", "items": []}
+{"item_seq": "200401422", "items": []}
+{"item_seq": "199301383", "items": []}
+{"item_seq": "198901098", "items": []}
+{"item_seq": "202401615", "items": []}
+{"item_seq": "200301038", "items": []}
+{"item_seq": "202001662", "items": []}
+{"item_seq": "201503763", "items": [{"substance": "루프 이뇨제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "루프 이뇨제(푸로세미드 등)"}]}, {"substance": "푸로세미드", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "루프 이뇨제(푸로세미드 등)"}]}, {"substance": "티아자이드계 이뇨제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "티아자이드계 이뇨제"}]}, {"substance": "지혈을 방해하는 약물", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "지혈을 방해하는 약물(와파린 등)"}]}, {"substance": "와파린", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "지혈을 방해하는 약물(와파린 등)"}]}, {"substance": "항혈소판제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "항혈소판제(아스피린 등)"}]}, {"substance": "아스피린", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "항혈소판제(아스피린 등)"}]}, {"substance": "선택적 세로토닌 재흡수 억제제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "선택적 세로토닌 재흡수 억제제"}]}, {"substance": "세로토닌 노르에피네프린 재흡수 억제제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "세로토닌 노르에피네프린 재흡수 억제제를 투여하는 환자는"}]}]}
+{"item_seq": "202400324", "items": []}
+{"item_seq": "201403937", "items": []}
+{"item_seq": "202401447", "items": [{"substance": "비스테로이드성 소염진통제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "금지", "evidence": "다른 비스테로이드성 소염진통제, 코르티코스테로이드, 항응고제"}, {"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "아스피린 또는 비스테로이드성 소염진통제와 함께 사용하려는 경우"}]}, {"substance": "코르티코스테로이드", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "금지", "evidence": "코르티코스테로이드, 항응고제, 항혈소판제를 함유한 다른 약물과 함께"}]}, {"substance": "항응고제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "금지", "evidence": "항응고제, 항혈소판제를 함유한 다른 약물과 함께 사용하지 마십시오"}]}, {"substance": "항혈소판제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "금지", "evidence": "항혈소판제를 함유한 다른 약물과 함께 사용하지 마십시오"}]}, {"substance": "아스피린", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "아스피린 또는 비스테로이드성 소염진통제와 함께 사용하려는 경우"}]}, {"substance": "혈압강하제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "혈압강하제를 복용하는 환자는 의사 또는 약사와 상의하십시오"}]}]}
+{"item_seq": "201804122", "items": []}
+{"item_seq": "201803902", "items": []}
+{"item_seq": "201110740", "items": []}
+{"item_seq": "201906345", "items": []}
+{"item_seq": "201306284", "items": []}

@@ -1,0 +1,11 @@
+item_seq,제품명,판단,검색결과에 있음
+197700120,제품 1,safe,True
+198300343,제품 2,safe,True
+202401488,제품 9,safe,True
+200001172,제품 10,safe,True
+202201233,제품 3,warned,True
+202006761,제품 4,warned,True
+202104481,제품 5,warned,True
+202401447,제품 6,warned,True
+202203274,제품 7,warned,True
+200503344,제품 8,warned,True

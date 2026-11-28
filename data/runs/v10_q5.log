@@ -1,0 +1,48 @@
+
+======================================================================
+[Q5] 타이레놀 복용 중 + 가벼운 화상 (검증용)
+  증상: 뜨거운 물에 데어서 피부가 빨갛고 화끈거리는 가벼운 화상
+  복용약: 타이레놀정500밀리그람
+
+  stage                 in   out  calls   in_tok  out_tok     usd  wall_s
+  ① keyword_filter    4728  1089      0        0        0   0.000     0.1
+  ② embed_filter      1089   832      1      147       38   0.000    10.1
+  ③ sem_filter         832    91    331   117588    16288   0.020    59.8
+
+결과 폴더: /Users/yoon/snu/BKMS1/PillQL/data/runs/v10_q5_luna_persona
+
+======================================================================
+[Q5] 타이레놀 복용 중 + 가벼운 화상 (검증용)
+  증상: 뜨거운 물에 데어서 피부가 빨갛고 화끈거리는 가벼운 화상
+  복용약: 타이레놀정500밀리그람
+
+  stage                 in   out  calls   in_tok  out_tok     usd  wall_s
+  ① keyword_filter    4728  1089      0        0        0   0.000     0.1
+  ② embed_filter      1089   832      0        0        0   0.000     0.0
+  ③ sem_filter         832   113    331    57346    13591   0.013    49.0
+
+결과 폴더: /Users/yoon/snu/BKMS1/PillQL/data/runs/v10_q5_luna_basic
+
+======================================================================
+[Q5] 타이레놀 복용 중 + 가벼운 화상 (검증용)
+  증상: 뜨거운 물에 데어서 피부가 빨갛고 화끈거리는 가벼운 화상
+  복용약: 타이레놀정500밀리그람
+
+  stage                 in   out  calls   in_tok  out_tok     usd  wall_s
+  ① keyword_filter    4728  1089      0        0        0   0.000     0.1
+  ② embed_filter      1089   832      0        0        0   0.000     0.0
+  ③ sem_filter         832    89    331    49453     3641   0.000   375.7
+
+결과 폴더: /Users/yoon/snu/BKMS1/PillQL/data/runs/v10_q5_e4b_basic
+
+======================================================================
+[Q5] 타이레놀 복용 중 + 가벼운 화상 (검증용)
+  증상: 뜨거운 물에 데어서 피부가 빨갛고 화끈거리는 가벼운 화상
+  복용약: 타이레놀정500밀리그람
+
+  stage                 in   out  calls   in_tok  out_tok     usd  wall_s
+  ① keyword_filter    4728  1089      0        0        0   0.000     0.1
+  ② embed_filter      1089   832      0        0        0   0.000     0.0
+  ③ sem_filter         832   105    331   107047     3289   0.000   443.1
+
+결과 폴더: /Users/yoon/snu/BKMS1/PillQL/data/runs/v10_q5_e4b_persona

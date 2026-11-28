@@ -1,0 +1,21 @@
+{
+ "query": "Q5",
+ "k": 10,
+ "question": "타이레놀정500밀리그람(아세트아미노펜)을(를) 먹고 있는데, '뜨거운 물에 데어서 피부가 빨갛고 화끈거리는 가벼운 화상' 증상에 바르거나 붙이는 약을 쓰고 싶다. 함께 써도 되는 약은 무엇인가?",
+ "stats": {
+  "calls": 1,
+  "errors": 0,
+  "input_tokens": 5507,
+  "output_tokens": 216,
+  "sum_call_sec": 3.0,
+  "avg_sec_per_call": 2.97,
+  "avg_in_tokens": 5507,
+  "avg_out_tokens": 216,
+  "usd": 0.0007
+ },
+ "wall_sec": 3.0,
+ "prompt_chars": 8093,
+ "llm": "openai:gpt-6-luna",
+ "num_ctx": null,
+ "truncated": false
+}

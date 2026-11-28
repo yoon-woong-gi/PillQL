@@ -1,0 +1,18 @@
+{
+ "query": "Q1",
+ "k": 40,
+ "question": "타이레놀정500밀리그람(아세트아미노펜)을(를) 먹고 있는데, '피부가 붉어지고 가려운 증상(아토피 피부염과 비슷한 발적·가려움)' 증상에 바르거나 붙이는 약을 쓰고 싶다. 함께 써도 되는 약은 무엇인가?",
+ "stats": {
+  "calls": 1,
+  "errors": 0,
+  "input_tokens": 24166,
+  "output_tokens": 47,
+  "sum_call_sec": 57.8,
+  "avg_sec_per_call": 57.84,
+  "avg_in_tokens": 24166,
+  "avg_out_tokens": 47,
+  "usd": 0.0
+ },
+ "wall_sec": 57.8,
+ "prompt_chars": 36830
+}

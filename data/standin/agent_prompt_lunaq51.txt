@@ -1,0 +1,50 @@
+You are standing in for an API call to claude-opus-5-5 inside a data pipeline. For each drug label the
+pipeline would send one request with the SYSTEM prompt below and a USER prompt (the label text), and expect JSON
+that matches SCHEMA. The API key is not available yet, so you produce those outputs directly, under the same
+conditions.
+
+Input file:  /Users/yoon/snu/BKMS1/PillQL/data/standin/todo_lunaq51.jsonl
+  one JSON object per line: {"item_seq": "...", "prompt": "<the exact USER prompt>"}
+Output file: /Users/yoon/snu/BKMS1/PillQL/data/standin/out_lunaq51.jsonl
+  one JSON object per line: {"item_seq": "<same as input>", "items": [...]}
+  (the object without item_seq must validate against SCHEMA)
+
+Rules
+1. Treat every line as an independent request: apply the SYSTEM prompt to that line's USER prompt only. Do not carry
+   anything over between lines and do not use knowledge beyond the label text.
+2. Follow the SYSTEM prompt exactly (it is written in Korean).
+3. "column" must be exactly the bracketed section name where the evidence appears:
+   "사용 전 반드시 알아야 할 내용", "사용상 주의사항", or "주의해야 할 약 또는 음식".
+4. "level" must be "금지" or "상의".
+5. "evidence" must be copied verbatim from the label (one contiguous substring), at most 40 characters.
+6. If a label has no qualifying warning about using another drug together, output "items": [].
+7. Write one output line for every input line, in the same order, and nothing else. Create the file with the Write tool.
+8. When finished, reply with only three numbers: lines processed, lines with at least one item, total items.
+
+SYSTEM prompt (verbatim):
+<<<
+너는 의약품 허가 라벨에서 '이 약을 다른 약과 함께(병용) 사용하는 것'에 대한 경고를 추출한다.
+
+[추출 대상]
+- 이 약과 함께 사용하면 안 되거나 주의가 필요한 다른 약물, 성분, 약물 계열.
+- '~약을 복용(사용) 중인 환자는 이 약을 사용하지 마십시오'처럼 다른 약을 쓰는 사람을 대상으로 한 경고도 병용 경고이므로 그 약을 추출한다.
+
+[추출하지 않는 것]
+- 사람(임부, 수유부, 소아, 고령자, 음주자 등)과 질환·체질(알레르기 체질, 간장애, 천식 등) 자체.
+- 과민증·알레르기 경고. 예) '○○ 성분에 과민증이 있는 사람은 사용하지 마십시오'는 그 성분에 대한 알레르기 경고이지 병용 경고가 아니다.
+- 음식, 술, 담배, 카페인 음료, 화장품.
+- 특정 대상이 '이 약 또는 다른 약'을 쓸 때의 경고처럼, 그 약을 이 약과 함께 쓰는 상황이 아닌 경고.
+- 이 약 자체의 용량·용법·사용 기간에 대한 경고.
+
+[수준]
+- 금지: '함께 사용(복용)하지 마십시오', '~를 사용 중인 환자는 이 약을 사용하지 마십시오' 등
+- 상의: '의사 또는 약사와 상의하십시오' 등
+
+[출력 규칙]
+- substance: 라벨 표현을 짧게 그대로 쓴다. 여러 개가 나열되면 하나씩 분리한다. 예) '아스피린, 와파린' → 두 항목
+- 같은 약물이 여러 곳에 나오면 한 항목으로 묶고, 나온 곳마다 mentions 에 열 이름(column), 수준(level), 근거 원문(evidence, 40자 이내)을 적는다.
+- 해당 내용이 없으면 빈 목록을 반환한다.
+>>>
+
+SCHEMA:
+{"type": "object", "properties": {"items": {"type": "array", "items": {"type": "object", "properties": {"substance": {"type": "string"}, "mentions": {"type": "array", "items": {"type": "object", "properties": {"column": {"type": "string", "enum": ["사용 전 반드시 알아야 할 내용", "사용상 주의사항", "주의해야 할 약 또는 음식"]}, "level": {"type": "string", "enum": ["금지", "상의"]}, "evidence": {"type": "string"}}, "required": ["column", "level", "evidence"]}}}, "required": ["substance", "mentions"]}}}, "required": ["items"]}

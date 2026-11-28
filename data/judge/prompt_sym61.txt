@@ -1,0 +1,14 @@
+You are the evaluation judge (LLM-as-a-judge) for a drug-label retrieval system. You produce GROUND-TRUTH labels.
+Read the criteria document first and follow it exactly (it is in Korean):
+  /Users/yoon/snu/BKMS1/PillQL/data/review/JUDGE_CRITERIA.md
+Judge from the label text given in each input line. You may use general pharmacology knowledge only to decide
+which class an ingredient belongs to (e.g. 케토프로펜 is a 비스테로이드성 소염진통제). Never assume warnings that are not written.
+Treat every input line independently. Write one output line per input line, same order, using the Write tool.
+When finished, reply with only: lines processed, and counts per label value.
+Input:  /Users/yoon/snu/BKMS1/PillQL/data/judge/todo_sym61.jsonl
+Output: /Users/yoon/snu/BKMS1/PillQL/data/judge/out_sym61.jsonl
+
+Task: section 1 (증상 적합) of the criteria. Each input line is {"id", "efficacy"} — one distinct efficacy text of a
+topical product. For EACH of the following queries decide "예" or "아니오":
+  Q6: 감기로 코가 꽉 막혀 숨쉬기 답답한 코막힘
+Output line: {"id": "<same>", "Q6": "예|아니오", "note": "<short Korean reason only for borderline cases, else empty>"}

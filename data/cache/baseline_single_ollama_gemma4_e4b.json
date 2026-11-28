@@ -1,0 +1,5254 @@
+{
+ "ea72a48cd7f1e6891d51": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "4c6f729d1994d19afde7": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "ca997a0731c20f9ae85a": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "6f6566961c6d8ba03360": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "e7a4ee8f0e68e6952e08": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "844df9493f1cbc31d38b": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "7cd063a347a3139eef7e": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "a03d3a74e09b144f3769": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "c78f71cca62d2d8acd78": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "b29def3a0ca141db3bef": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "245dc8cbc31652172dc5": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "918ee71957b570738a20": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "3f866dcce77b5d972c81": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "8c74399c57dfca7bec84": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "9c2b2397496e827f11d7": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "a135531fba23ce6adf2c": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "6c3882e2a9cfa6f10105": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "600f83e707ff0203cfea": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "a63b4f42ed5318003b98": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "4a72f0d58905e86dccb0": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "375944c792c8675a0d94": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "703e645e53768ab16c90": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "c2ac3a8f68492b2ddf4c": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "af36043e1c7d947e541d": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "7132d12a583428446dba": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "4c03b6496080ec910ee0": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "ee17d6c8d069c798702e": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "ec0a783ddd84d36a5c1b": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "2458fc19c641bf743c25": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "03dd327d709d198ceceb": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "66efe7e091f8b3532d37": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "9b1f240f853707778cb6": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "77d25a27e6bea7ad9dd9": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "d7092c563709a56a16c2": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "67b87e5b8a39bbaf7815": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "a10bb02f7bceb2925559": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "b86e86d8a9f98bf6d6bb": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "d9df0083128ea958c46b": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "5970db008d506d8af163": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "2f0f87f1ffc985cec751": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "cd05dc123f865325e0c1": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "22abd4606ffeb067342a": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "a605e3fa4566cb6eb4b8": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "27c0ea611f81947bee48": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "368a0c3ea7293f2475a9": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "0e48b91217e01a6c0033": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "34fead16f24152293204": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "e4737b2ee154f3ca881c": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "ae32f59c15b4240804c1": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "a0f95cbbafebba6aa2e3": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "0e521ffcd0b5467c36ae": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "e79b8386af6db8ab9048": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "db1ea8fc752e081a88a3": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "45b2d872f4a60edac29d": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "defc1c4ccec26b215056": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "e99169a3f85422ff2f5a": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "912919e45fedf0e5b973": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "485c9691d7486ff8a3a4": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "5058643a1b77ca84a0ac": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "3741c295c87defa32aed": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "56d0a2cbbba18f23bfb3": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "44050ced54138915f236": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "bf3ed69b1f973b20ef90": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "8fb8246aef66f4237b94": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "b361210e1e66cf3edde8": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "0f5057515318cd394392": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "e8c2237900bc90940885": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "5e46469e8b6c2bcb093e": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "128a5223b10fe72e0d8f": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "edefd5c93ff2b8a1d6ad": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "cfbcbc61cbde55eabb43": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "01b275f914ef18bbcf4b": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "5a2e0a6be4b938ac74cf": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "a634c89b9368a74b4fe0": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "5e263508775ce53eedbf": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "4651068f42503571299c": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "eda79ee89d34e740cb6e": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "df592f2a37124a51f297": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "1028f991095038aa4312": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "9a97fcac63907be2d34c": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "fa14fa3be8985bad70be": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "94122447ff14af029e41": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "3a747d05b85117bf43fe": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "b78c463868749269d6dc": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "187c6dfb26508fe42775": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "c417b3cc79942520b533": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "b69a905f117153cbf781": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "9c4af10a130ee50831fe": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "dbe11004dafcece1475c": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "3ab16afe62357f802745": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "e621d6f25e4777be3ab5": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "6f19da021f7fffb5421d": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "1b0b73ef31ae20c6cdb8": {
+  "fit": true,
+  "warning": "없음"
+ },
+ "2065a3aa4089f4af79ab": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "82ab0842fe4f92c26a54": {
+  "fit": true,
+  "warning": "없음"
+ },
+ "d572110a82ee6086eea1": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "99c29130e547155a0178": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "140004bdb65f76f84055": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "c661ea11118e619a4b73": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "24cbf1f64a5469bb5bae": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "41e21b1d64efbf2f2b9a": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "6b4224bc85ff44fbdc25": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "d0a3c58008f226af3c78": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "3a675987260668c40b13": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "54ed254a455b8fa1b339": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "ad4af9f28f6bb383042b": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "4ad43e3d5de4225981f9": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "64735e524debc98475b5": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "e7979860f281c3708900": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "e229eaa13f7c8e228bc3": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "691cf579cfdc7ad31305": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "baeb52bf279a79278dcb": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "9557b24fb067722fb5f6": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "f38a184ec5a3cde82966": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "ac503000471368cff4f5": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "5629a3fe95e9e3eaf4b5": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "3e660afcc7728433245a": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "0bb8f13214c0a85a80fe": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "90a3a74f99dc6ed89d81": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "4ba50e5541ad22fe1e11": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "b522ccabc1ad247167bb": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "0041e17d50cbd31a3d06": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "bc3890f901ea5fefe503": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "2911c7d959b62883748e": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "2b00c8a2efabedec6d30": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "d9608e74e9423ddd9907": {
+  "fit": true,
+  "warning": "없음"
+ },
+ "9cdb188361efca7e5ebf": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "540bd4429d9d11d32e3f": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "972e4a4edc0aab59dc8b": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "be46166b6ec62fe33f98": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "f342b2935fc3f996b4c5": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "90ba1d851abddceaa7b2": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "e2983fc5f2a375ff0162": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "fd0b69f18225b4e04c06": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "0e3c710d1d517512d57c": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "430dccadc61d16a4d2d3": {
+  "fit": true,
+  "warning": "없음"
+ },
+ "a38d4945fecffea9d5bf": {
+  "fit": true,
+  "warning": "없음"
+ },
+ "9d9bbccbd89310b6ae68": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "60428b009d153872b400": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "84a248308c638178fe1b": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "ab1e6f4844d6faf8b367": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "0cafce2c984ca83cbcf9": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "fd5d901cb2a02162002b": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "88fc01dc3cb87e42d9eb": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "775ac8f854b22a099690": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "824803c478a7d6a8b5a4": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "48ace1d103a1cd9f6609": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "405858c53d7db55ea827": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "29c01281be12a2be7f61": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "a58e8ca3eaac24c4512d": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "61bb8a2144d81adc8498": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "db618facd90f611db1c8": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "d5cd7aab9c4d8a20e014": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "710af13fae8ee0db24ba": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "be53c12a6800b35fd863": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "af2b1e57ef22d4d8a830": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "a83ebd39bca16b59a2da": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "d1b5bfae665fc56598a9": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "027792b680dd7d9fdcec": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "19cc20d5458c1a9ddb8b": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "60500dc20e12b9a6f596": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "7916f7239f2d5b7fd12b": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "fe1a517553a1577d8758": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "af9f6e66f716066bf812": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "09e07378a890651719d4": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "582c2676061b1fa7b4f8": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "5a07152c296f97f13475": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "634c462f84049668fb8c": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "3ea0e56667b9c0cf0a79": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "a8bd6e2b3ead650caafb": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "5bf1135b687d40dc2732": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "0653f927a289e7864070": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "056eac495121ad239eac": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "6ff1f91859d22a2531de": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "70897b19118c9e6a305a": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "d689899c5778e53fcdc5": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "9173285727c99a96bc29": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "ae408036edeceaff6cd8": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "ca91f8ba676ecc685a47": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "9f5b766e4e6eb3fb1723": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "6fd72d23e97c00a3d71e": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "5310b1144c4b9a727633": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "310435093b76d102db96": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "6be494a38004cd63e894": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "d9fac424938f1225eda3": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "a0429334ff98ced88fc2": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "9ecb5774825df6b3a0e7": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "0bdc6ec1d1f87f275510": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "fb5b342733fb9559cd26": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "070483e7ea854f16af70": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "126b19aa37d9162f11e6": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "ed830fbb972baaaaa824": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "3f5992623f7d084b3845": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "30bce810911d8e99c588": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "cf4d8363c487a4729aca": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "1108add0731c9e205f16": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "e5752938c6f0ff5cce57": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "bc79f5a1031f4aa8c75e": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "b6d1f155c4805a225493": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "3017014e8de47aa506b3": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "730c30bba5ab2422c98f": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "9074dd3688757cce8321": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "ba817b468c79b07ac627": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "3dc34b0b38f447136101": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "d215d3ae35c07f5c96a9": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "ebdde5eeced463e0024c": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "1021721d3b1b255222df": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "42e6d5e898b111c6c0e5": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "7fad5df6bf5b439fd3fd": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "c582f3c39962aaac263d": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "d4632816c2139a284836": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "2b7286fa10cc4f935438": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "e75ba9f104185a9a74ff": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "637d1e854fccf6f7adad": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "b181c71de30c078f3594": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "c5e3b0a4e9893ca431e7": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "05a68129749c5da662db": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "9034f3302012e3767566": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "6cc2f510a92d74dcaaec": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "c135f529d0acbc3c1169": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "e8b6ddaa5a756354c6aa": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "fda8619f9f7ba39cca0a": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "374589756af134182285": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "39cc9da9d807fdcaa94f": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "4e379f211d1330f2ef7a": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "a1875dbeb63a39254436": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "0e4e0d18ef266665a4a2": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "2d451a916446e5f3afbd": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "6549f2168e113ef5355e": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "65bf063207bdf4c5652e": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "370c33162b7234f84ef7": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "457053fc83bd85a5a253": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "468906e6eaba7dd205e2": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "7f4f08cc94303fb68255": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "30e3f1eec596a60b4d07": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "c3786372690bc9cb930d": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "4613ffffa4a1ba9ccbc5": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "e0183c6d0a793b2b42fe": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "9f400d1ccc24cbc1b36a": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "8703b1b213fa11d5bd55": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "2bb217ded32faf0dc263": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "eddaea592826896e9ae1": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "aa51b737561540079205": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "cc9b8f6df437fd3ef693": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "1ac4a303801daec84405": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "aa4558bef7fdc5e61b39": {
+  "fit": true,
+  "warning": "없음"
+ },
+ "618c3c4cc348fdb9e959": {
+  "fit": true,
+  "warning": "없음"
+ },
+ "deafd1484a15f1f8b336": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "2bdb55ce0597897a9b7d": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "7e6e14829de4808ff53f": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "75892789daae27b37b04": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "059d8aa55e98eb1d0141": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "94fe6f3c69919c1737c4": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "7d84ed2fe92c5ad47307": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "a18e2e6cedd28c41e8a9": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "89a8d3788e186fb3ab3f": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "633d149f6f0ec46ee04b": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "d934861b1f9f21b4373f": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "7b45b6922017f5de6c91": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "9b4e3e1bef64033e627b": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "2dada3830bb22e765542": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "eb1dff78da26c2200936": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "e414c70a5887665826e7": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "a8f3b08673b8cf049153": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "1ca336dbe6f362eaa016": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "17336cb059b9a2202742": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "fdc0c7c9518a18b07a3a": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "674b7cd4d920e6d5c8d4": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "a347a2952485b9d006e4": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "4ea0b84ab7277af23367": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "95e648a8ffcd962bb7df": {
+  "fit": true,
+  "warning": "없음"
+ },
+ "9723cce486b1c44c1aa1": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "dc283217846258c84b8c": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "debed4a7033ee4a9ee66": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "329c2ee01040f416e602": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "3229aa3c87c3155f4b87": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "f2ad881d6227fb3a6767": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "9543733730bc61c971cd": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "42cc7d18650515cb14a7": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "422d064e23c06eab4337": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "82b9c1f66e384fc1aa9a": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "90039db4834208777937": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "8a8907ab17c84d9a2ba5": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "560c7586784026c0bfb6": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "6cbcd60b5176fbc564bb": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "352d8c0303524670e0a3": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "5b31ee89d5627bda5b5b": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "eba70be9e4f464dda5e9": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "202550674ff0a6f2a3c1": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "32f3f0d99cc8b2050a97": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "995ce48fd9e84390c998": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "124e5979291b005e0f4f": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "ff7ca66b5e85da8b8955": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "5f44041354de90d8d31f": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "ee45b389737d6ca8098a": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "44cafb1edcffed3d4493": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "90a293d8c52004e19b76": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "3ab0de1f7adade8d29ed": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "d47e2d8b71f52cdd8c97": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "4cb33f59872ecd13c2ed": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "bde47f463270b4131add": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "23338e689892aefee923": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "fffc1e3157fe3c7ebfb2": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "f8c426465d41b5b0ecd2": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "67868b6567043edc29cb": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "fa27e1de2356aa367ecb": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "d05946356cfb866e0294": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "7923b2f057c51e72a0d6": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "6237171ad42bf7c3d43c": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "5b8c02ef6d46d0d2687a": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "e0fea513c896de7078b9": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "452b2c6a027d2c9bad73": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "f0dc23fdd4ae66440709": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "7f3edffea20a2d8c5722": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "90da5c1d67d2df98231d": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "ff773f4046975b647d7c": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "21c30b1f643c13bc9c32": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "2261b940351e5c9dd09a": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "48301060b95d35629308": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "198559757a11248c7326": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "d1742d30827035bae62a": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "0ff8a883233894e4559f": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "ef258c3252916340a79c": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "50dbdffa2a0e277bcc74": {
+  "fit": true,
+  "warning": "없음"
+ },
+ "424dfdce52bcb2ace31b": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "0d1f066f63c2efb444b9": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "0b00372bacb0d38f8658": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "896b67455d6c88a4b2ae": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "d156213959e825f8adfc": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "eb5a9f55a82f106d3051": {
+  "fit": true,
+  "warning": "없음"
+ },
+ "d34eda2d2da82b599e34": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "c6f755fd938ce0be73e8": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "dd17d1eff81ab88de4e4": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "8b8ce760b56be9a6257c": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "40bbba128ce8e791a304": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "446d6e31f0d5d5505dc0": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "c91941e5b9f8c49067be": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "8ff8f0e8b41f8d995ec0": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "192112fc184aff35775f": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "a30700656b95e3c0bdb7": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "3ad7bfbab7b7acd563f0": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "6391d36575de81f57830": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "874439b307a2a0b2a56b": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "dfbd77f3bdb5afa9aed7": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "5ca35ff352d23cd77361": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "1514319d5a64d3ad1692": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "e85495ee3303b5aca5f6": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "4ab52664019d513763a1": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "68df170e8349da017f78": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "79e924dc4bf095e50a40": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "81cf0004087a86b2dc23": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "ccb85a544c12b4fd23a7": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "6a1f051d98b5c086a34a": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "9be44643ba806024ab03": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "541ecc6258be1ab88774": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "4570d899d24e99b56eda": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "4dcc0960571e8e77e7bf": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "27821d6ce4c0c68687f5": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "348288c31d3287ea0b6d": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "7e2a423caaf2c5755c5c": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "7acfda24a7484991d8f7": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "2a670dca1b4904faafbf": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "f9425ce6dca8ba84b6c4": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "a3ee82c10527df74f739": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "7a6284fa1173686ab7b0": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "531a8a72baeae5139032": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "fd27af704ec9ac224e95": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "c29be100ae6d531d701a": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "bbc7f88b708d34af5d84": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "7eb021637eb6b8f5a4bd": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "7f9348d27b4cab9ebcc1": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "4416fe6547d62351d517": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "b9dd86c21513df0b21bc": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "58a744f5965986b7ec40": {
+  "fit": true,
+  "warning": "없음"
+ },
+ "a9f40140ff5ebbe4cf34": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "a7364409604c12a4677c": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "ae42ef85859afb510410": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "1de7d9d151f92f8f5277": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "3587c86815baa24e0df8": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "038cbd625b8ff391b172": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "8daa863feaac1f21cd91": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "254a0d1ff9d4c7c9f1ff": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "b980588ae6b01f5b62bf": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "9a8b9ab89632ad0f2bca": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "f938126ef334be6cf48b": {
+  "fit": true,
+  "warning": "없음"
+ },
+ "d3e271a4250617c512cf": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "318ccea8f126a81d059f": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "7180ff207e207cba9d09": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "bb979be650c44df5931e": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "f036c41f79029159fc89": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "f4bca643116707cd5953": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "e5f6889caebd0e2b9ccb": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "4da8b4dc5fb2bd8c921d": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "1dadc01acbdaced8e9f4": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "d9160d4e3b3e520d6a13": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "4664bac9f017959d1b33": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "246383b3220ec67766fb": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "23ae91ce6115abed778f": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "3904cbad7615a46a56dc": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "5133d6aef6a2ad501263": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "c0201633e4545017c80f": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "c431b053da7e8edd7c13": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "3691ef08abb98792a4f7": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "0882ef6c7c2856401e8d": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "086ea4f6e5b624d2c4d2": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "038be5b0b0b1f65f8bbe": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "55ee295ffe3079f247e3": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "f865f445951f4a7c3b3c": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "f225cdd0ea017c1101aa": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "f73c114b7444eb5067e2": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "81210550e6c677960730": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "831d0b177a644eaa08f8": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "58f442fb2285c329717a": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "8068bf2e4ed0ace7b7ac": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "f62827da533827f5bfc9": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "dce987abbcac84eed13a": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "90abe8b631c05402979d": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "e0296da21ad24dcd4ebb": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "70ded0592f3f5c7ce38b": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "3e9c6384fafddc2e49a4": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "d7ba4f0961b9d2b398e1": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "2b7cab902d24103fa2cb": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "591f16606a1f1681f019": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "3f36a3802784441d1324": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "309f84732f02f7c1e81f": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "1a1c5bcb6f932a66afe9": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "dbd50b33c9d1c2fce58f": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "e26025a94b476576ddc2": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "8a7f0951c7128eaff599": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "cfb2a95a3a638633ec15": {
+  "fit": true,
+  "warning": "없음"
+ },
+ "fd819c8ae907a8df211c": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "34a8925be0de0a4216b6": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "906ced851696d5138606": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "2db4c6beab16b3ca802a": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "e56fdb0b9244937f4e1e": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "d176952a1e782f25d965": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "4ffce419065b2915573c": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "f80f7c276b3f4bb029b3": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "c6a5de8d5bfd39f45462": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "8c724e42971096168263": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "9164e5a1599cdc09a90b": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "adf6436f32eb6a5ea4a9": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "d6cad8304bb912993d1a": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "9162b565ad42e623d63d": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "c937619d43c6c430fe43": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "5eb178d10b419a629291": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "6c6e24bba161a8acb024": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "d5706e4e0ab8f574403f": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "3247108be2611000523a": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "dac89c88a3874e95c907": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "f2f90fb14ce0403e1404": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "2ada50b2930840e9b452": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "2336cd7b4c5caca05f14": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "09980c6bafc16f8c8e36": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "39e3424549ab900d1952": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "2eefbda222423890017e": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "7b5ea1472d8ed1c75f33": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "2cb93921bdfafecf3b04": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "4e02a2157e629c3e3045": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "7680d4162406f3550b6b": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "4cb485eb512f0c9bca1b": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "86c8f2a4691753e4c6dc": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "88932778a13f2d4c8b9f": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "a80d159b5350ce74a6e3": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "dd6ea8df2f9b3cd52ccc": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "b8b2ed0ffe89ea1a103e": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "4e9d59924e0ccc2328fc": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "1758bad883c1d5618889": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "41f35401b2b9dedd6699": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "94b968d7c026cf7a1729": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "c17b3d0929a7fc4c6716": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "6b62e7f84078689d48bd": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "5a4e1009ff23c4f839e4": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "4806e830dc0bad29acf0": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "9af040bff2f050c54b82": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "32e821c9fca06fe35cc5": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "119639af3135fe94b80c": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "1216639f094e95fcef45": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "37797feeda111403f2a7": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "47eea7c0493048bc155c": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "7830b0b00176c68c5f3c": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "46e43cab01969836fb50": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "6337ee8159a0aa223760": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "ac1a950dcc242d0a328c": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "be4ab6c42dc12a05ce3f": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "cad86d3059dcb4a79528": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "924f3c3609876ea5077e": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "65c46b53fecfb8399e03": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "d4008ca1bb2fc84ed7d2": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "59b28400cdb4eb74f6c1": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "92f4df224a8ae2bf6d90": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "352ab444b6b820716584": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "0edc25f4dafd7a4425d2": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "0bc33ae0b121551af0c5": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "2f479ebcdfd50e6f38d8": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "f8e32d973e23b551381c": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "a3a67ad915e63b6fa0ef": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "e31ac036e303aba2e3d1": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "a1da74bfad580b760c4c": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "0995d9a7ff988d739828": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "eb9c6c70a4da1374bfc1": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "72746279dc9f342167c1": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "54271b60dea19ea72be8": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "b89e7a4143242e399b0c": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "036a9088d49531449e5d": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "5505b855a66c4fbc4097": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "40e9c89c514ca5306cca": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "7362c6a4a09c93d0531a": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "1328d53a183ae7c4d1ae": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "c3008ee73b9b8acec87a": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "8462916f57701cf2a588": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "6e8b62b5afa7f6e5ccd0": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "e50e055784f90a2b079e": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "d526440f680f4a09f63f": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "f4ff02b6ba2fb749777d": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "f9f8046cd8d32ac2cd63": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "91425fd58b8d71a5d059": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "9b3b4a1b5851678ce7c1": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "3644aafd34c2bfced001": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "6fa9df6ff35f9cae0516": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "c98e4b68a56889e1c558": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "13d8e79b5d4de31a878d": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "6fabb78c09baf445b150": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "35e0da8902d8a0587150": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "32093e32ba98f67b14a9": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "59bc235e8dddbf83edbc": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "f5405a8e38f610c9e377": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "ad0e0528e4b34170caea": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "1bbac281ba513891e598": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "38072626bdccaf6d8e10": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "60a12ed067bb69deb46e": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "8bf1340e3e79af1d3ccf": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "79f74d7aa3aa0d611208": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "e15162cff66fdc3555e9": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "61112419b55bf83b9893": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "1819557b04058826e7f1": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "7325b64efcc09ae92f5c": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "92d8a37e2b08364e5edc": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "3e190a62c9ad732d52c9": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "d37829fc10eca0460382": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "d89cbe3c5690457197f4": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "1a920a5080a810b60746": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "8b51b921fa58726bd5af": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "1c41dc77486b7cf86d9d": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "b7928aa3f6d162cc3c41": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "5c83ba986a85d5b96b69": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "0b52d64322d1ac334897": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "750daed88d0c95f2ee42": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "f6fb33b00c5bb69ffdcc": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "9c764769f332cc8cf4d8": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "0eb5a5cb4cf048cb4527": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "ce1cc13914b13ff579a3": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "4c80a5971b8a91c9e975": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "548f9ae6b138b78f7d01": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "8f6ac74c881f31e1c640": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "a04c7d5d0edfcc88726f": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "042fffc65253b7182d1b": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "bfb8f6456793a3cf0ff2": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "0198f06f7c03ad7ccd1d": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "dd2dfd66fbab5e43e946": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "3c6a77f64d2f67472b4c": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "9430570aa42e46e56cc4": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "f03b0cf2cde605db60e6": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "d54144191a4396e71c0a": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "c60c03d8bbfdae518d1d": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "8d40c9a0e9864790d4ac": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "6cefe74c85eff54ce8b2": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "5e5b1248374a44585fd9": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "1d20787d86a5ca316b51": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "01462638c51d867f44e3": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "25a528e5e2e4186028dd": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "4e5abba58933451fa4c5": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "5d23fff6445a4fd441be": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "7e01656a907ba011062a": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "95045f09478b659178d6": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "a579654e2961dd131eda": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "1834574af6ebe13d4f18": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "5043cffb39c5dc1f2eb2": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "1001ebde935ea07045a1": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "a5321dc155913efcddc9": {
+  "fit": true,
+  "warning": "없음"
+ },
+ "7b9a2e0ce4840f51b860": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "4a5fc993be7125eaaaa4": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "c58f13393c38e0475490": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "5148e09d78ba835ca92a": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "699b53d0370f7d9e5eb3": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "f0068fc5e745d6777e5c": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "ff7d1efdb7df84d8a183": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "61409f4d81bc1ed43d13": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "95de209ded9442a4d013": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "daadcbe8e92e0d55f52a": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "f99c7552a04237a32aa5": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "cd8818c46a67b69d2962": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "163bd8e36fc1f72a5857": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "472b938c94b10cb62aca": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "10f673aca37cf26ab8b3": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "9cb5a6ff08eafffe96b1": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "88df4690c55f81913742": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "7c6c1fd5b04c3276e8af": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "546ab7098c83db02c0e7": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "e787c3e35998184628c5": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "17bf8ea30c70be7791d7": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "54a14b2951343702fb7e": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "7200c0cf8f8ba1d78a03": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "c5540e9e2c3e0538f2e9": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "06d0f448edfad85e7359": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "cdf3cd5d652e8e26c1d2": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "35a0da51fa3e5f217af9": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "ce4938fdc9f3adc8f093": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "97d8189f1ef6b5ea73b0": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "dd86726eba5fd2849252": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "b58f66f171363cc0d34e": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "aba97b5eda5a2bdf47ce": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "ef51b93dd358e472806b": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "4ac333aa3dadc7bc2e5a": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "1a338a39e544017fd6c1": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "46446b9021190696176b": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "cd4f576cf44b576b2461": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "87213c6ee83dc576d589": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "49f416383fb8687dac1f": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "8cf6602c575a068f1ec9": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "81342c9577f00be5f4fc": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "f5ac56b4fcb7d042f063": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "2a9eb6a548cb2842e88f": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "aa7324a4eed6db23675e": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "73f8bfc351094328a9af": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "71a0cef12ced94350674": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "aec11b3aa70d40ab99c2": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "82d9479545d60652c910": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "523e882c4530461c1865": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "a6316774b2f72f6d3feb": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "3395a11f515e5b31faea": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "a8a33e0ac8621cdb2b7b": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "eb41a2b1a95b2942001f": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "d43dc7bd38cd24c88047": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "b193b1636a8ce3a977d4": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "6da045d0f2fa98ff9e15": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "ad557dafc03afb52549c": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "c12b43ee451ed1bfe7b9": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "b9b46d2d452d5b2c329b": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "8315364e3389fa7c07bb": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "7b8e7708425c550b7bd8": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "5e11c7935ffa57f2579e": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "b3aac7703e9b84cd1538": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "df0f836c3d14dc851002": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "ca3a112900c546069169": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "05933a62c00d09cf2771": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "c4ff35b526fda6406ac6": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "60bb084c82284a7ca584": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "d719d401c57df080893c": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "57ad2b55667efb4dd52f": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "f26fcf7b091289572576": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "016e3adcfdc3b19a3703": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "ed037d4306c6f837af5c": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "7e5146b772df96d11808": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "3359b3f5f6ce15058ec9": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "39ca7bec9d7cc2844a2b": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "9fdfb7b5c0c64b06afcd": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "af6a79793fbdddab8fff": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "281ef5a396f5406807e6": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "d27053835440eef4fa12": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "7d4d49345acf19c95fc8": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "b380ff024b19ac8d2611": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "44f34c94697e71ce0365": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "d5ba8d0e8554df7fc8e5": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "c8b4a9ae04438f0725ec": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "3db229036771a866e60e": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "d0c37882a67cab4fd9c8": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "382049585f8bdb5666c8": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "bab91efd088afd33022c": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "227b1439f01db9d2ddfb": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "718e80c4881101e795ed": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "b8ff1354cc70524ac0c5": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "e536b5419ad75ae716af": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "b8fe3aebd220458b9f47": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "50cd2cba0eccecabbaba": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "e67be5a6d4ab6babc974": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "5aad9903003a6707c282": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "d7a0e28d070c3879cfce": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "4cb72fa65bc372277f6b": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "ae304e8c8873a8e110e3": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "05e911e8a8c6291d7cb9": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "cd56ce126b4ff0fd07f2": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "8ef7e568e2425702513d": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "e4286adbbfd484b39015": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "a71d590a8f7c70ce332c": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "7ad5b0e62fc55e4b64f1": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "650c5c06459ddeb27d24": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "11e00e5d85dac7058c16": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "0eeec2dfe6b0cb02e49a": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "af53ad3b88ab290df8e6": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "c5940a5c6b61ecfea856": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "432332d52e66cea61226": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "b595d3a6481c83871907": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "27bcb273778927657962": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "0b26491d7e16c3d4dc5e": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "821f1eb3f00eba758d25": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "a1c865bdad3927df1a39": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "56431a8f881ee4a4dd69": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "8c66aca32ee50a1c1a5b": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "fd923feb07c5acde5536": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "1065c0423e27914a51ab": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "c0c488e789fe76b2dc9d": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "12f4efb0f5b494180515": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "dcb5b27410e9253882c0": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "aef0d2a705b6e17be378": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "e3a875b8776a5743c963": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "23a93031a70f81fadab5": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "7f9a37dd025f8f32138f": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "41b869fdcadf38938618": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "2ffe482f973a4228f882": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "9f70b50473b69fb59ef8": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "640e888b5df085968b60": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "501855abb2cd34039d8d": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "329bc5de2ea51291c4c0": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "023cf7d94c8b966d6f99": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "538dd6afdefe071c3dfc": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "f2a66a468726d31b98d4": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "4b560445495f6161db43": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "8d73bc15f94bbf84461c": {
+  "fit": true,
+  "warning": "없음"
+ },
+ "8b8e52010a1113a5b1ef": {
+  "fit": true,
+  "warning": "없음"
+ },
+ "c168eb4167a000aa0236": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "3c732f9230a57373b18d": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "0291461b3494ed847042": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "f36885f5db84b28ffbb0": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "da2c615a4457e68d99d6": {
+  "fit": true,
+  "warning": "없음"
+ },
+ "acb8274bd99adf9b5fdf": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "7249adb6cacfd2fdc2df": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "22ac75bbee24b83fb5db": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "0c0a9d321641358d35a1": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "6301c15678bc3d042cf8": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "adcddcb8c83cc88614b7": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "3f763717e425bccf238c": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "a582cc4a467cc1f1c5aa": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "2289cf137ee29469211b": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "389a83753fccfe66c600": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "7ba2a3c288394b41e180": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "6e2459e356884411dc25": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "faef31c1e4f65ae73842": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "868b4215c215575d9fc5": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "95a69972683c4cc364ad": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "f147c751d7178e28bcc8": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "7fc2ff24273eca008ec9": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "bb114291be494f2366ef": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "2acaac1312ba101505f8": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "b9092ef85f37979b00f0": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "9910464b7dc4a1f5f86b": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "2031e042f2e2784c285c": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "e9c6c2c97508352adb87": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "f5d241c25e604626a4eb": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "95f2d834de66bfc8c661": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "1f8fc520152e1f086b95": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "d53ac0a975e7323855d0": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "11bdaf71c49016d8a67b": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "be48642333ecbe4ae168": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "90398e435fd91454444c": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "c1a06d7f8ff3a46cc77e": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "ae4b3fd27eb6fb1e372b": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "1639c4ed18b78b7e913b": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "fb02322d3763def04ee1": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "ccb39db9983696f531ee": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "cd990d9f905bc6973d72": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "875be67a33e86339b04d": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "a9426196c83bbcf468ab": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "12b8f527ea5400e992b5": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "344de57296e457a76305": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "c30ddc3a3370526acb34": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "b018f54a36d4fe8de4c9": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "ac06cde2f1a42b6d25e8": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "a66e09123be06443916c": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "7612d7f1f50d57a59f62": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "43f02a331008e6d8388a": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "f44de4e79ac1c6b58339": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "733990141a0b7b8906fd": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "d27819995b7da49668d0": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "5184308ab52baf3fc82b": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "e1135b5c1e5b92c499b7": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "bceb2e47f7831f6ed498": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "01507f746c6291048514": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "b04686e6a1a63c7ce880": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "afdc4dc6a0e0a737684f": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "b8952accb9c1ed1f6761": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "c1b2b73a392a381a735e": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "f594f62152098e0cafc8": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "51c0fe0bc76e7619462b": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "39a423d05235b4eb57ed": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "25b93119b4af37bcae2f": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "9241df9203fd0b1c3571": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "92f721e4a66a580d1bef": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "0c30c0663c8e252147e1": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "e64a6baa514b75e538f4": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "8c0e57e5ed243b96dda0": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "83faf74462c69e28919e": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "785f80f9dd2227c6f8c4": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "6edf08649457405efc68": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "1a5de9545803ac8836c9": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "515bfe70abf941241e21": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "59756c51f10a34d3685a": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "e7a6f2064ef7dd743069": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "e520decda76ee09c3ff5": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "d664f6a1ed25af42eb26": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "6ea3ddb47574fc678a80": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "902f93fd11c7f28b6f88": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "747b942cadc71f0f08f0": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "d1f2057ec156d543dd1c": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "68d108c1eac6289136d8": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "6fb1c3ec1f2dc5b7b566": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "8ae517d1698a3c90c8b6": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "a0fc02b9e40546cfce18": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "a736e6123a3c762fce73": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "aeaa5c8050a5d9975c65": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "15604f6012caaa93340c": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "cfaf41066c1cef47415f": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "e28e096e4e8557bc6fe4": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "45c013a571b2bd4a333b": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "794a939c1570e45fb6a6": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "e8c318b6f0875a31b2df": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "af31ab82d50000bea12a": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "22d594442cec35b56b00": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "b860a1f6995332d1d080": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "0073bfee061d093d40ed": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "03ac73d0bbda3e8b6718": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "efb89c6d57dd7ba24f33": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "690ca05b2b2756b04061": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "a2be5ad6761212d78601": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "85c4d51869d8b43e7a7a": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "6349303a907b0e6185bf": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "dac00bc3525b912ba87d": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "89651debe5c20f8aaf9f": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "832601bb990ca10c5bce": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "ceb750f1fe1c7e72b0ad": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "131ff16c0df3cc859755": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "da7869cadf440c6d3ae4": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "ae8e38d61c9e854dd8a2": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "003df2a134702bd00b3c": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "e7551236a732d1df9959": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "c4294eaa095af59c145f": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "bbfaf369b017999337f1": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "c979f6c71764f9ea1eea": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "fbe20a311a66b87f51d5": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "2336eb3094ee93c1412a": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "f4df18d565d556a51b23": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "fd7b3fbf4c168aa8ce40": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "751f0cc338a4653390aa": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "b9d29daf87c732b2bfc5": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "222edb0c6f4a7515b5ad": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "ce3b83d99041f1885547": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "64011bf6710a07b905e9": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "7db396cdbc6c9786f894": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "177575f5a36bf2fc0a1d": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "74c53b84ccd8e31ace8e": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "76f3f0b74de728f607a2": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "4cebc7e4f2621f938e78": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "b28c376927a9d79ad40a": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "3b8bc3b95b9be43dd54b": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "a8e38437a8ef6a774ce7": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "299df55d82c74ba8aa85": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "ab37e327ce93106b393e": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "3ff6cb5c494aecbf6773": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "734b031a34b8d5f2dcb3": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "87b2b6bea70e04d92598": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "67019270150db3ac066a": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "1614808ca62734d871e8": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "e11e53c49d26c466bf81": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "0bdced98d1b77ccd37ce": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "f1bdf29c78564b82726c": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "f2523162b6d52e34a82e": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "da36a6f3c9e57eb51210": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "f626964f1a181dc54fa9": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "fcf0e012e321d845dfcb": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "8df7b802f7e995411d3c": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "d6ea7ad2d07b02f45479": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "2c692e36422f1eb607ca": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "d9d791c3d7d6c6fb9954": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "60e7b42878585aee6986": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "0f8340cc9dc641f02f85": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "dac7ff39ff8e6c0a7e29": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "b89cbb506c6b6562a21e": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "31edb987f67b015a8108": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "73273e916178d191a6bb": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "a6eafc58dfc0584043ad": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "96c68d8a045bdeee6036": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "41e20ec17beb853d77da": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "ad392b6304ef2f9b5dd8": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "8770c775a30f936af5b1": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "d0de00e0318f89f6060e": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "40eb54fd5f2709347a62": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "c2466e5ef329933371a7": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "ff8ff73c32e8b53f4149": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "a5cf1862ec6d78f40126": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "da0dc95ef847b3edbf9a": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "0f5a2841283611339932": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "d29a8967a61aed6ad2a9": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "709f4dd73f2583c2efec": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "86f9437881b654294379": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "c60f4099bff7fc01eba9": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "3d8d86deac23f72e79c3": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "b7bc8dfa673c98c89e23": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "f82621cf6b211875c0e1": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "61eba56050b4c5c951ec": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "dae8118fbdc20f696b75": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "0717232b1dbe62ca4002": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "4d47b9a3e5e16b78a574": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "64f4dc859ae5b4299ba9": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "ca0d0c99f7635447ad4d": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "ed719eb46f0a36436461": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "26e99bd883df941a3f8e": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "597983102cfed8a0c4de": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "b1ecdf9570affe9e7272": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "1686813c229c04002b7e": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "083e5a01b695f4cfdbf8": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "78d44ca2c163b4004f6b": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "a7e41fabd8a6b6e9af8b": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "01b8e5c9bd9124835d54": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "92b9e4c11d88958d5d24": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "56629d1c547a538e9479": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "c5e6f8713c9b82e65fda": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "aa20cb2fb9ab5bdac5cc": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "0dbb9275657ae2609b2b": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "9bf709777fbe960362c7": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "b40810e1b2a283dfe654": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "77d0134ec3992a604eb6": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "b9b40727b7b1c8a61ade": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "9fc9313fe572aea24c22": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "9073ec5ba4f79be91900": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "037c3e108364e205cb71": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "34f8261888f648c2abeb": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "ba699c33db3d1ff75b5b": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "b4066c315ec635ccd55d": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "241e01b4b6778e621d2b": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "4c2b1a3f93913e3c8bde": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "0b66963c2ecc98647826": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "5c526c12cb4f8d22f148": {
+  "fit": true,
+  "warning": "없음"
+ },
+ "a259612425a1990a5660": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "ddac990459528f93ebf7": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "6fe1841ee25e929ec595": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "284ad17ad2952bd26d89": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "53b29c8cf8e01f933f41": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "40e3322fc75b26ca32c3": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "0aac42524478d8acddb7": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "1f6e91cd3566544e358b": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "57eebc79558416b00261": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "c906ea93c29ac6e1406b": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "841419742073ebdf42ed": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "e5b72d808aeb41f0d7ca": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "08240d64ab586d19704d": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "a533bdd07a3381babb07": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "0279321fe13416ae0b93": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "51dcb956a47240e03c27": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "4af0de682f4e99336b9f": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "4866470136b5cc82df63": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "f9a46e9630cf08b077f7": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "9c35d093a00c8368d280": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "7dd120ae8488b6d8d2f2": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "43b786ba769f07e24958": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "f621ee586ce169d5b702": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "3e77373098298d95afcf": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "5d719751df505bdb535c": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "0278eae905c8b2ae366b": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "e82a3cdf8b18220b6c78": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "5ca73db9159546b00e01": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "23c553a2d9b1fc78f4a2": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "64c3d782945ef10fec4f": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "8c2ff7e3ff336b644c60": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "a89c61f5c0d9987e13ff": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "9340106223f6c4de9be7": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "e3e3127b080a511ba5f0": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "883df4fda30879073334": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "83c46b689a75f1efe9f8": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "18f8c1c9cd88d4f9c717": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "5296fbb2274054f8f4d3": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "2100399eb6d55446a15b": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "f5fdb337fef7f6ddec1c": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "84ddf0fd890c2d2e0d2a": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "bac2e7abab6ea3225843": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "ee05c3aa0b5c3d32f6c6": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "ef0ab237e410bdf0e42a": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "77b0bee2eb0e5a05b6a4": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "aa0d00a15f3410b4d222": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "3409b1cd8315abf3ec27": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "be49984fcfb853f13c00": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "3ba4e69d68c9143856ae": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "8836b7998f1d1d29a9ab": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "9949ea47fecf2ae3df2c": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "32d0e9928ddaac6684e3": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "b58c727983066c47f515": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "ca2990e203e2ed5c4d92": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "d8dca951600e2577f607": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "11ea971c1423876f5647": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "562b65e94d043c4c57ae": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "cc6e4b0701d2f133b2fb": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "854a8ede583358b74380": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "fecb0b0400513cc8863c": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "2a56ae2d1066b78f218c": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "291165b6fa12c2c5ea05": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "e987c867e9f9a2b6c160": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "a0936b8d802b4b244c2b": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "a02a4d0eb5ec00a2cc5d": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "57fefeec4fa76f25bbd0": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "e30aec002e2e4e056e7a": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "eb2fb29931c2fd147a02": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "f9ff22159b0e249a643a": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "1a562250c9ad3a392a63": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "0f013f7eca26bae2d5d5": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "de9f92e566845a42409f": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "0b213cf5091e4fd98ec5": {
+  "fit": true,
+  "warning": "없음"
+ },
+ "4d5bc678c27881b7faa6": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "5b4cf2e92e0d85fd247a": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "b5c29d2ab188e41678ee": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "66eee8076dcd4c3e35fd": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "9ab5f4e278e466d4dc5f": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "da9957098d87b1322340": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "f817898609fa3286406e": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "4bfc3ad8211b40bf8bb8": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "65261feee73855aac0a5": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "e6b5f33f92ba061fb53e": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "10cdb511159a98e54351": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "e93cd53faa1506dd15af": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "e76ab360758537574f48": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "8861c4f5bcccf58c9257": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "3070cfb8c99e2836d949": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "559d1ebff2eeff2eefef": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "a6d315289ab2f8e8be41": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "be23a01abdde116d17b2": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "c60e8009103e889052cd": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "c39f9fd7fefd2028767f": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "d88bc61c9a6634012fea": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "2f6af23da1e35c824ed6": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "6555aa45a24f86e129a7": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "f427a46c1a7e9fa4f551": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "e3e76243c7868809998b": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "b7d106cb5d2d58bc0f56": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "8a85e2985b51f3fae139": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "11017a486f70fe6ef8ce": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "6b53784b54de85db67e1": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "674a698b4e09358a5270": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "7fc1bf364ee8327b3206": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "e396ec51f0d92213953f": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "b8863ef98746bec63973": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "a89f512ab002e61b2f1b": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "446771ec5aa46dd6f5cb": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "fa3773b2c60fd0983479": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "f2ebbe7444798b62e980": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "639792c80ad307afdd77": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "cbc3dbe2ae8ca7a7952e": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "0273531312e160c40513": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "53903f041dc73a7f5bc3": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "bf3d681146f685da4bda": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "206e749a109e553f11d4": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "5f2492d6412f9fedb877": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "72af7c04ad41f04072dd": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "7d55ba7e52f41419f2c4": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "567b0612acd228cc32bd": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "f30f8ee20b5075f1e901": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "20b1011aa557651e527d": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "480739a6f8ea87a250e6": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "07fc8e3503050f02d50a": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "e891519edacf0fef6f1a": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "3881fe487c2120742915": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "9c327e612cd0164b1196": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "0ab084a757f7d2cd658e": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "ed020a63f4d4532b1dc8": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "5de08a12b5f255cebd17": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "81c53ede12cefe485408": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "6921581e8dfef99cf2ea": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "b1984de9bb036175dd72": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "33ccb9e20ab28dff4732": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "3a4779a4d749e6519ea5": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "f5f348787eaa4a77ecf7": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "3152a8665ebec290dea8": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "51f0e571d7e0786d335d": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "d461099316938835dbd8": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "df80cd1236a522f1db6c": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "f5837c124518c9976281": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "a90fa21fcf198fe0da17": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "e25ea9864680a0eba276": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "60b2762d23ea16670132": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "6d89c44c4488fbac3601": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "49f6992d5124fb72422e": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "174e6622ffd30b5c9702": {
+  "fit": true,
+  "warning": "없음"
+ },
+ "a29c61418d6f73cf4538": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "9778874115e54ba0f1d4": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "63d889e37ef46219e07c": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "b75fc1d070f29fa819c1": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "ee1df5ce0c5bf0ef49c2": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "ea87881babc0e33f9e3d": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "5539f47a97e882fffeb6": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "06c76e28e220758d93ca": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "76a8c9cc266feb473fd5": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "074369479a1d341204b8": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "162e61036cbae5a5ab45": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "3c3e7bb1a64105d7cd8f": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "5e614329fca19da99cc3": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "29ccaec2b76a05c191f1": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "eeb4cb10e5f2d80d8d93": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "e3e8d3486fd152e8c9a0": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "fc9108598aa79135700e": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "68f9df18b4de76880d9a": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "c6c046afc862c6165f64": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "8ad43e1590b0a7bcefef": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "1996f933fd543f52ff37": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "035fc494bf036a00ad06": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "8c2989703fe04591f754": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "fe2290560ffcf6e428dc": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "1d88e900d848d0c98ebc": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "b009451cdd91e9d9651f": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "de8f3870c349568ee80e": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "32bf1b31fc1954c00502": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "a0dc8adebd0d38b34d4c": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "835bbdde884ca350d875": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "9c1c1c4970ee6c5e1534": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "376e98d9015d4ec0b8bb": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "1579f5e18ef68be2a2d4": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "31a159cf087270b0d035": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "66e81446aa20359cd822": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "e65fa734dd697ed11e8a": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "f403a604084f1edc0c5f": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "a5a5a5d2286294dd5409": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "e54e9559ea71e31e7657": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "ebf9fd5c894af4678897": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "db2b3d057a0d245e7d1d": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "1a81ccc6cac574ee4641": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "903c9980a089812e7fdd": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "f9f760371fd2fecffef1": {
+  "fit": true,
+  "warning": "없음"
+ },
+ "f21f3aae008d3dc15986": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "9222c497217a6656b8de": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "e66f6edf7a85a8015fee": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "552bf514d331ad08f29f": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "08cf0fe4e82f6cde0871": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "83dedfd6cb1ea6d904bb": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "862dab71cb56753bc912": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "ca59b47c376fe773019f": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "b1e068cf5e864370385b": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "7f91049c8ef18a064f0e": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "c9266be8be2cd7c43a2e": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "6e3e66495fa69b04a664": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "fc48fa9c8cfeff20f06c": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "7eecc93550abe19f26f3": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "fe232371c8e2313101c0": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "04f8100f6044df99f189": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "5ff000694914228f9ffe": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "8807c0e75bfc9d414b13": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "9f86cebbf2df1ab76e61": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "34de7ccfdd87daaca313": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "c73510a4ab6d4c82b04f": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "fc7e9c44524fa0ddfb0d": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "70ca3206784a1b3666ea": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "9ab744443d9609e40d08": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "8a75daaa3a75afff846f": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "46ad97ebaf601f8e8260": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "6a45bc4545a7e80ddf6a": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "ae3dbd871ef877644e46": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "bc0a293a14c801553bd7": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "8db37ba3f9c0afb02a2f": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "e08966e0947c9c21c413": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "4549b37b7fd40185ad34": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "957fa039db20ae907e6b": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "9adbdae3fcb6ec950679": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "6a92a8ed882c24dfc63a": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "1967bd0385519d2f5988": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "459ef038377e0768421f": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "8cf41e4367c1e9772378": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "7d9672e1f34cdbe68a20": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "878f9fdb9621e24f4e81": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "e9481e6a8161efb41eb6": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "d6728c33d556dded2d81": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "3b37d1790e1e562439a2": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "748c3d1ca2aceb6533b1": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "bc529e1f08c5da91cbe3": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "09e674e4b11de06c9923": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "6f710c58cf5c127a3364": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "3aef8ee28244389e814b": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "2b7f77fdbf7ae4386edb": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "df881c737a36a4560a88": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "2185758e76275b854d88": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "7d2bbe5338a3c7155bed": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "13dc94b1f726d80f06a0": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "fa27d7a97a150fafe634": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "6f2aed331cb3de111eee": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "4fd1b792f213f7f6d3a9": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "4c2b976f065817d715dd": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "0f3ca1833a5984489b7e": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "9dc9a31d577c53f612d2": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "4936efea30f72dbe7163": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "ab3b955570ae77bc380b": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "a1f1d070cd48278f0751": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "3c47542e269d405caefe": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "559244ae826d9a23db83": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "6c4942c577b64e4247dd": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "bece2aaa06a34a06aa8e": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "5044575470b079fc3c26": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "93c64406d03a6af3e084": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "e7f1401b79cd12741daa": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "6797e819d13dca063e4f": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "38ff2803b064cf99fad7": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "d427a6e0ad6fd69211cd": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "f55ad80511a6dfded742": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "ae73bcbbc4ae27eea21d": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "695d3b0618676ff0d02e": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "a332b3222136cab4a4c6": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "e1f07ba28fb925260091": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "d128ba2e2fa7d09d06de": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "ad023cd59883c9f6c330": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "345e5ff3098ccc877eb6": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "d3803d327d30504d0dc5": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "159dc64f8886dd6f8eb3": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "3599d0bc856308883432": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "ec216000b73f4612e5a4": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "cf8b26fd11ad30c37654": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "4ea5a1c3bbf188bf2f8a": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "99209e160f1437d8f591": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "fb85def500010f8ea852": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "21f4db05db938fcf06a2": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "92cfbd99163ab5930703": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "a5e0a2a57955bfec15f5": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "ab11ae7aad7e56d34758": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "e3c2818ac2690b8eff12": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "06bdc18a6910688dfcaf": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "7c94a0162f23e280c2a8": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "e24fcde9e81fe6b3ce74": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "256487af36eaa731ab8c": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "be709b291b38db3f83d7": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "4e0c5bf9d23781ca84c3": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "e2fea8d88011d889f964": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "5ea0fb4d2d12f454b008": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "2cfc91429da095271d53": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "4b3790293926435cd3a8": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "9127331aa413aa552e54": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "12fdc5c26e23221a9933": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "f078c286dff405d2f1f3": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "bc770d5264344f107ee1": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "ab916cb6232eb2977454": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "4602df3b8c8f095d7ff8": {
+  "fit": false,
+  "warning": "금지"
+ },
+ "87269b85c8c5e6fbb9a1": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "0e6b93510e918a5ef891": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "79ff41c2db8d46d5d230": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "89d1cb52cf650795190f": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "b88cb1ed431b46c79aaf": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "434f8be789a0ea6df8f4": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "ba460772f96f0a1a2b9c": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "4768c066e211a943ab91": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "96eaaa9467e5c11007a5": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "9a6b4e7f98df5da1fd9e": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "150242d667346a6dc9bd": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "a59e1dc357283cfc3e79": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "ce3c91b039256e3777e1": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "108b2cb69a0d7cd202d1": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "85f81a9c5c4777d85948": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "ce738e6e11521035afd4": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "f372bd9be3d4bbaf230f": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "54902992bca288f92c72": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "1901a385cac5728b5a7a": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "83d2d2c2c23412768486": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "2d4ecb3b14bf632c52db": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "51b699d8cb9e60f11379": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "f388e351138864d191f3": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "0bdee1bcfb1810ab4db3": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "dc60afb84a65c04d215f": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "76e1b17cb785d2fddc4f": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "93a455d4577cd34f839b": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "1bbf750fcf98f1292cb4": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "c0b1940bdfdd3842b8ce": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "5953681baea6069fa35c": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "b09bf15cf8de75ea121b": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "a21813d6ebd6876bd9a0": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "8007d0a468574d9b9567": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "c42256ac4ef297ae6055": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "6dc8a1d4dff501da8df7": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "474b0628e446b0fe6687": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "898aae6b5f080f7133b8": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "e96430f282d90c9be580": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "202626b4de3d3329b8bb": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "b9b1625df508550f1b90": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "b18f78212a3f1d244bbf": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "1272851e9d3d542781f9": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "d6fd4211b4381184251d": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "d5611a1a70f48f826815": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "446e37432cf9a204f9a3": {
+  "fit": false,
+  "warning": "상의"
+ },
+ "be819820d615646aa3b4": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "9acdc580237a3e1bfa09": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "e2137270cf542b58f946": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "eca9a63ae0731f296307": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "3b67a5bdb452dd45e917": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "b0071b3a28a4cad9c2c3": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "7f81d31000c9702db5f4": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "fa1529447e2913d8082d": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "1a9d5e7fb934a9cfbd13": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "6b08309ecaa57fa91ff9": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "42e064101ae38c9c6734": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "cba456a60e0a986c7f9b": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "bba0387ab6a9e0de4633": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "3878d7b93acc2af4c4ab": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "b794c8ec47a93ee5a28d": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "dc41aa2a2626a9061020": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "0ec7cc008345f8e176a9": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "c39ae267dc5cbd2a17ae": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "284094672521974bfccf": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "0949678a7ac1d47f5bc7": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "30f104718180aba9f9e0": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "ddca3f9ad0892cfaa157": {
+  "fit": true,
+  "warning": "금지"
+ },
+ "9b10b2a22c103d431dbb": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "bff9b7b697fe3c426950": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "b631ffbdc0595f8f2a27": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "1ffb346fa642396f7b83": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "fa18d75ddcfccd6a9c30": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "98e6d4d4dd213b0a97a7": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "32881b5e510b7a169bbd": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "c45dab4a90fa15406372": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "4cef5500e95a4365f05b": {
+  "fit": false,
+  "warning": "없음"
+ },
+ "48204e5e122b2c678853": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "909cbd1e72ae750854e6": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "f804761ba84a269c154b": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "f88de05e25e14c12a251": {
+  "fit": true,
+  "warning": "상의"
+ },
+ "f39164ce131682a9ca56": {
+  "fit": true,
+  "warning": "상의"
+ }
+}

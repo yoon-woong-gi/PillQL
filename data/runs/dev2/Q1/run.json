@@ -1,0 +1,84 @@
+{
+ "config": {
+  "qid": "Q1",
+  "title": "타이레놀 복용 중 + 붉고 가려운 피부",
+  "symptom": "피부가 붉어지고 가려운 증상(아토피 피부염과 비슷한 발적·가려움)",
+  "taking_product": "타이레놀정500밀리그람",
+  "topical_pattern": "바르|바른|바릅|바를|발라|발랐|붙이|붙인|붙입|붙일|붙여|부착|도포|산포|뿌리|뿌린|뿌립|뿌릴|뿌려|문지르|문지른|문지릅|문지를|문질러|환부",
+  "categories": [
+   "스테로이드",
+   "항생제",
+   "항진균제",
+   "비스테로이드 소염진통제",
+   "헤파린류",
+   "항히스타민제",
+   "국소마취·진양·청량제",
+   "피부보호·보습제",
+   "기타"
+  ],
+  "prefilter": true,
+  "keep_ratio": 0.5,
+  "min_keep": 20,
+  "hyde": true,
+  "filter_batch": 1,
+  "join_batch": 1,
+  "join_blocking": true,
+  "limit": 40
+ },
+ "llm": "ollama:gemma4:e4b",
+ "stages": [
+  {
+   "stage": "① keyword_filter",
+   "rows_in": 4728,
+   "rows_out": 40,
+   "calls": 0,
+   "in_tok": 0,
+   "out_tok": 0,
+   "usd": 0.0,
+   "wall_sec": 0.1,
+   "note": ""
+  },
+  {
+   "stage": "② embed_filter",
+   "rows_in": 40,
+   "rows_out": 20,
+   "calls": 1,
+   "in_tok": 153,
+   "out_tok": 44,
+   "usd": 0.0,
+   "wall_sec": 3.2,
+   "queries": [
+    "피부가 붉어지고 가려운 증상(아토피 피부염과 비슷한 발적·가려움)",
+    "이 약은 습진, 피부염, 홍반, 소양증, 접촉성 피부염 등 피부의 염증 및 가려움증에 사용합니다."
+   ],
+   "unique_texts_in": 40,
+   "unique_texts_out": 20,
+   "note": ""
+  },
+  {
+   "stage": "③ sem_filter",
+   "rows_in": 20,
+   "rows_out": 6,
+   "calls": 20,
+   "in_tok": 3120,
+   "out_tok": 220,
+   "usd": 0.0,
+   "wall_sec": 22.5,
+   "unique_texts": 6,
+   "note": ""
+  }
+ ],
+ "stats": {
+  "ollama:gemma4:e4b": {
+   "calls": 21,
+   "errors": 0,
+   "input_tokens": 3273,
+   "output_tokens": 264,
+   "sum_call_sec": 24.7,
+   "avg_sec_per_call": 1.18,
+   "avg_in_tokens": 156,
+   "avg_out_tokens": 13,
+   "usd": 0.0
+  }
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "config": {
+  "symptom": "피부가 붉어지고 가려운 증상(아토피 피부염과 비슷한 발적·가려움)",
+  "taking_product": "타이레놀정500밀리그람",
+  "topical_pattern": "바르|도포|붙이",
+  "categories": [
+   "스테로이드",
+   "항히스타민",
+   "항생·항균",
+   "항진균",
+   "국소마취·진양",
+   "비스테로이드 소염진통",
+   "보습·피부보호",
+   "생약·기타"
+  ],
+  "filter_batch": 1,
+  "join_batch": 20,
+  "limit": 30
+ },
+ "scheme": {
+  "name": "binary",
+  "consult_as_warning": true
+ },
+ "llm": "ollama:gemma4:e4b",
+ "taking": {
+  "name": "타이레놀정500밀리그람(아세트아미노펜)",
+  "ingredients": [
+   "아세트아미노펜"
+  ],
+  "warnings": {
+   "바르비탈계 약물": "상의",
+   "삼환계 항우울제": "상의",
+   "알코올": "상의",
+   "와파린": "상의",
+   "플루클록사실린": "상의"
+  }
+ },
+ "stages": [
+  {
+   "stage": "① keyword_filter",
+   "rows_in": 4728,
+   "rows_out": 30,
+   "calls": 0,
+   "in_tok": 0,
+   "out_tok": 0,
+   "sec": 0.0
+  },
+  {
+   "stage": "② sem_filter",
+   "rows_in": 30,
+   "rows_out": 4,
+   "calls": 0,
+   "in_tok": 0,
+   "out_tok": 0,
+   "sec": 0.0
+  },
+  {
+   "stage": "③ sem_extract",
+   "rows_in": 5,
+   "rows_out": 5,
+   "calls": 0,
+   "in_tok": 0,
+   "out_tok": 0,
+   "sec": 0.0
+  },
+  {
+   "stage": "④ sem_join",
+   "rows_in": 4,
+   "rows_out": 4,
+   "calls": 0,
+   "in_tok": 0,
+   "out_tok": 0,
+   "sec": 0.0
+  },
+  {
+   "stage": "⑤ verdict",
+   "rows_in": 4,
+   "rows_out": 4,
+   "calls": 0,
+   "in_tok": 0,
+   "out_tok": 0,
+   "sec": 0.0
+  },
+  {
+   "stage": "⑥ sem_classify",
+   "rows_in": 4,
+   "rows_out": 4,
+   "calls": 0,
+   "in_tok": 0,
+   "out_tok": 0,
+   "sec": 0.0
+  },
+  {
+   "stage": "⑦ group_count",
+   "rows_in": 4,
+   "rows_out": 2,
+   "calls": 0,
+   "in_tok": 0,
+   "out_tok": 0,
+   "sec": 0.0
+  }
+ ],
+ "stats": {
+  "calls": 0,
+  "errors": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "total_sec": 0.0,
+  "avg_sec_per_call": 0.0,
+  "avg_in_tokens": 0,
+  "avg_out_tokens": 0
+ }
+}

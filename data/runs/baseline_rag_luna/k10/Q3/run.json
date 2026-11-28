@@ -1,0 +1,21 @@
+{
+ "query": "Q3",
+ "k": 10,
+ "question": "아스피린프로텍트정100밀리그람을(를) 먹고 있는데, '부딪혀서 생긴 멍(타박상)과 부기' 증상에 바르거나 붙이는 약을 쓰고 싶다. 함께 써도 되는 약은 무엇인가?",
+ "stats": {
+  "calls": 1,
+  "errors": 0,
+  "input_tokens": 9231,
+  "output_tokens": 179,
+  "sum_call_sec": 2.4,
+  "avg_sec_per_call": 2.44,
+  "avg_in_tokens": 9231,
+  "avg_out_tokens": 179,
+  "usd": 0.001
+ },
+ "wall_sec": 2.4,
+ "prompt_chars": 13219,
+ "llm": "openai:gpt-6-luna",
+ "num_ctx": null,
+ "truncated": false
+}

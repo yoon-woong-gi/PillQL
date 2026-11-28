@@ -1,0 +1,262 @@
+[
+ {
+  "item_seq":"201803016",
+  "name":"목앤탁인후스프레이",
+  "ingredient":"수용성아줄렌,세틸피리디늄염화물수화물",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201500199",
+  "name":"목앤스프레이",
+  "ingredient":"수용성아줄렌,세틸피리디늄염화물수화물",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"202101212",
+  "name":"아프모겐큐인후스프레이(디클로페낙)",
+  "ingredient":"디클로페낙",
+  "category":"비스테로이드 소염진통제",
+  "category_all":[
+   "비스테로이드 소염진통제"
+  ],
+  "verdict":"금지",
+  "verdict_conflict":false,
+  "matched":[
+   {
+    "substance":"다른 소염진통제",
+    "level":"금지",
+    "conflict":false,
+    "direction":"정방향(외용제 라벨)",
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"다른 소염진통제와 함께 복용하지 마십시오."
+     }
+    ]
+   }
+  ],
+  "warnings":[
+   {
+    "substance":"다른 소염진통제",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"다른 소염진통제와 함께 복용하지 마십시오."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"202007611",
+  "name":"후모레스액",
+  "ingredient":"카르복시메틸셀룰로오스나트륨,D-소르비톨,염화나트륨,염화칼륨,염화칼슘수화물,염화마그네슘,인산일수소칼륨",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201802109",
+  "name":"그린쿨인후스프레이액(포비돈요오드)",
+  "ingredient":"포비돈요오드",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"방사성요오드",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"방사성요오드 치료 중 및 치료 전후에는 이 약을 사용하지 마십시오"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"201507140",
+  "name":"1.포리비돈인후스프레이(포비돈요오드)(바닐라향), 2.포리비돈인후스프레이(포비돈요오드)(청포도향)",
+  "ingredient":"포비돈요오드",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"방사성요오드",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"방사성요오드 치료 중 및 치료 전후 환자는 이 약을 사용하지"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"201600528",
+  "name":"쿨에버인후스프레이(포비돈요오드)",
+  "ingredient":"포비돈요오드",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"방사성요오드",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"방사성요오드 치료 중 및 치료 전후에는 이 약을 사용하지 마십시오"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"201507217",
+  "name":"1. 포비딘인후스프레이액(포비돈요오드)(바닐라향), 2. 포비딘인후스프레이액(포비돈요오드)(청포도향)",
+  "ingredient":"포비돈 요오드",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"방사성요오드",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"방사성요오드 치료 중 및 치료 전후에는 이 약을 사용하지 마십시오"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"201401964",
+  "name":"베타딘인후스프레이(포비돈요오드)",
+  "ingredient":"포비돈요오드",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"방사성요오드",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"방사성요오드 치료중 및 치료전후 환자는 이 약을 사용하지"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"201605095",
+  "name":"이누쿨인후스프레이액(포비돈요오드)",
+  "ingredient":"포비돈요오드",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"방사성요오드",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"방사성요오드 치료 중 및 치료 전후에는 이 약을 사용하지 마십시오"
+     }
+    ]
+   }
+  ]
+ }
+]

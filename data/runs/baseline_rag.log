@@ -1,0 +1,16 @@
+  [Q1] k=5: safe 1, warned 0, 1회 4046토큰 8초
+  [Q1] k=10: safe 1, warned 0, 1회 7053토큰 14초
+  [Q1] k=20: safe 6, warned 0, 1회 12875토큰 28초
+  [Q1] k=40: safe 2, warned 0, 1회 24166토큰 58초
+  [Q2] k=5: safe 1, warned 2, 1회 5433토큰 13초
+  [Q2] k=10: safe 4, warned 6, 1회 9332토큰 22초
+  [Q2] k=20: safe 2, warned 6, 1회 15946토큰 39초
+  [Q2] k=40: safe 7, warned 5, 1회 31437토큰 80초
+  [Q3] k=5: safe 0, warned 0, 1회 5484토큰 11초
+  [Q3] k=10: safe 2, warned 0, 1회 8928토큰 19초
+  [Q3] k=20: safe 1, warned 0, 1회 17092토큰 37초
+  [Q3] k=40: safe 1, warned 3, 1회 30541토큰 74초
+  [Q4] k=5: safe 0, warned 0, 1회 5481토큰 12초
+  [Q4] k=10: safe 1, warned 0, 1회 9774토큰 21초
+  [Q4] k=20: safe 1, warned 4, 1회 19519토큰 47초
+  [Q4] k=40: safe 0, warned 0, 1회 32767토큰 83초

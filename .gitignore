@@ -1,0 +1,14 @@
+# 비밀 정보 (API 키)
+.env
+
+# 파이썬·OS 부산물
+__pycache__/
+*.tmp
+.DS_Store
+~$*
+
+# 측정용 임시 캐시 (scripts/cold_cache.py seed 로 다시 만들 수 있음)
+data/cache_cold/
+
+# 과제 안내 PDF (수업 자료)
+Assignment3_SemOp.pdf

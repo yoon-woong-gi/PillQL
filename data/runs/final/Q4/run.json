@@ -1,0 +1,374 @@
+{
+ "config": {
+  "qid": "Q4",
+  "title": "이부프로펜(부루펜) 복용 중 + 목이 붓고 아픔 (목 스프레이)",
+  "symptom": "목(인후)이 붓고 아픈 인후염",
+  "taking_product": "부루펜정200밀리그램",
+  "topical_pattern": "바르|바른|바릅|바를|발라|발랐|붙이|붙인|붙입|붙일|붙여|부착|도포|산포|뿌리|뿌린|뿌립|뿌릴|뿌려|문지르|문지른|문지릅|문지를|문질러|환부",
+  "categories": [
+   "스테로이드",
+   "항생제",
+   "항진균제",
+   "비스테로이드 소염진통제",
+   "헤파린류",
+   "항히스타민제",
+   "국소마취·진양·청량제",
+   "피부보호·보습제",
+   "기타"
+  ],
+  "prefilter": true,
+  "keep_ratio": 0.8,
+  "min_keep": 20,
+  "hyde": true,
+  "filter_batch": 1,
+  "join_batch": 1,
+  "join_blocking": true,
+  "route_policy": "inclusive",
+  "limit": null
+ },
+ "scheme": {
+  "name": "three_level",
+  "consult_as_warning": true
+ },
+ "llm": "ollama:gemma4:e4b",
+ "extract_llm": "cached:claude-opus-5-5-session",
+ "classify_llm": "cached:claude-opus-5-5-session (없으면 ollama:gemma4:e4b)",
+ "taking": {
+  "name": "부루펜정200밀리그램(이부프로펜)",
+  "ingredients": [
+   "이부프로펜"
+  ],
+  "warnings": [
+   {
+    "substance": "고용량 메토트렉세이트",
+    "level": "금지",
+    "conflict": false,
+    "mentions": [
+     {
+      "column": "사용상 주의사항",
+      "level": "금지",
+      "evidence": "항암요법으로 고용량 메토트렉세이트를 투여 중인 환자"
+     },
+     {
+      "column": "주의해야 할 약 또는 음식",
+      "level": "금지",
+      "evidence": "고용량 메토트렉세이트, 다른 비스테로이드성 소염진통제와 함께"
+     }
+    ]
+   },
+   {
+    "substance": "다른 비스테로이드성 소염진통제",
+    "level": "금지",
+    "conflict": false,
+    "mentions": [
+     {
+      "column": "주의해야 할 약 또는 음식",
+      "level": "금지",
+      "evidence": "다른 비스테로이드성 소염진통제와 함께 이 약을 복용하지 마십시오"
+     }
+    ]
+   },
+   {
+    "substance": "저용량 아스피린",
+    "level": "상의",
+    "conflict": false,
+    "mentions": [
+     {
+      "column": "주의해야 할 약 또는 음식",
+      "level": "상의",
+      "evidence": "저용량 아스피린, ACE 저해제 복용자, 리튬"
+     }
+    ]
+   },
+   {
+    "substance": "ACE 저해제",
+    "level": "상의",
+    "conflict": false,
+    "mentions": [
+     {
+      "column": "주의해야 할 약 또는 음식",
+      "level": "상의",
+      "evidence": "저용량 아스피린, ACE 저해제 복용자, 리튬"
+     }
+    ]
+   },
+   {
+    "substance": "리튬",
+    "level": "상의",
+    "conflict": false,
+    "mentions": [
+     {
+      "column": "주의해야 할 약 또는 음식",
+      "level": "상의",
+      "evidence": "저용량 아스피린, ACE 저해제 복용자, 리튬"
+     }
+    ]
+   },
+   {
+    "substance": "푸로세미드",
+    "level": "상의",
+    "conflict": false,
+    "mentions": [
+     {
+      "column": "주의해야 할 약 또는 음식",
+      "level": "상의",
+      "evidence": "푸로세미드 및 티아지드계 이뇨제"
+     }
+    ]
+   },
+   {
+    "substance": "티아지드계 이뇨제",
+    "level": "상의",
+    "conflict": false,
+    "mentions": [
+     {
+      "column": "주의해야 할 약 또는 음식",
+      "level": "상의",
+      "evidence": "푸로세미드 및 티아지드계 이뇨제"
+     }
+    ]
+   },
+   {
+    "substance": "저용량 메토트렉세이트",
+    "level": "상의",
+    "conflict": false,
+    "mentions": [
+     {
+      "column": "주의해야 할 약 또는 음식",
+      "level": "상의",
+      "evidence": "저용량 메토트렉세이트, 쿠마린계 항응혈제(와파린 등)"
+     }
+    ]
+   },
+   {
+    "substance": "쿠마린계 항응혈제(와파린 등)",
+    "level": "상의",
+    "conflict": false,
+    "mentions": [
+     {
+      "column": "주의해야 할 약 또는 음식",
+      "level": "상의",
+      "evidence": "저용량 메토트렉세이트, 쿠마린계 항응혈제(와파린 등)"
+     }
+    ]
+   },
+   {
+    "substance": "선택적 세로토닌 재흡수억제제",
+    "level": "상의",
+    "conflict": false,
+    "mentions": [
+     {
+      "column": "주의해야 할 약 또는 음식",
+      "level": "상의",
+      "evidence": "선택적 세로토닌 재흡수억제제와 함께 복용 시"
+     }
+    ]
+   }
+  ]
+ },
+ "ingredient_categories": {
+  "D-소르비톨": "피부보호·보습제",
+  "디클로페낙": "비스테로이드 소염진통제",
+  "세틸피리디늄염화물수화물": "기타",
+  "수용성아줄렌": "기타",
+  "염화나트륨": "기타",
+  "염화마그네슘": "기타",
+  "염화칼륨": "기타",
+  "염화칼슘수화물": "기타",
+  "인산일수소칼륨": "기타",
+  "카르복시메틸셀룰로오스나트륨": "피부보호·보습제",
+  "포비돈 요오드": "기타",
+  "포비돈요오드": "기타"
+ },
+ "stages": [
+  {
+   "stage": "① keyword_filter",
+   "rows_in": 4728,
+   "rows_out": 1089,
+   "calls": 0,
+   "in_tok": 0,
+   "out_tok": 0,
+   "usd": 0.0,
+   "wall_sec": 0.1,
+   "cache_reused": 0,
+   "llm_asked": 0,
+   "cache": {}
+  },
+  {
+   "stage": "② embed_filter",
+   "rows_in": 1089,
+   "rows_out": 763,
+   "calls": 0,
+   "in_tok": 0,
+   "out_tok": 0,
+   "usd": 0.0,
+   "wall_sec": 0.0,
+   "cache_reused": 1,
+   "llm_asked": 0,
+   "cache": {
+    "hyde": {
+     "reused": 1,
+     "asked": 0
+    }
+   },
+   "queries": [
+    "목(인후)이 붓고 아픈 인후염",
+    "이 약은 인후통, 인두염, 편도선염, 구강 내 염증, 목의 부종 및 통증에 사용합니다."
+   ],
+   "unique_texts_in": 413,
+   "unique_texts_out": 331
+  },
+  {
+   "stage": "③ sem_filter",
+   "rows_in": 763,
+   "rows_out": 10,
+   "calls": 0,
+   "in_tok": 0,
+   "out_tok": 0,
+   "usd": 0.0,
+   "wall_sec": 0.0,
+   "cache_reused": 331,
+   "llm_asked": 0,
+   "cache": {
+    "sem_filter": {
+     "reused": 331,
+     "asked": 0
+    }
+   },
+   "unique_texts": 7,
+   "failed": 0
+  },
+  {
+   "stage": "④ sem_extract",
+   "rows_in": 10,
+   "rows_out": 10,
+   "calls": 0,
+   "in_tok": 0,
+   "out_tok": 0,
+   "usd": 0.0,
+   "wall_sec": 0.0,
+   "cache_reused": 9,
+   "llm_asked": 0,
+   "cache": {
+    "sem_extract": {
+     "reused": 8,
+     "asked": 0
+    },
+    "sem_extract_taking": {
+     "reused": 1,
+     "asked": 0
+    }
+   },
+   "taking_label_rows": 1,
+   "fallback_rows": 0,
+   "failed": 0,
+   "warnings_topical": 7,
+   "warnings_taking": 10,
+   "products_with_warnings": 7
+  },
+  {
+   "stage": "⑤ sem_classify",
+   "rows_in": 10,
+   "rows_out": 10,
+   "calls": 0,
+   "in_tok": 0,
+   "out_tok": 0,
+   "usd": 0.0,
+   "wall_sec": 0.0,
+   "cache_reused": 13,
+   "llm_asked": 0,
+   "cache": {
+    "sem_classify": {
+     "reused": 13,
+     "asked": 0
+    }
+   },
+   "ingredients_topical": 12,
+   "ingredients_taking": 1
+  },
+  {
+   "stage": "⑥ sem_join",
+   "rows_in": 10,
+   "rows_out": 10,
+   "calls": 0,
+   "in_tok": 0,
+   "out_tok": 0,
+   "usd": 0.0,
+   "wall_sec": 0.0,
+   "cache_reused": 12,
+   "llm_asked": 0,
+   "cache": {
+    "sem_join_fwd": {
+     "reused": 2,
+     "asked": 0
+    },
+    "sem_route": {
+     "reused": 9,
+     "asked": 0
+    },
+    "sem_join_rev": {
+     "reused": 1,
+     "asked": 0
+    }
+   },
+   "pairs_full": 122,
+   "pairs_checked": 3,
+   "failed": 0,
+   "rule_warnings": 1,
+   "taking_warnings": 10,
+   "topical_warning_kinds": 2,
+   "matched_fwd": 1,
+   "matched_rev": 1
+  },
+  {
+   "stage": "⑦ verdict",
+   "rows_in": 10,
+   "rows_out": 10,
+   "calls": 0,
+   "in_tok": 0,
+   "out_tok": 0,
+   "usd": 0.0,
+   "wall_sec": 0.0,
+   "cache_reused": 0,
+   "llm_asked": 0,
+   "cache": {}
+  },
+  {
+   "stage": "⑧ group_count",
+   "rows_in": 10,
+   "rows_out": 2,
+   "calls": 0,
+   "in_tok": 0,
+   "out_tok": 0,
+   "usd": 0.0,
+   "wall_sec": 0.0,
+   "cache_reused": 0,
+   "llm_asked": 0,
+   "cache": {}
+  }
+ ],
+ "stats": {
+  "ollama:gemma4:e4b": {
+   "calls": 0,
+   "errors": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "sum_call_sec": 0.0,
+   "avg_sec_per_call": 0.0,
+   "avg_in_tokens": 0,
+   "avg_out_tokens": 0,
+   "usd": 0.0
+  },
+  "cached:claude-opus-5-5-session": {
+   "calls": 0,
+   "errors": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "sum_call_sec": 0.0,
+   "avg_sec_per_call": 0.0,
+   "avg_in_tokens": 0,
+   "avg_out_tokens": 0,
+   "usd": 0.0
+  }
+ }
+}

@@ -1,0 +1,3676 @@
+[
+ {
+  "item_seq":"202107682",
+  "name":"경동판테놀연고(덱스판테놀)",
+  "ingredient":"덱스판테놀",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201801425",
+  "name":"계안겔(수출용)",
+  "ingredient":"디펜히드라민,디부카인염산염,크로타미톤,L-멘톨,dl-캄파,에녹솔론",
+  "category":"항히스타민제",
+  "category_all":[
+   "항히스타민제",
+   "국소마취·진양·청량제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200301635",
+  "name":"나이베라크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200004086",
+  "name":"노바손크림",
+  "ingredient":"겐타마이신황산염,베타메타손발레레이트",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201901619",
+  "name":"더마굿크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"202001706",
+  "name":"더마베타신크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201606639",
+  "name":"더마스킨연고",
+  "ingredient":"히드로코르티손아세테이트,디펜히드라민염산염,산화아연",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항히스타민제",
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201900271",
+  "name":"더마스탑크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200201551",
+  "name":"더마쎄지크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201606259",
+  "name":"더마큐어로션2.5%(히드로코르티손)",
+  "ingredient":"히드로코르티손",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200500434",
+  "name":"더마큐연고",
+  "ingredient":"히드로코르티손아세테이트,디펜히드라민염산염,산화아연",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항히스타민제",
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200201778",
+  "name":"더마크린에취씨로션1%(히드로코르티손)",
+  "ingredient":"히드로코르티손",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200303231",
+  "name":"더모케어로오숀2.5%(히드로코르티손)",
+  "ingredient":"히드로코르티손",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200002441",
+  "name":"데마코트에스크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200201703",
+  "name":"덱사톱크림(덱사메타손프로피오네이트)",
+  "ingredient":"덱사메타손프로피오네이트",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200810573",
+  "name":"덱스파놀연고(D-판테놀)",
+  "ingredient":"D-판테놀",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"202201637",
+  "name":"덱스판연고(D-판테놀)",
+  "ingredient":"D-판테놀",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201907733",
+  "name":"동아제약D-판테놀연고",
+  "ingredient":"D-판테놀",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201507025",
+  "name":"두두엔액",
+  "ingredient":"프레드니솔론발레로아세테이트,L-멘톨,dl-캄파,티몰,디펜히드라민염산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항히스타민제",
+   "국소마취·진양·청량제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201606648",
+  "name":"두피나액",
+  "ingredient":"프레드니솔론발레로아세테이트,l-멘톨,dl-캄파,티몰,디펜히드라민염산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항히스타민제",
+   "국소마취·진양·청량제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201803753",
+  "name":"두피앤액",
+  "ingredient":"프레드니솔론발레로아세테이트,L-멘톨,티몰,크로타미톤,에녹솔론,알란토인",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "국소마취·진양·청량제",
+   "피부보호·보습제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201102036",
+  "name":"둥근머리버물리겔",
+  "ingredient":"디펜히드라민염산염,디부카인염산염,살리실산메틸,에녹솔론,L-멘톨,dl-캄파",
+  "category":"비스테로이드 소염진통제",
+  "category_all":[
+   "비스테로이드 소염진통제",
+   "항히스타민제",
+   "국소마취·진양·청량제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"202402764",
+  "name":"둥근머리버물리에스겔",
+  "ingredient":"디펜히드라민염산염,크로타미톤,에녹솔론,리도카인,DL-캄파,L-멘톨",
+  "category":"항히스타민제",
+  "category_all":[
+   "항히스타민제",
+   "국소마취·진양·청량제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"202400576",
+  "name":"디판버그겔",
+  "ingredient":"디펜히드라민,덱스판테놀,리도카인염산염수화물,알란토인,글리시리진산이칼륨,토코페롤아세테이트",
+  "category":"항히스타민제",
+  "category_all":[
+   "항히스타민제",
+   "국소마취·진양·청량제",
+   "피부보호·보습제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200102618",
+  "name":"락티손에이취씨현탁액1%(히드로코르티손)",
+  "ingredient":"히드로코르티손",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200707403",
+  "name":"락티손에이취씨현탁액2.5%(히드로코르티손)",
+  "ingredient":"히드로코르티손",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201201043",
+  "name":"락티케어에취씨로션1%(히드로코르티손)",
+  "ingredient":"히드로코르티손",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201201042",
+  "name":"락티케어에취씨로션2.5%(히드로코르티손)",
+  "ingredient":"히드로코르티손",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201604986",
+  "name":"레스타민코와파우더크림",
+  "ingredient":"디펜히드라민염산염,산화아연,글리시레틴산",
+  "category":"항히스타민제",
+  "category_all":[
+   "항히스타민제",
+   "피부보호·보습제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200003434",
+  "name":"레스톤크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"202303158",
+  "name":"로얄스타진크림",
+  "ingredient":"로얄젤리,히드로코르티손",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"국소 코르티코이드",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"상의",
+      "evidence":"국소 코르티코이드를 광범위한 체표면 또는 밀봉붕대법 하에 사용하는 환자는"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"200401046",
+  "name":"로얄코티크림",
+  "ingredient":"로얄젤리,히드로코르티손",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201501792",
+  "name":"로얄플러스크림",
+  "ingredient":"로얄젤리,히드로코르티손",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"199801231",
+  "name":"리카에이크림",
+  "ingredient":"디펜히드라민,dl-캄파,L-멘톨,디부카인염산염,에녹솔론",
+  "category":"항히스타민제",
+  "category_all":[
+   "항히스타민제",
+   "국소마취·진양·청량제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"199900248",
+  "name":"마미송에프크림",
+  "ingredient":"크로타미톤,디펜히드라민,에녹솔론,디부카인염산염,dl-캄파,L-멘톨",
+  "category":"항히스타민제",
+  "category_all":[
+   "항히스타민제",
+   "국소마취·진양·청량제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201307693",
+  "name":"마이케어로션1%(히드로코르티손)",
+  "ingredient":"히드로코르티손",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201307692",
+  "name":"마이케어로션2.5%(히드로코르티손)",
+  "ingredient":"히드로코르티손",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201900764",
+  "name":"맨질크림(우레아)",
+  "ingredient":"우레아",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201607126",
+  "name":"메디퀵스프레이",
+  "ingredient":"크로타미톤,L-멘톨,프레드니솔론발레로아세테이트,티몰",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "국소마취·진양·청량제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201505086",
+  "name":"메타겐크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"202107980",
+  "name":"메타지크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"199501025",
+  "name":"멘덤쿨로오숀",
+  "ingredient":"살리실산메틸,l-멘톨,dl-캄파",
+  "category":"비스테로이드 소염진통제",
+  "category_all":[
+   "비스테로이드 소염진통제",
+   "국소마취·진양·청량제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"199806775",
+  "name":"멘소래담로션(Mentholatumlotion)",
+  "ingredient":"살리실산메틸,디엘멘톨",
+  "category":"비스테로이드 소염진통제",
+  "category_all":[
+   "비스테로이드 소염진통제",
+   "국소마취·진양·청량제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200811147",
+  "name":"모스쿨액",
+  "ingredient":"크로타미톤,L-멘톨,dl-캄파,디펜히드라민,디부카인염산염,에녹솔론",
+  "category":"항히스타민제",
+  "category_all":[
+   "항히스타민제",
+   "국소마취·진양·청량제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201501235",
+  "name":"모스쿨키드크림",
+  "ingredient":"디펜히드라민,덱스판테놀,토코페롤아세테이트,글리시리진산이칼륨",
+  "category":"항히스타민제",
+  "category_all":[
+   "항히스타민제",
+   "피부보호·보습제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200901117",
+  "name":"물리나겔",
+  "ingredient":"리도카인염산염,클로르페니라민말레산염,크로타미톤,프레드니솔론아세테이트,벤제토늄염화물,살리실산글리콜,L-멘톨",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "비스테로이드 소염진통제",
+   "항히스타민제",
+   "국소마취·진양·청량제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201307343",
+  "name":"물린더겔",
+  "ingredient":"클로르페니라민말레산염,크로타미톤,프레드니솔론아세테이트,벤제토늄염화물,L-멘톨,리도카인염산염,살리실산글리콜",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "비스테로이드 소염진통제",
+   "항히스타민제",
+   "국소마취·진양·청량제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"199201236",
+  "name":"물린디액",
+  "ingredient":"디펜히드라민,디부카인염산염,크로타미톤,l-멘톨,dl-캄파,에녹솔론",
+  "category":"항히스타민제",
+  "category_all":[
+   "항히스타민제",
+   "국소마취·진양·청량제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"202200584",
+  "name":"물린디쿨액",
+  "ingredient":"디펜히드라민염산염,리도카인,크로타미톤,살리실산메틸,l-멘톨,dl-캄파,에녹솔론,덱스판테놀,토코페롤아세테이트",
+  "category":"비스테로이드 소염진통제",
+  "category_all":[
+   "비스테로이드 소염진통제",
+   "항히스타민제",
+   "국소마취·진양·청량제",
+   "피부보호·보습제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201103942",
+  "name":"물린디키드크림",
+  "ingredient":"디펜히드라민,덱스판테놀,토코페롤아세테이트,글리시리진산이칼륨",
+  "category":"항히스타민제",
+  "category_all":[
+   "항히스타민제",
+   "피부보호·보습제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"202101211",
+  "name":"물린쿨에스겔",
+  "ingredient":"디펜히드라민,크로타미톤,에녹솔론,리도카인,l-멘톨",
+  "category":"항히스타민제",
+  "category_all":[
+   "항히스타민제",
+   "국소마취·진양·청량제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"199202241",
+  "name":"미모나크림(우레아)",
+  "ingredient":"우레아",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"코르티코이드",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"코르티코이드, 디트라놀, 5-플루오로우라실을 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"디트라놀",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"디트라놀, 5-플루오로우라실을 함께 사용 시 의사 또는 약사와 상의"
+     }
+    ]
+   },
+   {
+    "substance":"5-플루오로우라실",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"5-플루오로우라실을 함께 사용 시 의사 또는 약사와 상의하십시오"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"200308600",
+  "name":"미키크림",
+  "ingredient":"디펜히드라민,dl-캄파,L-멘톨,디부카인염산염,에녹솔론",
+  "category":"항히스타민제",
+  "category_all":[
+   "항히스타민제",
+   "국소마취·진양·청량제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"199702155",
+  "name":"반드레크림(우레아)",
+  "ingredient":"우레아",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"코르티코이드",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"코르티코이드, 디트라놀, 5-플루오로우라실을 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"디트라놀",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"디트라놀, 5-플루오로우라실을 함께 사용 시 의사 또는 약사와 상의"
+     }
+    ]
+   },
+   {
+    "substance":"5-플루오로우라실",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"5-플루오로우라실을 함께 사용 시 의사 또는 약사와 상의하십시오"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"201600366",
+  "name":"반질크림(우레아)",
+  "ingredient":"우레아",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"코르티코이드",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"코르티코이드, 디트라놀, 5-플루오로우라실을 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"디트라놀",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"디트라놀, 5-플루오로우라실을 함께 사용 시 의사 또는 약사와 상의"
+     }
+    ]
+   },
+   {
+    "substance":"5-플루오로우라실",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"5-플루오로우라실을 함께 사용 시 의사 또는 약사와 상의하십시오"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"200807607",
+  "name":"버래물액",
+  "ingredient":"디부카인염산염,디펜히드라민염산염,l-멘톨,dl-캄파,에녹솔론",
+  "category":"항히스타민제",
+  "category_all":[
+   "항히스타민제",
+   "국소마취·진양·청량제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201908589",
+  "name":"버물리알파액",
+  "ingredient":"디펜히드라민염산염,디부카인염산염,l-멘톨,DL-캄파,에녹솔론,D-판테놀",
+  "category":"항히스타민제",
+  "category_all":[
+   "항히스타민제",
+   "국소마취·진양·청량제",
+   "피부보호·보습제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"199702966",
+  "name":"버물리에스액",
+  "ingredient":"디펜히드라민염산염,디부카인염산염,L-멘톨,살리실산메틸,dl-캄파,에녹솔론",
+  "category":"비스테로이드 소염진통제",
+  "category_all":[
+   "비스테로이드 소염진통제",
+   "항히스타민제",
+   "국소마취·진양·청량제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200802686",
+  "name":"버물리키드크림",
+  "ingredient":"디펜히드라민,덱스판테놀,토코페롤아세테이트,글리시리진산이칼륨",
+  "category":"항히스타민제",
+  "category_all":[
+   "항히스타민제",
+   "피부보호·보습제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"199601101",
+  "name":"벌무덴리니멘트",
+  "ingredient":"크로타미톤,l-멘톨,dl-캄파,디펜히드라민,디부카인염산염,에녹솔론",
+  "category":"항히스타민제",
+  "category_all":[
+   "항히스타민제",
+   "국소마취·진양·청량제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201606714",
+  "name":"벌무덴쿨겔",
+  "ingredient":"클로르페니라민말레산염,크로타미톤,프레드니솔론아세테이트,벤제토늄염화물,l-멘톨,리도카인염산염,살리실산글리콜",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "비스테로이드 소염진통제",
+   "항히스타민제",
+   "국소마취·진양·청량제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201700225",
+  "name":"베노쿨에스액",
+  "ingredient":"크로타미톤,l-멘톨,dl-캄파,디펜히드라민,디부카인염산염,에녹솔론",
+  "category":"항히스타민제",
+  "category_all":[
+   "항히스타민제",
+   "국소마취·진양·청량제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201700107",
+  "name":"베노쿨키드크림",
+  "ingredient":"디펜히드라민,덱스판테놀,토코페롤아세테이트,글리시리진산이칼륨",
+  "category":"항히스타민제",
+  "category_all":[
+   "항히스타민제",
+   "피부보호·보습제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200002774",
+  "name":"베데스타-지크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200612692",
+  "name":"베라스톤크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200301992",
+  "name":"베로신지크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"199500820",
+  "name":"베로아크림(프레드니솔론발레로아세테이트)",
+  "ingredient":"프레드니솔론발레로아세테이트",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"202106477",
+  "name":"베로아크림0.15%(프레드니솔론발레로아세테이트)",
+  "ingredient":"프레드니솔론발레로아세테이트",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200607815",
+  "name":"베이덤연고(우레아)",
+  "ingredient":"우레아",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"코르티코이드",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"코르티코이드, 디트라놀, 5-플루오로우라실과 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"디트라놀",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"디트라놀, 5-플루오로우라실과 함께 사용 시 의사 또는 약사와 상의"
+     }
+    ]
+   },
+   {
+    "substance":"5-플루오로우라실",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"5-플루오로우라실과 함께 사용 시 의사 또는 약사와 상의하십시오"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"200002833",
+  "name":"베타겐지크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201803219",
+  "name":"베타손크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200002463",
+  "name":"베타엠크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"202200464",
+  "name":"보드란크림(우레아)",
+  "ingredient":"우레아",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"코르티코이드",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"코르티코이드, 디트라놀, 5-플루오로우라실과 같은 성분의 피부로의 흡수"
+     }
+    ]
+   },
+   {
+    "substance":"디트라놀",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"디트라놀, 5-플루오로우라실과 같은 성분의 피부로의 흡수"
+     }
+    ]
+   },
+   {
+    "substance":"5-플루오로우라실",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"5-플루오로우라실과 같은 성분의 피부로의 흡수 및 침투력이 높아질"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"199100989",
+  "name":"보송크림(프레드니솔론발레로아세테이트)",
+  "ingredient":"프레드니솔론발레로아세테이트",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201906681",
+  "name":"비스텐연고(D-판테놀)",
+  "ingredient":"D-판테놀",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200510975",
+  "name":"비판텐연고(덱스판테놀)",
+  "ingredient":"덱스판테놀",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"198900700",
+  "name":"삼아리도멕스로션0.3%(프레드니솔론발레로아세테이트)",
+  "ingredient":"프레드니솔론발레로아세테이트",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201801272",
+  "name":"삼아리도멕스크림0.15%(프레드니솔론발레로아세테이트)",
+  "ingredient":"프레드니솔론발레로아세테이트",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"198600458",
+  "name":"삼아리도멕스크림0.3%(프레드니솔론발레로아세테이트)",
+  "ingredient":"프레드니솔론발레로아세테이트",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200001146",
+  "name":"새크라손크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201110342",
+  "name":"세라덤크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200001595",
+  "name":"세르나크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200003152",
+  "name":"세스틴크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"202203646",
+  "name":"세피덤지엔크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201908451",
+  "name":"센스지크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"202007594",
+  "name":"셀라손크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"199701870",
+  "name":"소프티아연고(요소)",
+  "ingredient":"요소",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"코르티코이드",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"코르티코이드, 디트라놀, 5-플루오로우라실과 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"디트라놀",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"디트라놀, 5-플루오로우라실과 함께 사용 시 의사 또는 약사와 상의"
+     }
+    ]
+   },
+   {
+    "substance":"5-플루오로우라실",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"5-플루오로우라실과 함께 사용 시 의사 또는 약사와 상의하십시오"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"200003482",
+  "name":"손바렌연고(요소)",
+  "ingredient":"요소",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"코르티코이드",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"코르티코이드, 디트라놀, 5-플루오로우라실과 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"디트라놀",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"디트라놀, 5-플루오로우라실과 함께 사용 시 의사 또는 약사와 상의"
+     }
+    ]
+   },
+   {
+    "substance":"5-플루오로우라실",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"5-플루오로우라실과 함께 사용 시 의사 또는 약사와 상의하십시오"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"202501133",
+  "name":"손바렌크림(우레아)",
+  "ingredient":"우레아",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"코르티코이드",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"코르티코이드, 디트라놀, 5-플루오로우라실을 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"디트라놀",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"디트라놀, 5-플루오로우라실을 함께 사용 시 의사 또는 약사와 상의"
+     }
+    ]
+   },
+   {
+    "substance":"5-플루오로우라실",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"5-플루오로우라실을 함께 사용 시 의사 또는 약사와 상의하십시오"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"201507379",
+  "name":"순앤로션2.5%(히드로코르티손)",
+  "ingredient":"히드로코르티손",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200001147",
+  "name":"스몰크림(프레드니솔론발레로아세테이트)",
+  "ingredient":"프레드니솔론발레로아세테이트",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200303258",
+  "name":"스무스케어로션2.5%(히드로코르티손)",
+  "ingredient":"히드로코르티손",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201405373",
+  "name":"스킨데일리로션0.5%(히드로코르티손)",
+  "ingredient":"히드로코르티손",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201804568",
+  "name":"스킨베리아크림(우레아)",
+  "ingredient":"우레아",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"코르티코이드",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"코르티코이드, 디트라놀, 5-플루오로우라실을 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"디트라놀",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"디트라놀, 5-플루오로우라실을 함께 사용 시 의사 또는 약사와 상의"
+     }
+    ]
+   },
+   {
+    "substance":"5-플루오로우라실",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"5-플루오로우라실을 함께 사용 시 의사 또는 약사와 상의하십시오"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"202108124",
+  "name":"시드레아크림(우레아)",
+  "ingredient":"우레아",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"198800991",
+  "name":"신신물파스에스(수출명:HEATWAVE,ARTHROHONLINIMENT,PANOPAS,Y&JWATER)",
+  "ingredient":"살리실산메틸,l-멘톨,dl-캄파,클로르페니라민말레산염,티몰,노닐산바닐릴아미드",
+  "category":"비스테로이드 소염진통제",
+  "category_all":[
+   "비스테로이드 소염진통제",
+   "항히스타민제",
+   "국소마취·진양·청량제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201605959",
+  "name":"신신아렉스로션",
+  "ingredient":"살리실산메틸,l-멘톨,노닐산바닐릴아미드,토코페롤아세테이트",
+  "category":"비스테로이드 소염진통제",
+  "category_all":[
+   "비스테로이드 소염진통제",
+   "국소마취·진양·청량제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"202300708",
+  "name":"써버쿨겔",
+  "ingredient":"l-멘톨,dl-캄파,디펜히드라민,디부카인염산염,에녹솔론",
+  "category":"항히스타민제",
+  "category_all":[
+   "항히스타민제",
+   "국소마취·진양·청량제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"199903457",
+  "name":"써버쿨액",
+  "ingredient":"크로타미톤,l-멘톨,dl-캄파,디펜히드라민,디부카인염산염,에녹솔론",
+  "category":"항히스타민제",
+  "category_all":[
+   "항히스타민제",
+   "국소마취·진양·청량제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"202401301",
+  "name":"써버쿨에스액",
+  "ingredient":"L-멘톨,DL-캄파,디펜히드라민염산염,리도카인,에녹솔론,덱스판테놀",
+  "category":"항히스타민제",
+  "category_all":[
+   "항히스타민제",
+   "국소마취·진양·청량제",
+   "피부보호·보습제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200901276",
+  "name":"써버쿨키드크림",
+  "ingredient":"덱스판테놀,토코페롤아세테이트,디펜히드라민,글리시리진산이칼륨",
+  "category":"항히스타민제",
+  "category_all":[
+   "항히스타민제",
+   "피부보호·보습제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200703089",
+  "name":"쎄라손크림(수출용)",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200300640",
+  "name":"쎄레론지크림(수출명: GENTAX B Cream)",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200100584",
+  "name":"쎄레마일드연고",
+  "ingredient":"히드로코르티손아세테이트,디펜히드라민염산염,산화아연",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항히스타민제",
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200001729",
+  "name":"쎄레손크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"197100059",
+  "name":"쎄레스톤지크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200501357",
+  "name":"쎄레스틴크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200001099",
+  "name":"쎄레코트크림",
+  "ingredient":"겐타마이신황산염,베타메타손발레레이트",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200902987",
+  "name":"쎄레톤크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"199601054",
+  "name":"쎄실크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200003101",
+  "name":"쎄코론지크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201506696",
+  "name":"쎌렉스킨지크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200001771",
+  "name":"쎌스톤크림",
+  "ingredient":"겐타마이신황산염,베타메타손발레레이트",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201404210",
+  "name":"아로마솔크림",
+  "ingredient":"로얄젤리,히드로코르티손",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200000561",
+  "name":"아리코트에스크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201801775",
+  "name":"아모스겔",
+  "ingredient":"리도카인염산염,클로르페니라민말레산염,크로타미톤,프레드니솔론아세테이트,벤제토늄염화물,살리실산글리콜,L-멘톨",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "비스테로이드 소염진통제",
+   "항히스타민제",
+   "국소마취·진양·청량제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200003982",
+  "name":"아몰지에이크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200009624",
+  "name":"아셈지크림(수출명:라밴덤크림,비겐덤크림)",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200801734",
+  "name":"아실로크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"199400871",
+  "name":"아이지크림(수출용)",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200901703",
+  "name":"아토미겔",
+  "ingredient":"리도카인염산염,클로르페니라민말레산염,크로타미톤,프레드니솔론아세테이트,벤제토늄염화물,살리실산글리콜,L-멘톨",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "비스테로이드 소염진통제",
+   "항히스타민제",
+   "국소마취·진양·청량제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200402713",
+  "name":"안티센크림",
+  "ingredient":"디펜히드라민,dl-캄파,l-멘톨,디부카인염산염,에녹솔론",
+  "category":"항히스타민제",
+  "category_all":[
+   "항히스타민제",
+   "국소마취·진양·청량제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201803717",
+  "name":"안티푸라민로션",
+  "ingredient":"살리실산메틸,l-멘톨,토코페롤아세테이트",
+  "category":"비스테로이드 소염진통제",
+  "category_all":[
+   "비스테로이드 소염진통제",
+   "국소마취·진양·청량제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"199800728",
+  "name":"안티푸라민에스로션\n(수출명:유한안티푸라민에스로션)",
+  "ingredient":"살리실산메틸,L-멘톨",
+  "category":"비스테로이드 소염진통제",
+  "category_all":[
+   "비스테로이드 소염진통제",
+   "국소마취·진양·청량제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"202501506",
+  "name":"안티푸라민코인알파플라스타",
+  "ingredient":"살리실산메틸,L-멘톨,토코페롤아세테이트,노닐산바닐릴아미드,에녹솔론",
+  "category":"비스테로이드 소염진통제",
+  "category_all":[
+   "비스테로이드 소염진통제",
+   "국소마취·진양·청량제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"196700061",
+  "name":"에어신신파스",
+  "ingredient":"l-멘톨,d-캄파,살리실산메틸,디펜히드라민,티몰,살리실산글리콜",
+  "category":"비스테로이드 소염진통제",
+  "category_all":[
+   "비스테로이드 소염진통제",
+   "항히스타민제",
+   "국소마취·진양·청량제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200002813",
+  "name":"엘스킨크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201900939",
+  "name":"우리아스킨에프크림(우레아)",
+  "ingredient":"우레아",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"코르티코이드",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"코르티코이드, 디트라놀, 5-플루오로우라실을 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"디트라놀",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"디트라놀, 5-플루오로우라실을 함께 사용 시 의사 또는 약사와 상의"
+     }
+    ]
+   },
+   {
+    "substance":"5-플루오로우라실",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"5-플루오로우라실을 함께 사용 시 의사 또는 약사와 상의하십시오"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"200607786",
+  "name":"유그린에프연고(요소)",
+  "ingredient":"우레아",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"코르티코이드",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"코르티코이드, 디트라놀, 5-플루오로우라실을 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"디트라놀",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"디트라놀, 5-플루오로우라실을 함께 사용 시 의사 또는 약사와 상의"
+     }
+    ]
+   },
+   {
+    "substance":"5-플루오로우라실",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"5-플루오로우라실을 함께 사용 시 의사 또는 약사와 상의하십시오"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"199200793",
+  "name":"유그린크림(우레아)",
+  "ingredient":"우레아",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"코르티코이드",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"코르티코이드, 디트라놀, 5-플루오로우라실을 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"디트라놀",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"디트라놀, 5-플루오로우라실을 함께 사용 시 의사 또는 약사와 상의"
+     }
+    ]
+   },
+   {
+    "substance":"5-플루오로우라실",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"5-플루오로우라실을 함께 사용 시 의사 또는 약사와 상의하십시오"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"200710519",
+  "name":"유라덤크림(우레아)",
+  "ingredient":"우레아",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"코르티코이드",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"코르티코이드, 디트라놀, 5-플루오로우라실과 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"디트라놀",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"디트라놀, 5-플루오로우라실과 함께 사용 시 의사 또는 약사와 상의"
+     }
+    ]
+   },
+   {
+    "substance":"5-플루오로우라실",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"5-플루오로우라실과 함께 사용 시 의사 또는 약사와 상의하십시오"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"201905494",
+  "name":"유라미크림(프레드니솔론발레로아세테이트)",
+  "ingredient":"프레드니솔론발레로아세테이트",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"197400416",
+  "name":"유락신연고(크로타미톤)",
+  "ingredient":"크로타미톤",
+  "category":"국소마취·진양·청량제",
+  "category_all":[
+   "국소마취·진양·청량제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200401051",
+  "name":"이보드람연고",
+  "ingredient":"히드로코르티손아세테이트,디펜히드라민염산염,산화아연",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항히스타민제",
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"202402822",
+  "name":"이지판테놀연고(D-판테놀)",
+  "ingredient":"D-판테놀",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200100920",
+  "name":"제올라에스액",
+  "ingredient":"디펜히드라민,dl-캄파,L-멘톨,디부카인염산염,에녹솔론,크로타미톤",
+  "category":"항히스타민제",
+  "category_all":[
+   "항히스타민제",
+   "국소마취·진양·청량제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"199500818",
+  "name":"제올라크림",
+  "ingredient":"디펜히드라민,dl-캄파,l-멘톨,디부카인염산염,에녹솔론",
+  "category":"항히스타민제",
+  "category_all":[
+   "항히스타민제",
+   "국소마취·진양·청량제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"198100234",
+  "name":"제이알히드로코르티손연고",
+  "ingredient":"히드로코르티손",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201902124",
+  "name":"제이코티손로션2.5%(히드로코르티손)",
+  "ingredient":"히드로코르티손",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201904772",
+  "name":"제일쿨키드크림",
+  "ingredient":"디펜히드라민,덱스판테놀,토코페롤아세테이트,글리시리진산이칼륨",
+  "category":"항히스타민제",
+  "category_all":[
+   "항히스타민제",
+   "피부보호·보습제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"202300257",
+  "name":"조아덱스판크림(D-판테놀)",
+  "ingredient":"D-판테놀",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201404120",
+  "name":"조아케어로션1%(히드로코르티손)",
+  "ingredient":"히드로코르티손",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200401143",
+  "name":"지스톤크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200002388",
+  "name":"카라밴크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200001516",
+  "name":"컴비덤지크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200003007",
+  "name":"케어스킨로션 2.5%(히드로코르티손)",
+  "ingredient":"히드로코르티손",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200003008",
+  "name":"케어스킨로션1%(히드로코르티손)",
+  "ingredient":"히드로코르티손",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"202501274",
+  "name":"케펨쿨앤핫플라스타",
+  "ingredient":"살리실산글리콜,L-멘톨,노닐산바닐릴아미드,토코페롤아세테이트",
+  "category":"비스테로이드 소염진통제",
+  "category_all":[
+   "비스테로이드 소염진통제",
+   "국소마취·진양·청량제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200301080",
+  "name":"코디케어로션2.5%(히드로코르티손)",
+  "ingredient":"히드로코르티손",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201402003",
+  "name":"코르티카로션2.5%(히드로코르티손)",
+  "ingredient":"히드로코르티손",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201601897",
+  "name":"코티손로션2.5%(히드로코르티손)",
+  "ingredient":"히드로코르티손",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"202401207",
+  "name":"쿨시드크림",
+  "ingredient":"글리시리진산이칼륨,디펜히드라민,덱스판테놀,토코페롤아세테이트",
+  "category":"항히스타민제",
+  "category_all":[
+   "항히스타민제",
+   "피부보호·보습제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201906374",
+  "name":"큐르티손로션(히드로코르티손)",
+  "ingredient":"히드로코르티손",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201500437",
+  "name":"큐케어로션2.5%(히드로코르티손)",
+  "ingredient":"히드로코르티손",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200001564",
+  "name":"크로베겐에이크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200003491",
+  "name":"크린지크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200002990",
+  "name":"크마론지크림",
+  "ingredient":"겐타마이신황산염,베타메타손발레레이트",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201602246",
+  "name":"클리마일드연고",
+  "ingredient":"히드로코르티손아세테이트,디펜히드라민염산염,산화아연",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항히스타민제",
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201405279",
+  "name":"클리스톤지크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200905677",
+  "name":"타미락신연고(크로타미톤)",
+  "ingredient":"크로타미톤",
+  "category":"국소마취·진양·청량제",
+  "category_all":[
+   "국소마취·진양·청량제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201905384",
+  "name":"태극우레아연고250밀리그램",
+  "ingredient":"우레아",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"코르티코이드",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"코르티코이드, 디트라놀, 5-플루오로우라실을 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"디트라놀",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"디트라놀, 5-플루오로우라실을 함께 사용 시 의사 또는 약사와 상의"
+     }
+    ]
+   },
+   {
+    "substance":"5-플루오로우라실",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"5-플루오로우라실을 함께 사용 시 의사 또는 약사와 상의하십시오"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"202500870",
+  "name":"판테놀케어연고(D-판테놀)",
+  "ingredient":"D-판테놀",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"202300165",
+  "name":"판테뉴크림(D-판테놀)",
+  "ingredient":"D-판테놀",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"202502135",
+  "name":"판테올크림(D-판테놀)",
+  "ingredient":"D-판테놀",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200001364",
+  "name":"프러스지크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"199501960",
+  "name":"프리치크림",
+  "ingredient":"디펜히드라민,dl-캄파,ㅣ-멘톨,디부카인염산염,에녹솔론",
+  "category":"항히스타민제",
+  "category_all":[
+   "항히스타민제",
+   "국소마취·진양·청량제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200401149",
+  "name":"하이로손로션2.5%(히드로코르티손)",
+  "ingredient":"히드로코르티손",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200300822",
+  "name":"하이로손크림(히드로코르티손)(수출명:Hydrocortisone1%CreamMaxStrength,HydrocortisoneCream)",
+  "ingredient":"히드로코르티손",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200402651",
+  "name":"하티손로션1%(히드로코르티손)",
+  "ingredient":"히드로코르티손",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200402652",
+  "name":"하티손로션2.5%(히드로코르티손)",
+  "ingredient":"히드로코르티손",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"198501225",
+  "name":"한미유리아크림200밀리그램(우레아)",
+  "ingredient":"우레아",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"코르티코이드",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"코르티코이드, 디트라놀, 5-플루오로우라실을 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"디트라놀",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"디트라놀, 5-플루오로우라실을 함께 사용 시 의사 또는 약사와 상의"
+     }
+    ]
+   },
+   {
+    "substance":"5-플루오로우라실",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"5-플루오로우라실을 함께 사용 시 의사 또는 약사와 상의하십시오"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"200300547",
+  "name":"후시딘히드로크림",
+  "ingredient":"퓨시드산수화물,히드로코르티손아세테이트",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201506547",
+  "name":"히드론케어로션2.5%(히드로코르티손)",
+  "ingredient":"히드로코르티손",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201309614",
+  "name":"히로손로션1%(히드로코르티손)",
+  "ingredient":"히드로코르티손",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ }
+]

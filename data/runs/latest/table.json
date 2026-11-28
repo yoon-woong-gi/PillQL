@@ -1,0 +1,65 @@
+[
+ {
+  "item_seq":"201307692",
+  "name":"마이케어로션2.5%(히드로코르티손)",
+  "ingredient":"히드로코르티손",
+  "category":"스테로이드",
+  "verdict":"경고없음",
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200003007",
+  "name":"케어스킨로션 2.5%(히드로코르티손)",
+  "ingredient":"히드로코르티손",
+  "category":"스테로이드",
+  "verdict":"경고없음",
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"202303158",
+  "name":"로얄스타진크림",
+  "ingredient":"로얄젤리,히드로코르티손",
+  "category":"스테로이드",
+  "verdict":"경고없음",
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201900271",
+  "name":"더마스탑크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"항생·항균",
+  "verdict":"경고없음",
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"아미노글리코사이드계 항생물질",
+    "level":"금지"
+   },
+   {
+    "substance":"바시트라신",
+    "level":"금지"
+   },
+   {
+    "substance":"프로필렌글리콜",
+    "level":"금지"
+   }
+  ]
+ }
+]

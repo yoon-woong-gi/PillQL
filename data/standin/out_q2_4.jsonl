@@ -1,0 +1,46 @@
+{"item_seq": "202400086", "items": []}
+{"item_seq": "202501474", "items": []}
+{"item_seq": "200709963", "items": []}
+{"item_seq": "201501112", "items": [{"substance": "루프 이뇨제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "루프 이뇨제(푸로세미드 등)"}]}, {"substance": "푸로세미드", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "루프 이뇨제(푸로세미드 등)"}]}, {"substance": "티아자이드계 이뇨제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "티아자이드계 이뇨제"}]}, {"substance": "지혈을 방해하는 약물", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "지혈을 방해하는 약물(와파린 등)"}]}, {"substance": "와파린", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "지혈을 방해하는 약물(와파린 등)"}]}, {"substance": "항혈소판제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "항혈소판제(아스피린 등)"}]}, {"substance": "아스피린", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "항혈소판제(아스피린 등)"}]}, {"substance": "선택적 세로토닌 재흡수 억제제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "선택적 세로토닌 재흡수 억제제"}]}, {"substance": "세로토닌 노르에피네프린 재흡수 억제제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "세로토닌 노르에피네프린 재흡수 억제제를 투여하는 환자는"}]}]}
+{"item_seq": "200103947", "items": []}
+{"item_seq": "200203587", "items": []}
+{"item_seq": "200301784", "items": []}
+{"item_seq": "202201233", "items": [{"substance": "비스테로이드성 소염(항염)진통제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "금지", "evidence": "다른 비스테로이드성 소염(항염)진통제(NSAIDs)"}, {"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "비스테로이드성 소염(항염)진통제 등과 함께 사용시"}]}, {"substance": "코르티코스테로이드", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "금지", "evidence": "코르티코스테로이드, 항응고제, 항혈소판제를 함유한 다른 약물과 함께"}]}, {"substance": "항응고제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "금지", "evidence": "항응고제, 항혈소판제를 함유한 다른 약물과 함께 사용하지 마십시오"}]}, {"substance": "항혈소판제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "금지", "evidence": "항혈소판제를 함유한 다른 약물과 함께 사용하지 마십시오."}]}, {"substance": "혈압강하제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "혈압강하제, 아스피린, 비스테로이드성 소염(항염)진통제 등과 함께"}]}, {"substance": "아스피린", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "아스피린, 비스테로이드성 소염(항염)진통제 등과 함께 사용시"}]}]}
+{"item_seq": "202008405", "items": [{"substance": "항응고제", "mentions": [{"column": "사용상 주의사항", "level": "상의", "evidence": "항응고제를 투여 받고 있는 환자"}, {"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "항응고제와 함께 사용 시 의사 또는 약사와 상의하십시오."}]}]}
+{"item_seq": "202002866", "items": []}
+{"item_seq": "201403117", "items": []}
+{"item_seq": "202500784", "items": []}
+{"item_seq": "202001867", "items": []}
+{"item_seq": "201900787", "items": []}
+{"item_seq": "199901056", "items": []}
+{"item_seq": "200200450", "items": []}
+{"item_seq": "201902832", "items": []}
+{"item_seq": "201208853", "items": []}
+{"item_seq": "201904285", "items": []}
+{"item_seq": "200707045", "items": []}
+{"item_seq": "200708277", "items": []}
+{"item_seq": "200503344", "items": []}
+{"item_seq": "200706340", "items": []}
+{"item_seq": "200301501", "items": []}
+{"item_seq": "202402168", "items": []}
+{"item_seq": "200302065", "items": []}
+{"item_seq": "202101271", "items": [{"substance": "항응고제", "mentions": [{"column": "사용상 주의사항", "level": "상의", "evidence": "과민증 경험자, 항응고제, 위장관 궤양"}, {"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "항응고제와 함께 사용 시 의사 또는 약사와 상의하십시오."}]}]}
+{"item_seq": "201906177", "items": [{"substance": "항응고제", "mentions": [{"column": "주의해야 할 약 또는 음식", "level": "상의", "evidence": "항응고제와 함께 사용 시 의사 또는 약사와 상의하십시오."}]}]}
+{"item_seq": "202203980", "items": []}
+{"item_seq": "202300999", "items": []}
+{"item_seq": "201900026", "items": []}
+{"item_seq": "201901623", "items": []}
+{"item_seq": "200403020", "items": []}
+{"item_seq": "200103238", "items": []}
+{"item_seq": "200710962", "items": []}
+{"item_seq": "200809695", "items": []}
+{"item_seq": "200302062", "items": []}
+{"item_seq": "200806882", "items": []}
+{"item_seq": "200403019", "items": []}
+{"item_seq": "200709642", "items": []}
+{"item_seq": "201404498", "items": []}
+{"item_seq": "200402984", "items": []}
+{"item_seq": "199702967", "items": []}
+{"item_seq": "200501224", "items": []}
+{"item_seq": "200102101", "items": []}
+{"item_seq": "201700815", "items": []}

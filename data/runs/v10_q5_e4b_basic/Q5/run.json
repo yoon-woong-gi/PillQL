@@ -1,0 +1,110 @@
+{
+ "config": {
+  "qid": "Q5",
+  "title": "타이레놀 복용 중 + 가벼운 화상 (검증용)",
+  "symptom": "뜨거운 물에 데어서 피부가 빨갛고 화끈거리는 가벼운 화상",
+  "taking_product": "타이레놀정500밀리그람",
+  "topical_pattern": "바르|바른|바릅|바를|발라|발랐|붙이|붙인|붙입|붙일|붙여|부착|도포|산포|뿌리|뿌린|뿌립|뿌릴|뿌려|문지르|문지른|문지릅|문지를|문질러|환부",
+  "categories": [
+   "스테로이드",
+   "항생제",
+   "항진균제",
+   "비스테로이드 소염진통제",
+   "헤파린류",
+   "항히스타민제",
+   "국소마취·진양·청량제",
+   "피부보호·보습제",
+   "기타"
+  ],
+  "prefilter": true,
+  "keep_ratio": 0.8,
+  "min_keep": 20,
+  "hyde": true,
+  "filter_batch": 1,
+  "filter_prompt": "basic",
+  "filter_exclude": false,
+  "join_batch": 1,
+  "join_blocking": true,
+  "route_policy": "inclusive",
+  "limit": null
+ },
+ "llm": "ollama:gemma4:e4b",
+ "filter_llm": "ollama:gemma4:e4b",
+ "stages": [
+  {
+   "stage": "① keyword_filter",
+   "rows_in": 4728,
+   "rows_out": 1089,
+   "calls": 0,
+   "in_tok": 0,
+   "out_tok": 0,
+   "usd": 0.0,
+   "wall_sec": 0.1,
+   "cache_reused": 0,
+   "llm_asked": 0,
+   "cache": {},
+   "note": ""
+  },
+  {
+   "stage": "② embed_filter",
+   "rows_in": 1089,
+   "rows_out": 832,
+   "calls": 0,
+   "in_tok": 0,
+   "out_tok": 0,
+   "usd": 0.0,
+   "wall_sec": 0.0,
+   "cache_reused": 1,
+   "llm_asked": 0,
+   "cache": {
+    "hyde": {
+     "reused": 1,
+     "asked": 0
+    }
+   },
+   "queries": [
+    "뜨거운 물에 데어서 피부가 빨갛고 화끈거리는 가벼운 화상",
+    "이 약은 경미한 열상 및 화상으로 인한 발적, 통증, 작열감 완화에 사용합니다."
+   ],
+   "unique_texts_in": 413,
+   "unique_texts_out": 331,
+   "note": ""
+  },
+  {
+   "stage": "③ sem_filter",
+   "rows_in": 832,
+   "rows_out": 89,
+   "calls": 331,
+   "in_tok": 49453,
+   "out_tok": 3641,
+   "usd": 0.0,
+   "wall_sec": 375.7,
+   "cache_reused": 0,
+   "llm_asked": 331,
+   "cache": {
+    "sem_filter": {
+     "reused": 0,
+     "asked": 331
+    }
+   },
+   "unique_texts": 36,
+   "excluded_products": 0,
+   "excluded_texts": 0,
+   "failed": 0,
+   "note": ""
+  }
+ ],
+ "stats": {
+  "ollama:gemma4:e4b": {
+   "calls": 331,
+   "errors": 0,
+   "input_tokens": 49453,
+   "output_tokens": 3641,
+   "sum_call_sec": 375.6,
+   "avg_sec_per_call": 1.13,
+   "avg_in_tokens": 149,
+   "avg_out_tokens": 11,
+   "usd": 0.0
+  }
+ }
+}

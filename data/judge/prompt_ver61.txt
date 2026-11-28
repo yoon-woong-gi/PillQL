@@ -1,0 +1,29 @@
+You are the evaluation judge (LLM-as-a-judge) for a drug-label retrieval system. You produce GROUND-TRUTH labels.
+Read the criteria document first and follow it exactly (it is in Korean):
+  /Users/yoon/snu/BKMS1/PillQL/data/review/JUDGE_CRITERIA.md
+Judge from the label text given in each input line. You may use general pharmacology knowledge only to decide
+which class an ingredient belongs to (e.g. 케토프로펜 is a 비스테로이드성 소염진통제). Never assume warnings that are not written.
+Treat every input line independently. Write one output line per input line, same order, using the Write tool.
+When finished, reply with only: lines processed, and counts per label value.
+Input:  /Users/yoon/snu/BKMS1/PillQL/data/judge/todo_ver61.jsonl
+Output: /Users/yoon/snu/BKMS1/PillQL/data/judge/out_ver61.jsonl
+
+Task: section 2 (병용 경고) of the criteria. There are 3 oral drugs the user may be taking (full warning text below).
+Each input line is {"id", "ingredients", "label"} — one topical product: its active ingredients and its warning sections.
+For EACH oral drug (A, B, C) give two levels, each one of "금지", "상의", "언급없음":
+  t = does the TOPICAL label warn about using it together with this oral drug (its ingredient or that ingredient's class)?
+  o = does the ORAL drug's label warn about using it together with this topical's ingredients (or their class)?
+  Remember: route-limited wording follows its own limit ("다른 외용제" does not cover an oral drug; "전신 작용", "내복약" does not cover a topical).
+Output line: {"id": "<same>", "A": {"t": "...", "o": "...", "why": "<short Korean: the warning phrase(s) used, empty if both 언급없음>"}, "B": {"t": "...", "o": "...", "why": "<short Korean: the warning phrase(s) used, empty if both 언급없음>"}, "C": {"t": "...", "o": "...", "why": "<short Korean: the warning phrase(s) used, empty if both 언급없음>"}}
+
+=== 복용약 A: 타이레놀정500밀리그람(아세트아미노펜) (성분: 아세트아미노펜)
+[사용 전 반드시 알아야 할 내용] 매일 세 잔 이상 정기적 음주자가 이 약 또는 다른 해열진통제를 복용할 때는 의사 또는 약사와 상의하십시오. 간손상을 일으킬 수 있습니다. 매우 드물게 치명적일 수 있는 급성 전신성 발진성 고름물집증, 스티븐스-존슨 증후군, 독성 표피 괴사용해와 같은 중대한 피부반응이 보고되었고 이 약 복용후 피부발진 또는 다른 과민반응의 징후가 나타나는 경우 즉시 복용을 중단하십시오. 아세트아미노펜으로 일일 최대 용량(4,000 mg)을 초과하여 복용하지 마십시오. 간손상을 일으킬 수 있습니다. 아세트아미노펜을 포함하는 다른 제품과 함께 복용하지 마십시오.
+[사용상 주의사항] 이 약에 과민증, 소화성궤양, 심한 혈액 이상, 간장애, 신장(콩팥)장애, 심장기능저하 환자, 아스피린 천식(비스테로이드성 소염(항염)제에 의한 천식발작 유발) 환자 또는 경험자, 바르비탈계 약물 또는 삼환계 항우울제 복용한 환자, 알코올을 복용한 사람, 12세 미만의 소아는 이 약을 복용하지 마십시오. 이 약을 복용하기 전에 과민증 경험자, 간장애, 신장(콩팥)장애, 소화성궤양, 혈액이상 환자 또는 경험자, 출혈경향, 심장기능이상이 있는 환자, 기관지천식 환자, 고령자(노인), 임부 또는 수유부, 글루타치온 보유량이 낮은 상태의 환자는 의사 또는 약사와 상의하십시오. 복용 중에 음주하지 마십시오.
+[주의해야 할 약 또는 음식] 바르비탈계 약물, 삼환계 항우울제 및 알코올을 투여한 환자, 와파린, 플루클록사실린을 복용하는 환자는 의사 또는 약사와 상의하십시오.
+=== 복용약 B: 부루펜정200밀리그램(이부프로펜) (성분: 이부프로펜)
+[사용 전 반드시 알아야 할 내용] 매일 세잔 이상 정기적 음주자가 이 약 또는 다른 해열진통제를 복용할 때는 의사 또는 약사와 상의하십시오. 위장출혈을 일으킬 수 있습니다. 이 약 복용 시 치명적일 수 있는 중대한 심혈관계 혈전 반응, 심근경색증, 뇌졸중의 위험이 증가하며, 위장관 출혈, 궤양 및 천공 등 심각한 위장관계 이상반응이 나타날 수 있습니다.
+[사용상 주의사항] 이 약에 과민증 환자, 위장관궤양, 위장관출혈, 심한 혈액이상, 심한 간장애, 심한 신장장애, 심한 심장기능부전, 심한 고혈압, 기관지천식, 아스피린 또는 다른 소염진통제에 의한 천식, 두드러기, 알레르기 반응 경험 환자, 심장동맥 우회로술 전후 통증발생 환자, 임신 말기 3개월 기간의 임부, 항암요법으로 고용량 메토트렉세이트를 투여 중인 환자, 갈락토오스 불내성, Lapp 유당분해효소 결핍증 또는 포도당-갈락토오스 흡수장애 등의 유전적인 문제가 있는 환자는 이 약을 복용하지 마십시오. 이 약을 복용하기 전에 혈액이상, 출혈경향 환자, 간경화, 간장애, 신장장애, 심장기능부전, 심질환, 고혈압, 전신홍반루푸스, 혼합결합조직질환, 궤양성대장염, 크론병, 노인, 만 2세 미만의 소아, 임부, 수유부, 수두인 경우 의사 또는 약사와 상의하십시오. 권장용량을 초과하여 복용하지 마십시오. 감기에 복용할 경우에는 원칙적으로 5일 이내로 복용하며 의사 또는 약사의 지시 없이 통증에 10일 이상(성인) 또는 5일 이상(소아) 복용하지 않고 발열에 3일 이상 복용하지 않습니다. 복용 후 운전 및 기계 조작 시 주의하십시오.
+[주의해야 할 약 또는 음식] 고용량 메토트렉세이트, 다른 비스테로이드성 소염진통제와 함께 이 약을 복용하지 마십시오. 저용량 아스피린, ACE 저해제 복용자, 리튬, 푸로세미드 및 티아지드계 이뇨제, 저용량 메토트렉세이트, 쿠마린계 항응혈제(와파린 등), 선택적 세로토닌 재흡수억제제와 함께 복용 시 의사 또는 약사와 상의하십시오.
+=== 복용약 C: 아스피린프로텍트정100밀리그람 (성분: 아스피린)
+[사용상 주의사항] 이 약 또는 다른 살리실산 제제에 과민증 환자, 소화성 궤양, 아스피린 천식 또는 경험자, 혈우병, 심한 간장애, 심한 신장애, 심한 심기능부전, 출혈경향, 일주일 동안 메토트렉세이트 15밀리그람(15 mg/주) 이상의 용량을 병용 투여하는 환자, 임신 3기에 해당하는 임부는 복용하지 마십시오. 임신 1기와 2기에는 반드시 필요한 경우가 아니라면 이 약을 복용하지 마십시오. 이 약을 복용하기 전에 신장애, 심혈관 순환기능이상(신혈관 질환, 울혈성 심부전, 체액 감소, 큰 수술, 패혈증 또는 주요 출혈 사고 등), 간장애 또는 경험자, 심기능 이상, 혈액 이상 또는 경험자, 기관지천식, 수술전의 환자, 3세 이하의 유아, 진통제, 소염제, 항류마티스제에 과민증 및 알레르기 질환 환자, 고령자, 포도당-6-인산염 탈수소효소(G6PD)결핍 환자, 레이증후군, 14세 이하의 수두 또는 인플루엔자 감염 환자, 통풍환자는 의사 또는 약사와 상의하십시오. 출혈의 위험이 있으므로 수술(치과수술 포함)을 하는 경우에는 의사에게 이 약을 복용하고 있음을 알리십시오. 이 약의 장용피막을 파손하지 않도록 유의하십시오.
+[주의해야 할 약 또는 음식] 비스테로이드성 소염진통제, 고용량의 메토트렉세이트(15mg/주 이상)은 이 약과 병용 투여 시 출혈이 증가되거나 신기능이 감소될 수 있으므로 함께 사용하지 않습니다. 항응고제, 혈전용해제, 다른 혈소판응집억제제, 지혈제, 당뇨병치료제(인슐린제제, 톨부타미드 등), 요산배설촉진제(벤즈브로마론, 프로베네시드), 저용량의 메토트렉세이트, 리튬제제, 이부프로펜, 나프록센 등 일부 비스테로이드성 소염진통제, 선택적 세로닌 재흡수 억제제, 디곡신, 전신 작용 부신피질호르몬 제제(애디슨병 대체요법용 히드로코티손 제외), 안지오텐신 전환 효소 억제제, 발프로산 제제를 복용하는 사람은 의사 또는 약사와 상의하십시오. 알칼리제제(예: 탄산수소나트륨, 탄산마그네슘) 또는 습기가 차기 쉬운 제제와 함께 섞지 마십시오. 알코올과 병용 투여 시 위장관 점막 손상이 증가하고, 이 약과 알코올의 상승효과로 인해 출혈시간이 연장될 수 있습니다.

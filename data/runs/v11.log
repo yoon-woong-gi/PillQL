@@ -1,0 +1,108 @@
+
+======================================================================
+[Q6] 타이레놀 복용 중 + 감기 코막힘 (검증용)
+  증상: 감기로 코가 꽉 막혀 숨쉬기 답답한 코막힘
+  복용약: 타이레놀정500밀리그람
+
+  stage                 in   out  calls   in_tok  out_tok     usd  wall_s
+  ① keyword_filter    4728  1089      0        0        0   0.000     0.1
+  ② embed_filter      1089   815      1      144       46   0.000     4.0
+  ③ sem_filter         815    23    331    57035    10145   0.011    44.7
+
+결과 폴더: /Users/yoon/snu/BKMS1/PillQL/data/runs/v11_q6_luna_basic
+
+======================================================================
+[Q6] 타이레놀 복용 중 + 감기 코막힘 (검증용)
+  증상: 감기로 코가 꽉 막혀 숨쉬기 답답한 코막힘
+  복용약: 타이레놀정500밀리그람
+
+  stage                 in   out  calls   in_tok  out_tok     usd  wall_s
+  ① keyword_filter    4728  1089      0        0        0   0.000     0.1
+  ② embed_filter      1089   815      0        0        0   0.000     0.0
+  ③ sem_filter         815    23    331   117277     8198   0.016    42.9
+
+결과 폴더: /Users/yoon/snu/BKMS1/PillQL/data/runs/v11_q6_luna_persona
+
+======================================================================
+[Q6] 타이레놀 복용 중 + 감기 코막힘 (검증용)
+  증상: 감기로 코가 꽉 막혀 숨쉬기 답답한 코막힘
+  복용약: 타이레놀정500밀리그람
+
+  stage                 in   out  calls   in_tok  out_tok     usd  wall_s
+  ① keyword_filter    4728  1089      0        0        0   0.000     0.1
+  ② embed_filter      1089   815      0        0        0   0.000     0.0
+  ③ sem_filter         815    21    331   116284     8594   0.016    42.3
+
+결과 폴더: /Users/yoon/snu/BKMS1/PillQL/data/runs/v11_q6_luna_persona2
+
+======================================================================
+[Q1] 타이레놀 복용 중 + 붉고 가려운 피부
+  증상: 피부가 붉어지고 가려운 증상(아토피 피부염과 비슷한 발적·가려움)
+  복용약: 타이레놀정500밀리그람
+
+  stage                 in   out  calls   in_tok  out_tok     usd  wall_s
+  ① keyword_filter    4728  1089      0        0        0   0.000     0.1
+  ② embed_filter      1089   804      0        0        0   0.000     0.0
+  ③ sem_filter         804   145    331   119345    15138   0.019    52.2
+
+결과 폴더: /Users/yoon/snu/BKMS1/PillQL/data/runs/v11_luna_persona2
+
+======================================================================
+[Q2] 이부프로펜(부루펜) 복용 중 + 근육통·관절통
+  증상: 허리·어깨·무릎 등의 근육통이나 관절통
+  복용약: 부루펜정200밀리그램
+
+  stage                 in   out  calls   in_tok  out_tok     usd  wall_s
+  ① keyword_filter    4728  1089      0        0        0   0.000     0.1
+  ② embed_filter      1089   805      0        0        0   0.000     0.0
+  ③ sem_filter         805   290    331   115960    11107   0.017    46.2
+
+결과 폴더: /Users/yoon/snu/BKMS1/PillQL/data/runs/v11_luna_persona2
+
+======================================================================
+[Q3] 저용량 아스피린 복용 중 + 멍·타박상
+  증상: 부딪혀서 생긴 멍(타박상)과 부기
+  복용약: 아스피린프로텍트정100밀리그람
+
+  stage                 in   out  calls   in_tok  out_tok     usd  wall_s
+  ① keyword_filter    4728  1089      0        0        0   0.000     0.1
+  ② embed_filter      1089   784      0        0        0   0.000     0.0
+  ③ sem_filter         784   294    331   116121    11576   0.017    46.9
+
+결과 폴더: /Users/yoon/snu/BKMS1/PillQL/data/runs/v11_luna_persona2
+
+======================================================================
+[Q4] 이부프로펜(부루펜) 복용 중 + 목이 붓고 아픔 (목 스프레이)
+  증상: 목(인후)이 붓고 아픈 인후염
+  복용약: 부루펜정200밀리그램
+
+  stage                 in   out  calls   in_tok  out_tok     usd  wall_s
+  ① keyword_filter    4728  1089      0        0        0   0.000     0.1
+  ② embed_filter      1089   763      0        0        0   0.000     0.0
+  ③ sem_filter         763     9    331   114853     9338   0.016    44.1
+
+결과 폴더: /Users/yoon/snu/BKMS1/PillQL/data/runs/v11_luna_persona2
+
+======================================================================
+[Q5] 타이레놀 복용 중 + 가벼운 화상 (검증용)
+  증상: 뜨거운 물에 데어서 피부가 빨갛고 화끈거리는 가벼운 화상
+  복용약: 타이레놀정500밀리그람
+
+  stage                 in   out  calls   in_tok  out_tok     usd  wall_s
+  ① keyword_filter    4728  1089      0        0        0   0.000     0.1
+  ② embed_filter      1089   832      0        0        0   0.000     0.0
+  ③ sem_filter         832   111    331   116595    15325   0.019    51.3
+
+결과 폴더: /Users/yoon/snu/BKMS1/PillQL/data/runs/v11_luna_persona2
+
+======================================================================
+[Q6] 타이레놀 복용 중 + 감기 코막힘 (검증용)
+  증상: 감기로 코가 꽉 막혀 숨쉬기 답답한 코막힘
+  복용약: 타이레놀정500밀리그람
+
+  stage                 in   out  calls   in_tok  out_tok     usd  wall_s
+  ① keyword_filter    4728  1089      0        0        0   0.000     0.1
+  ② embed_filter      1089   815      0        0        0   0.000     0.0
+  ③ sem_filter         815    19    331    50729     3641   0.000   368.4
+
+결과 폴더: /Users/yoon/snu/BKMS1/PillQL/data/runs/v11_q6_e4b_basic

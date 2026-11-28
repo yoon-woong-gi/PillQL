@@ -1,0 +1,54 @@
+{
+ "type": "object",
+ "properties": {
+  "items": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "substance": {
+      "type": "string"
+     },
+     "mentions": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "column": {
+         "type": "string",
+         "enum": [
+          "사용 전 반드시 알아야 할 내용",
+          "사용상 주의사항",
+          "주의해야 할 약 또는 음식"
+         ]
+        },
+        "level": {
+         "type": "string",
+         "enum": [
+          "금지",
+          "상의"
+         ]
+        },
+        "evidence": {
+         "type": "string"
+        }
+       },
+       "required": [
+        "column",
+        "level",
+        "evidence"
+       ]
+      }
+     }
+    },
+    "required": [
+     "substance",
+     "mentions"
+    ]
+   }
+  }
+ },
+ "required": [
+  "items"
+ ]
+}

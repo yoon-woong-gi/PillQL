@@ -1,0 +1,340 @@
+{
+ "config": {
+  "qid": "Q5",
+  "title": "타이레놀 복용 중 + 가벼운 화상 (검증용)",
+  "symptom": "뜨거운 물에 데어서 피부가 빨갛고 화끈거리는 가벼운 화상",
+  "taking_product": "타이레놀정500밀리그람",
+  "topical_pattern": "바르|바른|바릅|바를|발라|발랐|붙이|붙인|붙입|붙일|붙여|부착|도포|산포|뿌리|뿌린|뿌립|뿌릴|뿌려|문지르|문지른|문지릅|문지를|문질러|환부",
+  "categories": [
+   "스테로이드",
+   "항생제",
+   "항진균제",
+   "비스테로이드 소염진통제",
+   "헤파린류",
+   "항히스타민제",
+   "국소마취·진양·청량제",
+   "피부보호·보습제",
+   "기타"
+  ],
+  "prefilter": true,
+  "keep_ratio": 0.8,
+  "min_keep": 20,
+  "hyde": true,
+  "filter_batch": 1,
+  "filter_prompt": "persona2",
+  "filter_exclude": false,
+  "join_batch": 1,
+  "join_blocking": true,
+  "route_policy": "inclusive",
+  "limit": null
+ },
+ "scheme": {
+  "name": "three_level",
+  "consult_as_warning": true
+ },
+ "llm": "ollama:gemma4:e4b",
+ "filter_llm": "openai:gpt-6-luna",
+ "extract_llm": "cached:claude-opus-5-5-session",
+ "classify_llm": "cached:claude-opus-5-5-session (없으면 ollama:gemma4:e4b)",
+ "taking": {
+  "name": "타이레놀정500밀리그람(아세트아미노펜)",
+  "ingredients": [
+   "아세트아미노펜"
+  ],
+  "warnings": [
+   {
+    "substance": "아세트아미노펜을 포함하는 다른 제품",
+    "level": "금지",
+    "conflict": false,
+    "mentions": [
+     {
+      "column": "사용 전 반드시 알아야 할 내용",
+      "level": "금지",
+      "evidence": "아세트아미노펜을 포함하는 다른 제품과 함께 복용하지 마십시오"
+     }
+    ]
+   },
+   {
+    "substance": "바르비탈계 약물",
+    "level": "금지",
+    "conflict": true,
+    "mentions": [
+     {
+      "column": "사용상 주의사항",
+      "level": "금지",
+      "evidence": "바르비탈계 약물 또는 삼환계 항우울제 복용한 환자"
+     },
+     {
+      "column": "주의해야 할 약 또는 음식",
+      "level": "상의",
+      "evidence": "바르비탈계 약물, 삼환계 항우울제 및 알코올을 투여한 환자"
+     }
+    ]
+   },
+   {
+    "substance": "삼환계 항우울제",
+    "level": "금지",
+    "conflict": true,
+    "mentions": [
+     {
+      "column": "사용상 주의사항",
+      "level": "금지",
+      "evidence": "바르비탈계 약물 또는 삼환계 항우울제 복용한 환자"
+     },
+     {
+      "column": "주의해야 할 약 또는 음식",
+      "level": "상의",
+      "evidence": "바르비탈계 약물, 삼환계 항우울제 및 알코올을 투여한 환자"
+     }
+    ]
+   },
+   {
+    "substance": "와파린",
+    "level": "상의",
+    "conflict": false,
+    "mentions": [
+     {
+      "column": "주의해야 할 약 또는 음식",
+      "level": "상의",
+      "evidence": "와파린, 플루클록사실린을 복용하는 환자는 의사 또는 약사와 상의하십시오"
+     }
+    ]
+   },
+   {
+    "substance": "플루클록사실린",
+    "level": "상의",
+    "conflict": false,
+    "mentions": [
+     {
+      "column": "주의해야 할 약 또는 음식",
+      "level": "상의",
+      "evidence": "와파린, 플루클록사실린을 복용하는 환자는 의사 또는 약사와 상의하십시오"
+     }
+    ]
+   }
+  ]
+ },
+ "ingredient_categories": {
+  "D-판테놀": "피부보호·보습제",
+  "겐타마이신황산염": "항생제",
+  "구아야줄렌": "기타",
+  "네오마이신황산염": "항생제",
+  "덱스판테놀": "피부보호·보습제",
+  "디펜히드라민염산염": "항히스타민제",
+  "리도카인": "국소마취·진양·청량제",
+  "바시트라신": "항생제",
+  "바시트라신아연": "항생제",
+  "백색바셀린": "피부보호·보습제",
+  "베타메타손발레레이트": "스테로이드",
+  "베타시토스테롤": "피부보호·보습제",
+  "산화아연": "피부보호·보습제",
+  "클로르헥시딘아세트산염": "기타",
+  "클로르헥시딘염산염": "기타",
+  "트롤아민": "피부보호·보습제",
+  "포비돈 요오드": "기타",
+  "포비돈요오드": "기타",
+  "폴리믹신B황산염": "항생제",
+  "프라목신염산염": "국소마취·진양·청량제",
+  "히드로코르티손아세테이트": "스테로이드"
+ },
+ "stages": [
+  {
+   "stage": "① keyword_filter",
+   "rows_in": 4728,
+   "rows_out": 1089,
+   "calls": 0,
+   "in_tok": 0,
+   "out_tok": 0,
+   "usd": 0.0,
+   "wall_sec": 0.1,
+   "cache_reused": 0,
+   "llm_asked": 0,
+   "cache": {}
+  },
+  {
+   "stage": "② embed_filter",
+   "rows_in": 1089,
+   "rows_out": 832,
+   "calls": 0,
+   "in_tok": 0,
+   "out_tok": 0,
+   "usd": 0.0,
+   "wall_sec": 0.0,
+   "cache_reused": 1,
+   "llm_asked": 0,
+   "cache": {
+    "hyde": {
+     "reused": 1,
+     "asked": 0
+    }
+   },
+   "queries": [
+    "뜨거운 물에 데어서 피부가 빨갛고 화끈거리는 가벼운 화상",
+    "이 약은 경미한 열상 및 화상으로 인한 발적, 통증, 작열감 완화에 사용합니다."
+   ],
+   "unique_texts_in": 413,
+   "unique_texts_out": 331
+  },
+  {
+   "stage": "③ sem_filter",
+   "rows_in": 832,
+   "rows_out": 111,
+   "calls": 0,
+   "in_tok": 0,
+   "out_tok": 0,
+   "usd": 0.0,
+   "wall_sec": 0.0,
+   "cache_reused": 331,
+   "llm_asked": 0,
+   "cache": {
+    "sem_filter": {
+     "reused": 331,
+     "asked": 0
+    }
+   },
+   "unique_texts": 37,
+   "excluded_products": 0,
+   "excluded_texts": 0,
+   "failed": 0
+  },
+  {
+   "stage": "④ sem_extract",
+   "rows_in": 111,
+   "rows_out": 111,
+   "calls": 0,
+   "in_tok": 0,
+   "out_tok": 0,
+   "usd": 0.0,
+   "wall_sec": 0.0,
+   "cache_reused": 64,
+   "llm_asked": 0,
+   "cache": {
+    "sem_extract": {
+     "reused": 63,
+     "asked": 0
+    },
+    "sem_extract_taking": {
+     "reused": 1,
+     "asked": 0
+    }
+   },
+   "taking_label_rows": 1,
+   "fallback_rows": 0,
+   "failed": 0,
+   "warnings_topical": 187,
+   "warnings_taking": 5,
+   "products_with_warnings": 25
+  },
+  {
+   "stage": "⑤ sem_classify",
+   "rows_in": 111,
+   "rows_out": 111,
+   "calls": 0,
+   "in_tok": 0,
+   "out_tok": 0,
+   "usd": 0.0,
+   "wall_sec": 0.0,
+   "cache_reused": 22,
+   "llm_asked": 0,
+   "cache": {
+    "sem_classify": {
+     "reused": 22,
+     "asked": 0
+    }
+   },
+   "ingredients_topical": 21,
+   "ingredients_taking": 1
+  },
+  {
+   "stage": "⑥ sem_join",
+   "rows_in": 111,
+   "rows_out": 111,
+   "calls": 0,
+   "in_tok": 0,
+   "out_tok": 0,
+   "usd": 0.0,
+   "wall_sec": 0.0,
+   "cache_reused": 25,
+   "llm_asked": 0,
+   "cache": {
+    "sem_join_fwd": {
+     "reused": 21,
+     "asked": 0
+    },
+    "sem_route": {
+     "reused": 4,
+     "asked": 0
+    }
+   },
+   "pairs_full": 128,
+   "pairs_checked": 21,
+   "failed": 0,
+   "rule_warnings": 3,
+   "taking_warnings": 5,
+   "topical_warning_kinds": 23,
+   "matched_fwd": 0,
+   "matched_rev": 0
+  },
+  {
+   "stage": "⑦ verdict",
+   "rows_in": 111,
+   "rows_out": 111,
+   "calls": 0,
+   "in_tok": 0,
+   "out_tok": 0,
+   "usd": 0.0,
+   "wall_sec": 0.0,
+   "cache_reused": 0,
+   "llm_asked": 0,
+   "cache": {}
+  },
+  {
+   "stage": "⑧ group_count",
+   "rows_in": 111,
+   "rows_out": 5,
+   "calls": 0,
+   "in_tok": 0,
+   "out_tok": 0,
+   "usd": 0.0,
+   "wall_sec": 0.0,
+   "cache_reused": 0,
+   "llm_asked": 0,
+   "cache": {}
+  }
+ ],
+ "stats": {
+  "ollama:gemma4:e4b": {
+   "calls": 0,
+   "errors": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "sum_call_sec": 0.0,
+   "avg_sec_per_call": 0.0,
+   "avg_in_tokens": 0,
+   "avg_out_tokens": 0,
+   "usd": 0.0
+  },
+  "openai:gpt-6-luna": {
+   "calls": 0,
+   "errors": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "sum_call_sec": 0.0,
+   "avg_sec_per_call": 0.0,
+   "avg_in_tokens": 0,
+   "avg_out_tokens": 0,
+   "usd": 0.0
+  },
+  "cached:claude-opus-5-5-session": {
+   "calls": 0,
+   "errors": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "sum_call_sec": 0.0,
+   "avg_sec_per_call": 0.0,
+   "avg_in_tokens": 0,
+   "avg_out_tokens": 0,
+   "usd": 0.0
+  }
+ }
+}

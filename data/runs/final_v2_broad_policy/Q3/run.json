@@ -1,0 +1,431 @@
+{
+ "config": {
+  "qid": "Q3",
+  "title": "저용량 아스피린 복용 중 + 멍·타박상",
+  "symptom": "부딪혀서 생긴 멍(타박상)과 부기",
+  "taking_product": "아스피린프로텍트정100밀리그람",
+  "topical_pattern": "바르|바른|바릅|바를|발라|발랐|붙이|붙인|붙입|붙일|붙여|부착|도포|산포|뿌리|뿌린|뿌립|뿌릴|뿌려|문지르|문지른|문지릅|문지를|문질러|환부",
+  "categories": [
+   "스테로이드",
+   "항생제",
+   "항진균제",
+   "비스테로이드 소염진통제",
+   "헤파린류",
+   "항히스타민제",
+   "국소마취·진양·청량제",
+   "피부보호·보습제",
+   "기타"
+  ],
+  "prefilter": true,
+  "keep_ratio": 0.8,
+  "min_keep": 20,
+  "hyde": true,
+  "filter_batch": 1,
+  "join_batch": 1,
+  "join_blocking": true,
+  "limit": null
+ },
+ "scheme": {
+  "name": "three_level",
+  "consult_as_warning": true
+ },
+ "llm": "ollama:gemma4:e4b",
+ "extract_llm": "cached:claude-opus-5-5-session",
+ "classify_llm": "cached:claude-opus-5-5-session (없으면 ollama:gemma4:e4b)",
+ "taking": {
+  "name": "아스피린프로텍트정100밀리그람",
+  "ingredients": [
+   "아스피린"
+  ],
+  "warnings": [
+   {
+    "substance": "비스테로이드성 소염진통제",
+    "level": "금지",
+    "conflict": true,
+    "mentions": [
+     {
+      "column": "주의해야 할 약 또는 음식",
+      "level": "금지",
+      "evidence": "비스테로이드성 소염진통제, 고용량의 메토트렉세이트(15mg/주 이상)"
+     },
+     {
+      "column": "주의해야 할 약 또는 음식",
+      "level": "상의",
+      "evidence": "이부프로펜, 나프록센 등 일부 비스테로이드성 소염진통제"
+     }
+    ]
+   },
+   {
+    "substance": "고용량의 메토트렉세이트(15mg/주 이상)",
+    "level": "금지",
+    "conflict": false,
+    "mentions": [
+     {
+      "column": "사용상 주의사항",
+      "level": "금지",
+      "evidence": "메토트렉세이트 15밀리그람(15 mg/주) 이상의 용량"
+     },
+     {
+      "column": "주의해야 할 약 또는 음식",
+      "level": "금지",
+      "evidence": "비스테로이드성 소염진통제, 고용량의 메토트렉세이트(15mg/주 이상)"
+     }
+    ]
+   },
+   {
+    "substance": "항응고제",
+    "level": "상의",
+    "conflict": false,
+    "mentions": [
+     {
+      "column": "주의해야 할 약 또는 음식",
+      "level": "상의",
+      "evidence": "항응고제, 혈전용해제, 다른 혈소판응집억제제, 지혈제"
+     }
+    ]
+   },
+   {
+    "substance": "혈전용해제",
+    "level": "상의",
+    "conflict": false,
+    "mentions": [
+     {
+      "column": "주의해야 할 약 또는 음식",
+      "level": "상의",
+      "evidence": "항응고제, 혈전용해제, 다른 혈소판응집억제제, 지혈제"
+     }
+    ]
+   },
+   {
+    "substance": "다른 혈소판응집억제제",
+    "level": "상의",
+    "conflict": false,
+    "mentions": [
+     {
+      "column": "주의해야 할 약 또는 음식",
+      "level": "상의",
+      "evidence": "항응고제, 혈전용해제, 다른 혈소판응집억제제, 지혈제"
+     }
+    ]
+   },
+   {
+    "substance": "지혈제",
+    "level": "상의",
+    "conflict": false,
+    "mentions": [
+     {
+      "column": "주의해야 할 약 또는 음식",
+      "level": "상의",
+      "evidence": "항응고제, 혈전용해제, 다른 혈소판응집억제제, 지혈제"
+     }
+    ]
+   },
+   {
+    "substance": "당뇨병치료제(인슐린제제, 톨부타미드 등)",
+    "level": "상의",
+    "conflict": false,
+    "mentions": [
+     {
+      "column": "주의해야 할 약 또는 음식",
+      "level": "상의",
+      "evidence": "당뇨병치료제(인슐린제제, 톨부타미드 등)"
+     }
+    ]
+   },
+   {
+    "substance": "요산배설촉진제(벤즈브로마론, 프로베네시드)",
+    "level": "상의",
+    "conflict": false,
+    "mentions": [
+     {
+      "column": "주의해야 할 약 또는 음식",
+      "level": "상의",
+      "evidence": "요산배설촉진제(벤즈브로마론, 프로베네시드)"
+     }
+    ]
+   },
+   {
+    "substance": "저용량의 메토트렉세이트",
+    "level": "상의",
+    "conflict": false,
+    "mentions": [
+     {
+      "column": "주의해야 할 약 또는 음식",
+      "level": "상의",
+      "evidence": "저용량의 메토트렉세이트, 리튬제제"
+     }
+    ]
+   },
+   {
+    "substance": "리튬제제",
+    "level": "상의",
+    "conflict": false,
+    "mentions": [
+     {
+      "column": "주의해야 할 약 또는 음식",
+      "level": "상의",
+      "evidence": "저용량의 메토트렉세이트, 리튬제제"
+     }
+    ]
+   },
+   {
+    "substance": "이부프로펜",
+    "level": "상의",
+    "conflict": false,
+    "mentions": [
+     {
+      "column": "주의해야 할 약 또는 음식",
+      "level": "상의",
+      "evidence": "이부프로펜, 나프록센 등 일부 비스테로이드성 소염진통제"
+     }
+    ]
+   },
+   {
+    "substance": "나프록센",
+    "level": "상의",
+    "conflict": false,
+    "mentions": [
+     {
+      "column": "주의해야 할 약 또는 음식",
+      "level": "상의",
+      "evidence": "이부프로펜, 나프록센 등 일부 비스테로이드성 소염진통제"
+     }
+    ]
+   },
+   {
+    "substance": "선택적 세로닌 재흡수 억제제",
+    "level": "상의",
+    "conflict": false,
+    "mentions": [
+     {
+      "column": "주의해야 할 약 또는 음식",
+      "level": "상의",
+      "evidence": "선택적 세로닌 재흡수 억제제, 디곡신"
+     }
+    ]
+   },
+   {
+    "substance": "디곡신",
+    "level": "상의",
+    "conflict": false,
+    "mentions": [
+     {
+      "column": "주의해야 할 약 또는 음식",
+      "level": "상의",
+      "evidence": "선택적 세로닌 재흡수 억제제, 디곡신"
+     }
+    ]
+   },
+   {
+    "substance": "전신 작용 부신피질호르몬 제제(애디슨병 대체요법용 히드로코티손 제외)",
+    "level": "상의",
+    "conflict": false,
+    "mentions": [
+     {
+      "column": "주의해야 할 약 또는 음식",
+      "level": "상의",
+      "evidence": "전신 작용 부신피질호르몬 제제(애디슨병 대체요법용 히드로코티손 제외)"
+     }
+    ]
+   },
+   {
+    "substance": "안지오텐신 전환 효소 억제제",
+    "level": "상의",
+    "conflict": false,
+    "mentions": [
+     {
+      "column": "주의해야 할 약 또는 음식",
+      "level": "상의",
+      "evidence": "안지오텐신 전환 효소 억제제, 발프로산 제제를 복용하는 사람은"
+     }
+    ]
+   },
+   {
+    "substance": "발프로산 제제",
+    "level": "상의",
+    "conflict": false,
+    "mentions": [
+     {
+      "column": "주의해야 할 약 또는 음식",
+      "level": "상의",
+      "evidence": "안지오텐신 전환 효소 억제제, 발프로산 제제를 복용하는 사람은"
+     }
+    ]
+   }
+  ]
+ },
+ "ingredient_categories": {
+  "DL-캄파": "국소마취·진양·청량제",
+  "L-멘톨": "국소마취·진양·청량제",
+  "d-캄파": "국소마취·진양·청량제",
+  "dl-캄파": "국소마취·진양·청량제",
+  "dl-캄퍼": "국소마취·진양·청량제",
+  "l-멘톨": "국소마취·진양·청량제",
+  "고추 80 % 에탄올 연조엑스": "국소마취·진양·청량제",
+  "글리시리진산": "기타",
+  "노닐산바닐릴아미드": "국소마취·진양·청량제",
+  "노닐산바닐아미드": "국소마취·진양·청량제",
+  "니코틴산벤질(피리딘-베타-카르복실산벤질에스테르)": "국소마취·진양·청량제",
+  "덱스판테놀": "피부보호·보습제",
+  "디엘멘톨": "국소마취·진양·청량제",
+  "디클로페낙나트륨": "비스테로이드 소염진통제",
+  "디클로페낙디에틸아민": "비스테로이드 소염진통제",
+  "디클로페낙디에틸암모늄": "비스테로이드 소염진통제",
+  "디클로페낙에폴아민": "비스테로이드 소염진통제",
+  "디펜히드라민": "항히스타민제",
+  "디펜히드라민염산염": "항히스타민제",
+  "록소프로펜나트륨수화물": "비스테로이드 소염진통제",
+  "목별자": "기타",
+  "몰약": "기타",
+  "무정형에스신": "헤파린류",
+  "뮤코폴리사카리드폴리설페이트": "헤파린류",
+  "박하유": "국소마취·진양·청량제",
+  "산초30%에탄올 연조엑스(3.3→1)": "기타",
+  "산초30%에탄올연조엑스(3.3→1)": "기타",
+  "산화아연": "피부보호·보습제",
+  "살리실산글리콜": "비스테로이드 소염진통제",
+  "살리실산디에틸아민": "비스테로이드 소염진통제",
+  "살리실산메틸": "비스테로이드 소염진통제",
+  "알란토인": "피부보호·보습제",
+  "에녹솔론": "기타",
+  "에스신": "헤파린류",
+  "용뇌": "국소마취·진양·청량제",
+  "위령선": "기타",
+  "유향": "기타",
+  "이부프로펜": "비스테로이드 소염진통제",
+  "인도메타신": "비스테로이드 소염진통제",
+  "치자 연조엑스(3.0→1)": "기타",
+  "치자연조엑스 (3.0→1)": "기타",
+  "치자연조엑스(3.0-->1)": "기타",
+  "치자연조엑스(3.0→1)": "기타",
+  "케토프로펜": "비스테로이드 소염진통제",
+  "클로르페니라민말레산염": "항히스타민제",
+  "토코페롤아세테이트": "기타",
+  "티몰": "기타",
+  "펠비낙": "비스테로이드 소염진통제",
+  "플루르비프로펜": "비스테로이드 소염진통제",
+  "피록시캄": "비스테로이드 소염진통제",
+  "피마자": "기타",
+  "헤파린나트륨": "헤파린류",
+  "황백 연조엑스(3.3→1)": "기타",
+  "황백연조엑스 (3.3→1)": "기타",
+  "황백연조엑스(3.3 ->1)": "기타",
+  "황백연조엑스(3.3-->1)": "기타",
+  "황백연조엑스(3.3→1)": "기타"
+ },
+ "stages": [
+  {
+   "stage": "① keyword_filter",
+   "rows_in": 4728,
+   "rows_out": 1089,
+   "calls": 0,
+   "in_tok": 0,
+   "out_tok": 0,
+   "usd": 0.0,
+   "wall_sec": 0.1
+  },
+  {
+   "stage": "② embed_filter",
+   "rows_in": 1089,
+   "rows_out": 784,
+   "calls": 0,
+   "in_tok": 0,
+   "out_tok": 0,
+   "usd": 0.0,
+   "wall_sec": 0.0,
+   "queries": [
+    "부딪혀서 생긴 멍(타박상)과 부기",
+    "이 약은 타박상으로 인한 멍, 부종, 통증, 염증 반응 및 관련 증상에 사용합니다."
+   ],
+   "unique_texts_in": 413,
+   "unique_texts_out": 331
+  },
+  {
+   "stage": "③ sem_filter",
+   "rows_in": 784,
+   "rows_out": 295,
+   "calls": 0,
+   "in_tok": 0,
+   "out_tok": 0,
+   "usd": 0.0,
+   "wall_sec": 0.0,
+   "unique_texts": 154
+  },
+  {
+   "stage": "④ sem_extract",
+   "rows_in": 296,
+   "rows_out": 296,
+   "calls": 0,
+   "in_tok": 0,
+   "out_tok": 0,
+   "usd": 0.0,
+   "wall_sec": 0.0
+  },
+  {
+   "stage": "⑤ sem_classify",
+   "rows_in": 295,
+   "rows_out": 295,
+   "calls": 0,
+   "in_tok": 0,
+   "out_tok": 0,
+   "usd": 0.0,
+   "wall_sec": 0.0
+  },
+  {
+   "stage": "⑥ sem_join",
+   "rows_in": 295,
+   "rows_out": 295,
+   "calls": 223,
+   "in_tok": 46862,
+   "out_tok": 2230,
+   "usd": 0.0,
+   "wall_sec": 251.5,
+   "pairs_full": 1010,
+   "pairs_checked": 223
+  },
+  {
+   "stage": "⑦ verdict",
+   "rows_in": 295,
+   "rows_out": 295,
+   "calls": 0,
+   "in_tok": 0,
+   "out_tok": 0,
+   "usd": 0.0,
+   "wall_sec": 0.0
+  },
+  {
+   "stage": "⑧ group_count",
+   "rows_in": 295,
+   "rows_out": 1,
+   "calls": 0,
+   "in_tok": 0,
+   "out_tok": 0,
+   "usd": 0.0,
+   "wall_sec": 0.0
+  }
+ ],
+ "stats": {
+  "ollama:gemma4:e4b": {
+   "calls": 343,
+   "errors": 0,
+   "input_tokens": 72425,
+   "output_tokens": 3430,
+   "sum_call_sec": 381.0,
+   "avg_sec_per_call": 1.11,
+   "avg_in_tokens": 211,
+   "avg_out_tokens": 10,
+   "usd": 0.0
+  },
+  "cached:claude-opus-5-5-session": {
+   "calls": 0,
+   "errors": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "sum_call_sec": 0.0,
+   "avg_sec_per_call": 0.0,
+   "avg_in_tokens": 0,
+   "avg_out_tokens": 0,
+   "usd": 0.0
+  }
+ }
+}

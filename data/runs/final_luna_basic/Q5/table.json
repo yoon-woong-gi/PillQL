@@ -1,0 +1,4232 @@
+[
+ {
+  "item_seq":"201605549",
+  "name":"리도아번겔(리도카인)",
+  "ingredient":"리도카인",
+  "category":"국소마취·진양·청량제",
+  "category_all":[
+   "국소마취·진양·청량제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"부정맥용제(토카이니드 등)",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"부정맥용제(토카이니드 등)와 함께 사용 시 의사 또는 약사와 상의하십시오"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"201905265",
+  "name":"리도킨연고5%(리도카인)",
+  "ingredient":"리도카인",
+  "category":"국소마취·진양·청량제",
+  "category_all":[
+   "국소마취·진양·청량제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"부정맥용제(토카이니드 등)",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"부정맥용제(토카이니드 등)와 함께 사용 시 의사 또는 약사와 상의하십시오"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"200800378",
+  "name":"큐앤큐바셀린윤나거즈",
+  "ingredient":"백색바셀린",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"198200799",
+  "name":"바스포연고",
+  "ingredient":"바시트라신,네오마이신황산염,폴리믹신B황산염",
+  "category":"항생제",
+  "category_all":[
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"198200102",
+  "name":"바네포연고",
+  "ingredient":"바시트라신,네오마이신황산염,폴리믹신B황산염",
+  "category":"항생제",
+  "category_all":[
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"202002056",
+  "name":"애니큐어연고",
+  "ingredient":"네오마이신황산염,폴리믹신B황산염,바시트라신아연,프라목신염산염",
+  "category":"항생제",
+  "category_all":[
+   "항생제",
+   "국소마취·진양·청량제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201602741",
+  "name":"안티포스연고",
+  "ingredient":"네오마이신황산염,폴리믹신B황산염,바시트라신아연,프라목신염산염",
+  "category":"항생제",
+  "category_all":[
+   "항생제",
+   "국소마취·진양·청량제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201506754",
+  "name":"풀믹신연고",
+  "ingredient":"네오마이신황산염,바시트라신아연,폴리믹신B황산염,프라목신염산염",
+  "category":"항생제",
+  "category_all":[
+   "항생제",
+   "국소마취·진양·청량제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201703045",
+  "name":"쿼드케어연고",
+  "ingredient":"네오마이신황산염,폴리믹신B황산염,바시트라신아연,프라목신염산염",
+  "category":"항생제",
+  "category_all":[
+   "항생제",
+   "국소마취·진양·청량제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201705764",
+  "name":"네오프라신연고",
+  "ingredient":"네오마이신황산염,폴리믹신B황산염,바시트라신아연,프라목신염산염",
+  "category":"항생제",
+  "category_all":[
+   "항생제",
+   "국소마취·진양·청량제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200401126",
+  "name":"프라믹신연고(수출명:안티바이오틱오인트먼트플러스패인릴리이버)",
+  "ingredient":"네오마이신황산염,바시트라신아연,폴리믹신B황산염,프라목신염산염",
+  "category":"항생제",
+  "category_all":[
+   "항생제",
+   "국소마취·진양·청량제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201802006",
+  "name":"케어믹신플러스연고",
+  "ingredient":"네오마이신황산염,폴리믹신B황산염,바시트라신아연,프라목신염산염",
+  "category":"항생제",
+  "category_all":[
+   "항생제",
+   "국소마취·진양·청량제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200307984",
+  "name":"박티그라멸균거즈(클로르헥시딘아세트산염)",
+  "ingredient":"클로르헥시딘아세트산염",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"비누",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"비누나 다른 음이온성 물질, 요오드화 칼륨, 산화성 상처 세척제와 함께"
+     }
+    ]
+   },
+   {
+    "substance":"음이온성 물질",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"다른 음이온성 물질, 요오드화 칼륨, 산화성 상처 세척제와 함께"
+     }
+    ]
+   },
+   {
+    "substance":"요오드화 칼륨",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"요오드화 칼륨, 산화성 상처 세척제와 함께 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"산화성 상처 세척제",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"산화성 상처 세척제와 함께 사용하지 마십시오."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"201907733",
+  "name":"동아제약D-판테놀연고",
+  "ingredient":"D-판테놀",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"199604959",
+  "name":"미보(MEBO)연고",
+  "ingredient":"베타시토스테롤",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201404363",
+  "name":"디판셉틱크림",
+  "ingredient":"D-판테놀,클로르헥시딘염산염",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"소독제",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"다른 소독제 또는 방부제와 함께 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"방부제",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"다른 소독제 또는 방부제와 함께 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"계면활성제",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"계면활성제 및 기타 음이온성 약물과 배합해서 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"음이온성 약물",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"계면활성제 및 기타 음이온성 약물과 배합해서 사용하지 마십시오."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"200500986",
+  "name":"바른솔크림",
+  "ingredient":"D-판테놀,클로르헥시딘염산염",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"소독제",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"다른 소독제 또는 방부제와 함께 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"방부제",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"다른 소독제 또는 방부제와 함께 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"계면활성제",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"계면활성제 및 기타 음이온성 약물과 배합해서 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"음이온성 약물",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"계면활성제 및 기타 음이온성 약물과 배합해서 사용하지 마십시오."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"200502922",
+  "name":"새솔크림",
+  "ingredient":"D-판테놀,클로르헥시딘염산염",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제",
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"소독제",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"다른 소독제 또는 방부제와 함께 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"방부제",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"다른 소독제 또는 방부제와 함께 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"계면활성제",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"계면활성제 및 기타 음이온성 약물과 배합해서 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"음이온성 약물",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"계면활성제 및 기타 음이온성 약물과 배합해서 사용하지 마십시오."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"202201637",
+  "name":"덱스판연고(D-판테놀)",
+  "ingredient":"D-판테놀",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"202107682",
+  "name":"경동판테놀연고(덱스판테놀)",
+  "ingredient":"덱스판테놀",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"202300165",
+  "name":"판테뉴크림(D-판테놀)",
+  "ingredient":"D-판테놀",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"202300257",
+  "name":"조아덱스판크림(D-판테놀)",
+  "ingredient":"D-판테놀",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"202402822",
+  "name":"이지판테놀연고(D-판테놀)",
+  "ingredient":"D-판테놀",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"202500870",
+  "name":"판테놀케어연고(D-판테놀)",
+  "ingredient":"D-판테놀",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201906681",
+  "name":"비스텐연고(D-판테놀)",
+  "ingredient":"D-판테놀",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200510975",
+  "name":"비판텐연고(덱스판테놀)",
+  "ingredient":"덱스판테놀",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200810573",
+  "name":"덱스파놀연고(D-판테놀)",
+  "ingredient":"D-판테놀",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"202502135",
+  "name":"판테올크림(D-판테놀)",
+  "ingredient":"D-판테놀",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200501105",
+  "name":"태극아즈렌에스크림(구아야줄렌)",
+  "ingredient":"구아야줄렌",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201309340",
+  "name":"나오덤크림(구아야줄렌)",
+  "ingredient":"구아야줄렌",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200903570",
+  "name":"케어번연고(구아야줄렌)",
+  "ingredient":"구아야줄렌",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200200836",
+  "name":"태극아즈렌에스연고(구아야줄렌)",
+  "ingredient":"구아야줄렌",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200905978",
+  "name":"번세이프크림(구아야줄렌)",
+  "ingredient":"구아야줄렌",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201800613",
+  "name":"아줄렌에스연고(구아야줄렌)",
+  "ingredient":"구아야줄렌",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201402801",
+  "name":"아줄린연고(구아야줄렌)",
+  "ingredient":"구아야줄렌",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200402866",
+  "name":"리렌스연고(구아야줄렌)",
+  "ingredient":"구아야줄렌",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200002463",
+  "name":"베타엠크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201803219",
+  "name":"베타손크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"202001706",
+  "name":"더마베타신크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201908451",
+  "name":"센스지크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"202007594",
+  "name":"셀라손크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200300640",
+  "name":"쎄레론지크림(수출명: GENTAX B Cream)",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201908278",
+  "name":"리큐번크림(구아야줄렌)",
+  "ingredient":"구아야줄렌",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201903110",
+  "name":"안티렌크림(구아야줄렌)",
+  "ingredient":"구아야줄렌",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201505086",
+  "name":"메타겐크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200801734",
+  "name":"아실로크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200001516",
+  "name":"컴비덤지크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200001729",
+  "name":"쎄레손크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"202107980",
+  "name":"메타지크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200009624",
+  "name":"아셈지크림(수출명:라밴덤크림,비겐덤크림)",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"202203646",
+  "name":"세피덤지엔크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"199601054",
+  "name":"쎄실크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201901619",
+  "name":"더마굿크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200001595",
+  "name":"세르나크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201506696",
+  "name":"쎌렉스킨지크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201110342",
+  "name":"세라덤크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200401143",
+  "name":"지스톤크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"199604632",
+  "name":"비아핀에멀젼(트롤아민)",
+  "ingredient":"트롤아민",
+  "category":"피부보호·보습제",
+  "category_all":[
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200003152",
+  "name":"세스틴크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200002388",
+  "name":"카라밴크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200003982",
+  "name":"아몰지에이크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200201551",
+  "name":"더마쎄지크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200703089",
+  "name":"쎄라손크림(수출용)",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200002441",
+  "name":"데마코트에스크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"197100059",
+  "name":"쎄레스톤지크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200001771",
+  "name":"쎌스톤크림",
+  "ingredient":"겐타마이신황산염,베타메타손발레레이트",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200001364",
+  "name":"프러스지크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200001564",
+  "name":"크로베겐에이크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200301992",
+  "name":"베로신지크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200004086",
+  "name":"노바손크림",
+  "ingredient":"겐타마이신황산염,베타메타손발레레이트",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200003434",
+  "name":"레스톤크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200902987",
+  "name":"쎄레톤크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201405279",
+  "name":"클리스톤지크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200002990",
+  "name":"크마론지크림",
+  "ingredient":"겐타마이신황산염,베타메타손발레레이트",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200003491",
+  "name":"크린지크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"199400871",
+  "name":"아이지크림(수출용)",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200002813",
+  "name":"엘스킨크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200003101",
+  "name":"쎄코론지크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200612692",
+  "name":"베라스톤크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200002774",
+  "name":"베데스타-지크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200000561",
+  "name":"아리코트에스크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200001146",
+  "name":"새크라손크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200001099",
+  "name":"쎄레코트크림",
+  "ingredient":"겐타마이신황산염,베타메타손발레레이트",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200301635",
+  "name":"나이베라크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200002833",
+  "name":"베타겐지크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200100584",
+  "name":"쎄레마일드연고",
+  "ingredient":"히드로코르티손아세테이트,디펜히드라민염산염,산화아연",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항히스타민제",
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201606639",
+  "name":"더마스킨연고",
+  "ingredient":"히드로코르티손아세테이트,디펜히드라민염산염,산화아연",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항히스타민제",
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201602246",
+  "name":"클리마일드연고",
+  "ingredient":"히드로코르티손아세테이트,디펜히드라민염산염,산화아연",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항히스타민제",
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200500434",
+  "name":"더마큐연고",
+  "ingredient":"히드로코르티손아세테이트,디펜히드라민염산염,산화아연",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항히스타민제",
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200401051",
+  "name":"이보드람연고",
+  "ingredient":"히드로코르티손아세테이트,디펜히드라민염산염,산화아연",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항히스타민제",
+   "피부보호·보습제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"201900271",
+  "name":"더마스탑크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"200501357",
+  "name":"쎄레스틴크림",
+  "ingredient":"베타메타손발레레이트,겐타마이신황산염",
+  "category":"스테로이드",
+  "category_all":[
+   "스테로이드",
+   "항생제"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+
+  ]
+ },
+ {
+  "item_seq":"202303116",
+  "name":"삼현포비돈요오드액",
+  "ingredient":"포비돈요오드",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"방사성요오드",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"방사성요오드치료 전후"
+     }
+    ]
+   },
+   {
+    "substance":"리튬",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"리튬치료, 과산화수소수와 함께 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"과산화수소수",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"리튬치료, 과산화수소수와 함께 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"클로르헥시딘",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"클로르헥시딘, 설파디아진·은화합물, 알칼리 및 수은 함유 제제"
+     }
+    ]
+   },
+   {
+    "substance":"설파디아진·은화합물",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"설파디아진·은화합물, 알칼리 및 수은 함유 제제"
+     }
+    ]
+   },
+   {
+    "substance":"알칼리",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"알칼리 및 수은 함유 제제, 효소성분의 상처치료제와 함께 사용하는 경우"
+     }
+    ]
+   },
+   {
+    "substance":"수은 함유 제제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"수은 함유 제제, 효소성분의 상처치료제와 함께 사용하는 경우"
+     }
+    ]
+   },
+   {
+    "substance":"효소성분의 상처치료제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"효소성분의 상처치료제와 함께 사용하는 경우 의사 또는 약사와 상의하십시오"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"202302826",
+  "name":"포리비돈연고(포비돈요오드)",
+  "ingredient":"포비돈요오드",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"방사성요오드",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"방사성요오드 치료 전후"
+     }
+    ]
+   },
+   {
+    "substance":"리튬",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"리튬치료, 과산화수소수와 함께 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"과산화수소수",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"리튬치료, 과산화수소수와 함께 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"클로르헥시딘",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"클로르헥시딘, 설파디아진·은화합물, 알칼리 및 수은 함유 제제"
+     }
+    ]
+   },
+   {
+    "substance":"설파디아진·은화합물",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"설파디아진·은화합물, 알칼리 및 수은 함유 제제"
+     }
+    ]
+   },
+   {
+    "substance":"알칼리",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"알칼리 및 수은 함유 제제, 효소성분의 상처치료제와 함께 사용하는 경우"
+     }
+    ]
+   },
+   {
+    "substance":"수은 함유 제제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"수은 함유 제제, 효소성분의 상처치료제와 함께 사용하는 경우"
+     }
+    ]
+   },
+   {
+    "substance":"효소성분의 상처치료제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"효소성분의 상처치료제와 함께 사용하는 경우 의사 또는 약사와 상의하십시오"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"200611367",
+  "name":"그린포비돈스틱스왑(포비돈요오드)",
+  "ingredient":"포비돈 요오드",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"방사성요오드",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"방사성요오드 치료 전후 환자는 이 약을 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"다른 제제",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"다른 제제와 혼합해서 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"과산화수소",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"과산화수소를 함께 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"리튬제제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"리튬제제, 클로르헥시딘, 설파디아진 은화합물, 알칼리"
+     }
+    ]
+   },
+   {
+    "substance":"클로르헥시딘",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"클로르헥시딘, 설파디아진 은화합물, 알칼리, 수은을 함유한 제제"
+     }
+    ]
+   },
+   {
+    "substance":"설파디아진 은화합물",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"설파디아진 은화합물, 알칼리, 수은을 함유한 제제"
+     }
+    ]
+   },
+   {
+    "substance":"알칼리",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"알칼리, 수은을 함유한 제제, 효소성분의 상처치료제를 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"수은을 함유한 제제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"수은을 함유한 제제, 효소성분의 상처치료제를 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"효소성분의 상처치료제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"효소성분의 상처치료제를 함께 사용 시 의사 또는 약사와 상의하십시오."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"200709598",
+  "name":"큐앤큐포비돈탈지면볼(중)(포비돈요오드)",
+  "ingredient":"포비돈요오드",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"방사성요오드",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"방사성요오드치료전후 환자"
+     }
+    ]
+   },
+   {
+    "substance":"다른 제제",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"다른 제제와 혼합해서 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"과산화수소",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"과산화수소와 함께 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"리튬제제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"리튬제제, 클로르헥시딘, 설파디아진ㆍ은화합물, 알칼리"
+     }
+    ]
+   },
+   {
+    "substance":"클로르헥시딘",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"클로르헥시딘, 설파디아진ㆍ은화합물, 알칼리, 수은을 함유한 제제"
+     }
+    ]
+   },
+   {
+    "substance":"설파디아진ㆍ은화합물",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"설파디아진ㆍ은화합물, 알칼리, 수은을 함유한 제제"
+     }
+    ]
+   },
+   {
+    "substance":"알칼리",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"알칼리, 수은을 함유한 제제, 효소성분의 상처치료제와 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"수은을 함유한 제제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"수은을 함유한 제제, 효소성분의 상처치료제와 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"효소성분의 상처치료제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"효소성분의 상처치료제와 함께 사용 시 의사 또는 약사와 상의하십시오."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"200302817",
+  "name":"구미포비스왑스틱(포비돈요오드)(수출명:포비딕)",
+  "ingredient":"포비돈 요오드",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"방사성요오드",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"방사성요오드 치료 전후 환자는 이 약을 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"다른 제제",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"다른 제제와 혼합해서 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"과산화수소",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"과산화수소를 함께 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"리튬제제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"리튬제제, 클로르헥시딘, 설파디아진 은화합물, 알칼리"
+     }
+    ]
+   },
+   {
+    "substance":"클로르헥시딘",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"클로르헥시딘, 설파디아진 은화합물, 알칼리, 수은을 함유한 제제"
+     }
+    ]
+   },
+   {
+    "substance":"설파디아진 은화합물",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"설파디아진 은화합물, 알칼리, 수은을 함유한 제제"
+     }
+    ]
+   },
+   {
+    "substance":"알칼리",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"알칼리, 수은을 함유한 제제, 효소성분의 상처치료제를 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"수은을 함유한 제제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"수은을 함유한 제제, 효소성분의 상처치료제를 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"효소성분의 상처치료제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"효소성분의 상처치료제를 함께 사용 시 의사 또는 약사와 상의하십시오."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"199900420",
+  "name":"성광포스틱스왑액(포비돈요오드)",
+  "ingredient":"포비돈 요오드,포비돈요오드",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"방사성요오드",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"방사성요오드 치료 전후 환자는 이 약을 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"다른 제제",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"다른 제제와 혼합해서 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"과산화수소",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"과산화수소를 함께 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"리튬제제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"리튬제제, 클로르헥시딘, 설파디아진 은화합물, 알칼리"
+     }
+    ]
+   },
+   {
+    "substance":"클로르헥시딘",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"클로르헥시딘, 설파디아진 은화합물, 알칼리, 수은을 함유한 제제"
+     }
+    ]
+   },
+   {
+    "substance":"설파디아진 은화합물",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"설파디아진 은화합물, 알칼리, 수은을 함유한 제제"
+     }
+    ]
+   },
+   {
+    "substance":"알칼리",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"알칼리, 수은을 함유한 제제, 효소성분의 상처치료제를 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"수은을 함유한 제제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"수은을 함유한 제제, 효소성분의 상처치료제를 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"효소성분의 상처치료제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"효소성분의 상처치료제를 함께 사용 시 의사 또는 약사와 상의하십시오."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"200302822",
+  "name":"큐앤큐포비돈스틱스왑(포비돈요오드)",
+  "ingredient":"포비돈요오드",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"방사성요오드",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"방사성요오드치료전후 환자"
+     }
+    ]
+   },
+   {
+    "substance":"다른 제제",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"다른 제제와 혼합해서 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"과산화수소",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"과산화수소와 함께 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"리튬제제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"리튬제제, 클로르헥시딘, 설파디아진ㆍ은화합물, 알칼리"
+     }
+    ]
+   },
+   {
+    "substance":"클로르헥시딘",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"클로르헥시딘, 설파디아진ㆍ은화합물, 알칼리, 수은을 함유한 제제"
+     }
+    ]
+   },
+   {
+    "substance":"설파디아진ㆍ은화합물",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"설파디아진ㆍ은화합물, 알칼리, 수은을 함유한 제제"
+     }
+    ]
+   },
+   {
+    "substance":"알칼리",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"알칼리, 수은을 함유한 제제, 효소성분의 상처치료제와 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"수은을 함유한 제제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"수은을 함유한 제제, 효소성분의 상처치료제와 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"효소성분의 상처치료제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"효소성분의 상처치료제와 함께 사용 시 의사 또는 약사와 상의하십시오."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"200713754",
+  "name":"큐앤큐포비돈탈지면볼(소)",
+  "ingredient":"포비돈요오드",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"방사성요오드",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"방사성요오드치료전후 환자"
+     }
+    ]
+   },
+   {
+    "substance":"다른 제제",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"다른 제제와 혼합해서 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"과산화수소",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"과산화수소와 함께 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"리튬제제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"리튬제제, 클로르헥시딘, 설파디아진ㆍ은화합물, 알칼리"
+     }
+    ]
+   },
+   {
+    "substance":"클로르헥시딘",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"클로르헥시딘, 설파디아진ㆍ은화합물, 알칼리, 수은을 함유한 제제"
+     }
+    ]
+   },
+   {
+    "substance":"설파디아진ㆍ은화합물",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"설파디아진ㆍ은화합물, 알칼리, 수은을 함유한 제제"
+     }
+    ]
+   },
+   {
+    "substance":"알칼리",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"알칼리, 수은을 함유한 제제, 효소성분의 상처치료제와 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"수은을 함유한 제제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"수은을 함유한 제제, 효소성분의 상처치료제와 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"효소성분의 상처치료제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"효소성분의 상처치료제와 함께 사용 시 의사 또는 약사와 상의하십시오."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"201308657",
+  "name":"한창멸균포비돈스왑스틱",
+  "ingredient":"포비돈 요오드",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"방사성요오드",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"방사성요오드 치료 전후 환자는 이 약을 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"다른 제제",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"다른 제제와 혼합해서 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"과산화수소",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"과산화수소를 함께 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"리튬제제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"리튬제제, 클로르헥시딘, 설파디아진 은화합물, 알칼리"
+     }
+    ]
+   },
+   {
+    "substance":"클로르헥시딘",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"클로르헥시딘, 설파디아진 은화합물, 알칼리, 수은을 함유한 제제"
+     }
+    ]
+   },
+   {
+    "substance":"설파디아진 은화합물",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"설파디아진 은화합물, 알칼리, 수은을 함유한 제제"
+     }
+    ]
+   },
+   {
+    "substance":"알칼리",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"알칼리, 수은을 함유한 제제, 효소성분의 상처치료제를 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"수은을 함유한 제제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"수은을 함유한 제제, 효소성분의 상처치료제를 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"효소성분의 상처치료제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"효소성분의 상처치료제를 함께 사용 시 의사 또는 약사와 상의하십시오."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"200005559",
+  "name":"1.큐앤큐포비돈거즈볼-중(포비돈요오드)2.큐앤큐포비돈거즈볼-대(포비돈요오드)",
+  "ingredient":"포비돈요오드",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"방사성요오드",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"방사성요오드치료전후 환자"
+     }
+    ]
+   },
+   {
+    "substance":"다른 제제",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"다른 제제와 혼합해서 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"과산화수소",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"과산화수소와 함께 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"리튬제제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"리튬제제, 클로르헥시딘, 설파디아진ㆍ은화합물, 알칼리"
+     }
+    ]
+   },
+   {
+    "substance":"클로르헥시딘",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"클로르헥시딘, 설파디아진ㆍ은화합물, 알칼리, 수은을 함유한 제제"
+     }
+    ]
+   },
+   {
+    "substance":"설파디아진ㆍ은화합물",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"설파디아진ㆍ은화합물, 알칼리, 수은을 함유한 제제"
+     }
+    ]
+   },
+   {
+    "substance":"알칼리",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"알칼리, 수은을 함유한 제제, 효소성분의 상처치료제와 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"수은을 함유한 제제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"수은을 함유한 제제, 효소성분의 상처치료제와 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"효소성분의 상처치료제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"효소성분의 상처치료제와 함께 사용 시 의사 또는 약사와 상의하십시오."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"200901683",
+  "name":"큐앤큐포비돈요오드탈지면볼(대)",
+  "ingredient":"포비돈요오드",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"방사성요오드",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"방사성요오드 치료 전후 환자는 이 약을 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"다른 제제",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"다른 제제와 혼합해서 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"과산화수소",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"과산화수소와 함께 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"리튬제제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"리튬제제, 클로르헥시딘, 설파디아진ㆍ은화합물, 알칼리"
+     }
+    ]
+   },
+   {
+    "substance":"클로르헥시딘",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"클로르헥시딘, 설파디아진ㆍ은화합물, 알칼리, 수은을 함유한 제제"
+     }
+    ]
+   },
+   {
+    "substance":"설파디아진ㆍ은화합물",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"설파디아진ㆍ은화합물, 알칼리, 수은을 함유한 제제"
+     }
+    ]
+   },
+   {
+    "substance":"알칼리",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"알칼리, 수은을 함유한 제제, 효소성분의 상처치료제와 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"수은을 함유한 제제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"수은을 함유한 제제, 효소성분의 상처치료제와 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"효소성분의 상처치료제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"효소성분의 상처치료제와 함께 사용 시 의사 또는 약사와 상의하십시오."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"200210726",
+  "name":"베세틴액(포비돈요오드)",
+  "ingredient":"포비돈 요오드",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"방사성요오드",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"방사성요오드 치료 전후 환자는 이 약을 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"다른 제제",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"다른 제제와 혼합해서 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"과산화수소",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"과산화수소를 함께 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"리튬제제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"리튬제제, 클로르헥시딘, 설파디아진 은화합물, 알칼리"
+     }
+    ]
+   },
+   {
+    "substance":"클로르헥시딘",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"클로르헥시딘, 설파디아진 은화합물, 알칼리, 수은을 함유한 제제"
+     }
+    ]
+   },
+   {
+    "substance":"설파디아진 은화합물",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"설파디아진 은화합물, 알칼리, 수은을 함유한 제제"
+     }
+    ]
+   },
+   {
+    "substance":"알칼리",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"알칼리, 수은을 함유한 제제, 효소성분의 상처치료제를 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"수은을 함유한 제제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"수은을 함유한 제제, 효소성분의 상처치료제를 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"효소성분의 상처치료제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"효소성분의 상처치료제를 함께 사용 시 의사 또는 약사와 상의하십시오."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"200001760",
+  "name":"베타딘액(포비돈요오드)",
+  "ingredient":"포비돈요오드",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"방사성요오드",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"방사성요오드 치료 전후 환자는 이 약을 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"다른 제제",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"다른 제제와 혼합해서 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"과산화수소",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"과산화수소를 함께 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"리튬제제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"리튬제제, 클로르헥시딘, 설파디아진 은화합물, 알칼리"
+     }
+    ]
+   },
+   {
+    "substance":"클로르헥시딘",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"클로르헥시딘, 설파디아진 은화합물, 알칼리, 수은을 함유한 제제"
+     }
+    ]
+   },
+   {
+    "substance":"설파디아진 은화합물",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"설파디아진 은화합물, 알칼리, 수은을 함유한 제제"
+     }
+    ]
+   },
+   {
+    "substance":"알칼리",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"알칼리, 수은을 함유한 제제, 효소성분의 상처치료제를 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"수은을 함유한 제제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"수은을 함유한 제제, 효소성분의 상처치료제를 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"효소성분의 상처치료제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"효소성분의 상처치료제를 함께 사용 시 의사 또는 약사와 상의하십시오."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"197600172",
+  "name":"포타딘액(포비돈요오드)",
+  "ingredient":"포비돈 요오드",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"방사성요오드",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"방사성요오드 치료 전후 환자는 이 약을 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"다른 제제",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"다른 제제와 혼합해서 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"과산화수소",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"과산화수소를 함께 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"리튬제제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"리튬제제, 클로르헥시딘, 설파디아진 은화합물, 알칼리"
+     }
+    ]
+   },
+   {
+    "substance":"클로르헥시딘",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"클로르헥시딘, 설파디아진 은화합물, 알칼리, 수은을 함유한 제제"
+     }
+    ]
+   },
+   {
+    "substance":"설파디아진 은화합물",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"설파디아진 은화합물, 알칼리, 수은을 함유한 제제"
+     }
+    ]
+   },
+   {
+    "substance":"알칼리",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"알칼리, 수은을 함유한 제제, 효소성분의 상처치료제를 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"수은을 함유한 제제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"수은을 함유한 제제, 효소성분의 상처치료제를 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"효소성분의 상처치료제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"효소성분의 상처치료제를 함께 사용 시 의사 또는 약사와 상의하십시오."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"199503352",
+  "name":"그린포비돈요오드액(수출명 : Green Povidone-Iodine Topical Solution)",
+  "ingredient":"포비돈 요오드",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"방사성요오드",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"방사성요오드 치료 전후 환자는 이 약을 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"다른 제제",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"다른 제제와 혼합해서 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"과산화수소",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"과산화수소를 함께 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"리튬제제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"리튬제제, 클로르헥시딘, 설파디아진 은화합물, 알칼리"
+     }
+    ]
+   },
+   {
+    "substance":"클로르헥시딘",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"클로르헥시딘, 설파디아진 은화합물, 알칼리, 수은을 함유한 제제"
+     }
+    ]
+   },
+   {
+    "substance":"설파디아진 은화합물",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"설파디아진 은화합물, 알칼리, 수은을 함유한 제제"
+     }
+    ]
+   },
+   {
+    "substance":"알칼리",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"알칼리, 수은을 함유한 제제, 효소성분의 상처치료제를 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"수은을 함유한 제제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"수은을 함유한 제제, 효소성분의 상처치료제를 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"효소성분의 상처치료제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"효소성분의 상처치료제를 함께 사용 시 의사 또는 약사와 상의하십시오."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"199900422",
+  "name":"성광포비딘(포비돈요오드액10%)",
+  "ingredient":"포비돈요오드",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"방사성요오드",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"방사성요오드 치료 전후 환자는 이 약을 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"다른 제제",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"다른 제제와 혼합해서 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"과산화수소",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"과산화수소를 함께 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"리튬제제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"리튬제제, 클로르헥시딘, 설파디아진 은화합물, 알칼리"
+     }
+    ]
+   },
+   {
+    "substance":"클로르헥시딘",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"클로르헥시딘, 설파디아진 은화합물, 알칼리, 수은을 함유한 제제"
+     }
+    ]
+   },
+   {
+    "substance":"설파디아진 은화합물",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"설파디아진 은화합물, 알칼리, 수은을 함유한 제제"
+     }
+    ]
+   },
+   {
+    "substance":"알칼리",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"알칼리, 수은을 함유한 제제, 효소성분의 상처치료제를 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"수은을 함유한 제제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"수은을 함유한 제제, 효소성분의 상처치료제를 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"효소성분의 상처치료제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"효소성분의 상처치료제를 함께 사용 시 의사 또는 약사와 상의하십시오."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"200203626",
+  "name":"구미포비돈요오드액",
+  "ingredient":"포비돈 요오드",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"방사성요오드",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"방사성요오드 치료 전후 환자는 이 약을 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"다른 제제",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"다른 제제와 혼합해서 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"과산화수소",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"과산화수소를 함께 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"리튬제제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"리튬제제, 클로르헥시딘, 설파디아진 은화합물, 알칼리"
+     }
+    ]
+   },
+   {
+    "substance":"클로르헥시딘",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"클로르헥시딘, 설파디아진 은화합물, 알칼리, 수은을 함유한 제제"
+     }
+    ]
+   },
+   {
+    "substance":"설파디아진 은화합물",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"설파디아진 은화합물, 알칼리, 수은을 함유한 제제"
+     }
+    ]
+   },
+   {
+    "substance":"알칼리",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"알칼리, 수은을 함유한 제제, 효소성분의 상처치료제를 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"수은을 함유한 제제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"수은을 함유한 제제, 효소성분의 상처치료제를 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"효소성분의 상처치료제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"효소성분의 상처치료제를 함께 사용 시 의사 또는 약사와 상의하십시오."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"198701196",
+  "name":"하이플포비돈요오드액",
+  "ingredient":"포비돈요오드",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"방사성요오드",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"방사성요오드 치료 전후 환자는 이 약을 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"다른 제제",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"다른 제제와 혼합해서 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"과산화수소",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"과산화수소를 함께 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"리튬제제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"리튬제제, 클로르헥시딘, 설파디아진 은화합물, 알칼리"
+     }
+    ]
+   },
+   {
+    "substance":"클로르헥시딘",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"클로르헥시딘, 설파디아진 은화합물, 알칼리, 수은을 함유한 제제"
+     }
+    ]
+   },
+   {
+    "substance":"설파디아진 은화합물",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"설파디아진 은화합물, 알칼리, 수은을 함유한 제제"
+     }
+    ]
+   },
+   {
+    "substance":"알칼리",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"알칼리, 수은을 함유한 제제, 효소성분의 상처치료제를 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"수은을 함유한 제제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"수은을 함유한 제제, 효소성분의 상처치료제를 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"효소성분의 상처치료제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"효소성분의 상처치료제를 함께 사용 시 의사 또는 약사와 상의하십시오."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"198000168",
+  "name":"포타딘연고(포비돈요오드)",
+  "ingredient":"포비돈 요오드",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"방사성요오드",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"방사성요오드치료전후 환자"
+     }
+    ]
+   },
+   {
+    "substance":"다른 제제",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"다른 제제와 혼합해서 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"과산화수소",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"과산화수소와 함께 사용하지 마십시오."
+     }
+    ]
+   },
+   {
+    "substance":"리튬",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"리튬치료를 받고 있는 환자에게 이 약의 규칙적인 사용을 피하십시오."
+     }
+    ]
+   },
+   {
+    "substance":"클로르헥시딘",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"클로르헥시딘, 설파디아진ㆍ은화합물, 알칼리, 수은을 함유한 제제"
+     }
+    ]
+   },
+   {
+    "substance":"설파디아진ㆍ은화합물",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"설파디아진ㆍ은화합물, 알칼리, 수은을 함유한 제제"
+     }
+    ]
+   },
+   {
+    "substance":"알칼리",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"알칼리, 수은을 함유한 제제, 효소성분의 상처치료제와 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"수은을 함유한 제제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"수은을 함유한 제제, 효소성분의 상처치료제와 함께 사용 시"
+     }
+    ]
+   },
+   {
+    "substance":"효소성분의 상처치료제",
+    "level":"상의",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"상의",
+      "evidence":"효소성분의 상처치료제와 함께 사용 시 의사 또는 약사와 상의하십시오."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"201602963",
+  "name":"티비엑스자임액(알킬디아미노에틸글리신염산염액)",
+  "ingredient":"알킬디아미노에틸글리신염산염액40%",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"소독제",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"사용상 주의사항",
+      "level":"금지",
+      "evidence":"다른 소독제와 혼합하여 사용하지 마십시오."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "item_seq":"200004835",
+  "name":"그린태고액1%(알킬디아미노에틸글리신염산염액)",
+  "ingredient":"알킬디아미노에틸글리신염산염액40%",
+  "category":"기타",
+  "category_all":[
+   "기타"
+  ],
+  "verdict":"언급없음",
+  "verdict_conflict":false,
+  "matched":[
+
+  ],
+  "warnings":[
+   {
+    "substance":"소독제",
+    "level":"금지",
+    "conflict":false,
+    "mentions":[
+     {
+      "column":"주의해야 할 약 또는 음식",
+      "level":"금지",
+      "evidence":"다른 소독제와 함께 사용하지 마십시오."
+     }
+    ]
+   }
+  ]
+ }
+]
