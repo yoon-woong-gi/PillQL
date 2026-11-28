@@ -85,7 +85,7 @@ python3 scripts/compare_runs.py 기준=data/runs/baseline_filter 최적화=data/
 
 | 단계 | 옵션 | 기본값 |
 |---|---|---|
-| ③ 증상 판단 (질의마다) | `--filter-llm`, `--filter-workers` | `openai:gpt-6-luna`, 동시 8개 (질의당 약 $0.02. `.env`에 `OPENAI_API_KEY`가 없으면 경고 후 `--llm`으로 실행) |
+| ③ 증상 판단 (질의마다) | `--filter-llm`, `--filter-workers` | `openai:gpt-6-luna`, 동시 8개 (질의당 약 \$0.02. `.env`에 `OPENAI_API_KEY`가 없으면 경고 후 `--llm`으로 실행) |
 | ②⑥ (질의마다) | `--llm` | `ollama:gemma4:e4b` |
 | ④ 추출 (1회 계산) | `--extract-llm` | `cached:claude-opus-5-5-session` |
 | ⑤ 성분 계열 (1회 계산) | `--classify-llm` | `cached:claude-opus-5-5-session` (없는 성분은 `--llm`이 대신) |
