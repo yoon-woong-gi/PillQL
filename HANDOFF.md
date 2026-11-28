@@ -798,6 +798,7 @@ python3 scripts/show_tables.py data/runs/latest/Q1 -o q1_example.md             
 ---
 
 ## 변경 이력
+- **2026-11-28 (15)** 베이스라인을 최종 시스템과 **같은 모델(gpt-6-luna)**로 다시 실행 (Q1~Q6, `baseline_rag_luna`, `baseline_single_luna`, 채점 `data/judge/eval_baselines.md`): 최종 답 잘못 추천 합계 파이프라인 3개 vs 단일 프롬프트 81개(Q3 50개 — 아스피린 라벨의 소염진통제 경고 누락), RAG는 k=40에서도 Q1 정답 145개 중 5개만 찾고 Q2에서 소염진통 파스 11개를 잘못 추천. 단일 프롬프트는 질의당 약 $0.11·입력 토큰 약 73만(파이프라인 ③의 약 6배). `scripts/baselines.py`에 `--llm` 옵션 추가. GitHub 저장소에 업로드 (`yoon-woong-gi/PillQL`, 공개, `.env`·과제 PDF 제외)
 - **2026-11-28 (14)** D13 프롬프트 확정: 기준 프롬프트 v2(`persona2`, 예시를 빼고 기준 문서를 일반 규칙으로)를 기본값으로. v1이 Q5에서 과적합(화상 소독제 누락)을 보여 고쳤고, **수정에 쓰지 않은 새 검증 질의 Q6(타이레놀 + 감기 코막힘)**으로 한 번만 확인: v2 0.955(잘못 추천 0, 식염수 코 세척 2개 놓침), luna 기본 1.000, v1 1.000, e4b 0.905 (`data/judge/eval_prompt_q6.md`). 최종 설정으로 Q1~Q6 전체 실행 → `data/runs/final_luna/` (이전 luna 기본 프롬프트 결과는 `final_luna_basic/`), 잘못 추천 합계 3개 (Q1 2, Q3 1). Q6용 임시 추출 23개·성분 7개·경고 정답 23개 추가
 - **2026-11-28 (13)** 현재 설정(③ luna, 기본 프롬프트)으로 Q1~Q5 전체 실행 → `data/runs/final_luna/Q*_tables.md`, 채점 `data/judge/eval_final_luna.md`. 최종 답 잘못 추천/놓침: Q1 46/15 (이전 49/20), **Q2 2/0 (이전 1/4 — 유일한 정답 멘톨 겔 4개를 이제 찾음)**, Q3 1/0, Q4 1/0, Q5 2/0. luna가 새로 통과시킨 제품의 라벨 32개·성분 14개는 임시 결과로 추가, Q5 경고 정답 20개 추가
 - **2026-11-28 (12)** D13 모델 확정: ③ 기본 = **gpt-6-luna** (`--filter-llm`, 동시 호출 `--filter-workers 8`, OpenAI 키 없으면 경고 후 e4b). 검증 질의 Q5(화상) 추가와 4가지 구성 비교(`data/judge/eval_q5_heldout.md`), 요약본 `HANDOFF_SUMMARY.md` 작성. `data/runs/final`은 아직 이전 설정(e4b ③) 결과 → ③ 프롬프트를 정한 뒤 다시 만들 예정

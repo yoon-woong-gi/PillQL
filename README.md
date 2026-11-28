@@ -137,7 +137,15 @@ data/            drugs.csv, cache/(LLM 결과 캐시), runs/(실행 결과), sta
 HANDOFF.md       팀 내부 인수인계 노트 (결정 사항, 실험 기록, 발표용 표현 가이드)
 ```
 
-## 7. 정답 평가
+## 7. 베이스라인
+
+```bash
+python3 scripts/baselines.py rag    --llm openai:gpt-6-luna --name baseline_rag_luna          # RAG (k=5,10,20,40)
+python3 scripts/baselines.py single --llm openai:gpt-6-luna --workers 8 --name baseline_single_luna  # 행마다 한 프롬프트
+python3 scripts/judge_eval.py 파이프라인=data/runs/final_luna 단일=data/runs/baseline_single_luna RAG=data/runs/baseline_rag_luna
+```
+
+## 7-1. 정답 평가
 
 ```bash
 python3 scripts/make_review_sheet.py --run data/runs/final --strict-run data/runs/final_d11_strict   # 검수 시트 + GUIDE.md

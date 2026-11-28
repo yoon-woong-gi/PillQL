@@ -1,0 +1,18 @@
+{
+ "query": "Q1",
+ "rows": 804,
+ "unique_prompts": 557,
+ "llm": "openai:gpt-6-luna",
+ "stats": {
+  "calls": 557,
+  "errors": 0,
+  "input_tokens": 675857,
+  "output_tokens": 77922,
+  "sum_call_sec": 1469.1,
+  "avg_sec_per_call": 2.64,
+  "avg_in_tokens": 1213,
+  "avg_out_tokens": 140,
+  "usd": 0.1065
+ },
+ "wall_sec": 184.7
+}
